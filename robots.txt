@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wildanfi12.github.io/Howell/sitemap.xml
+Sitemap: https://howellcable.com/sitemap.xml
