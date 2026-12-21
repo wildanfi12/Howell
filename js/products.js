@@ -9,7 +9,7 @@ window.formatRupiah = function formatRupiah(amount) {
 /**
  * HOWELL Official Master Product Catalog Data Store
  * Brand: HOWELL (PT Howell Niaga Indonesia) - Est. 2009
- * Images: Fully mapped to assets/Produk/Produk Batch 1/ (137 Verified Products)
+ * Images: Fully mapped to assets/products/ (137 Verified Products)
 /**
  * HOWELL Official Master Catalog - Master ERP Qty per Carton Data
  * Extracted directly from PT. Howell Niaga Indonesia ERP Inventory Management System
@@ -720,14 +720,14 @@ window.HOWELL_SKU_STOCK = HOWELL_SKU_STOCK;
 
 const HOWELL_CATEGORIES = [
   { id: "patch-cable", name: "Patch Cable & Networking", icon: "network", count: 9, desc: "Cat6/Cat8 Patch Cables, Bulk Rolls, RJ45 Connectors & Keystone Adapters" },
-  { id: "hdmi-video", name: "HDMI & Video Cables", icon: "video", count: 39, desc: "HDMI 4K, 8K Ultra Gold, 16K, Active Optic Fiber HDMI, Micro & Mini HDMI" },
+  { id: "hdmi-video", name: "HDMI Cables", icon: "video", count: 38, desc: "HDMI 4K, 8K Ultra Gold, 16K, Active Optic Fiber HDMI, Micro & Mini HDMI" },
   { id: "displayport", name: "DisplayPort 8K / 16K", icon: "monitor", count: 10, desc: "DisplayPort 8K 60Hz, DP 16K, Active Fiber Optic DP & Mini DisplayPort" },
   { id: "dvi-vga", name: "DVI & VGA Cables", icon: "tv", count: 8, desc: "DVI-D Dual Link 24+1, DVI Optic Fiber, HDMI to DVI & Heavy-Duty VGA 3+6" },
-  { id: "audio", name: "Audio & Instrument Cables", icon: "headphones", count: 11, desc: "3.5mm AUX, 2RCA, Dual 6.35mm, Mono TS Guitar, XLR Microphone & Optical Toslink" },
+  { id: "audio", name: "Audio Cables", icon: "headphones", count: 11, desc: "3.5mm AUX, 2RCA, Dual 6.35mm, Mono TS Guitar, XLR Microphone & Optical Toslink" },
   { id: "power-cable", name: "Power & PDU Cables", icon: "plug", count: 3, desc: "AC Power C5, CPU C13, Server PDU C13-C14, Heavy-Duty C19-C20 & CEE 7/7 Schuko" },
-  { id: "adapter", name: "Adapters & Converters", icon: "cpu", count: 37, desc: "Multi-port Display Converters, Audio Adapters, OTG & Signal Converters" },
-  { id: "computer-acc", name: "Chargers & Mobile Acc", icon: "smartphone", count: 12, desc: "GaN Fast Chargers, Car Chargers, USB Hubs & Mobile Accessories" },
-  { id: "earphone-tws", name: "Audio & Earphones", icon: "music", count: 8, desc: "Wireless TWS, Noise-Cancelling Earbuds & Studio In-Ear Monitors" }
+  { id: "adapter", name: "Adapter, Switch & Splitter", icon: "cpu", count: 30, desc: "Multi-port Display Converters, Audio Splitters, Switch & Signal Converters" },
+  { id: "gadget-acc", name: "Gadget Acc", icon: "smartphone", count: 20, desc: "GaN Fast Chargers, Car Chargers, Charging Cables, TWS Earbuds & Earphones" },
+  { id: "computer-acc", name: "Computer Acc", icon: "laptop", count: 8, desc: "Multiport USB-C Hub, Gigabit Ethernet Adapter, USB OTG & Multi-Display Adapter" }
 ];
 
 const HOWELL_PRODUCTS = [
@@ -746,7 +746,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M", "1.5M", "2M", "3M", "5M", "10M", "15M", "20M", "25M", "30M"], colors: ["Black PVC"] },
     specs: { "SKU Series": "N6A02 to N6A11", "Conductor": "CCA 26AWG Solid Core", "OD": "5.8mm", "Bandwidth": "1000Mbps / 250MHz", "Warranty": "12-Month Warranty" },
     description: "Built for safer, zero-packet-loss network connectivity across offices, server racks, and home networks.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N6A02 - N6A11.png"
+    image: "assets/products/patch-cable/N6A02 - N6A11.png"
   },
   {
     id: "hw-patch-cat8-flat-yellow",
@@ -764,7 +764,7 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1M": "N8A02", "1.5M": "N8A03", "2M": "N8A04", "3M": "N8A05", "5M": "N8A06", "10M": "N8A07", "15M": "N8A08" },
     specs: { "SKU Series": "N8A02 to N8A08", "Conductor": "Pure Copper 30AWG", "Speed": "40 Gbps / 2GHz", "Warranty": "12-Month Warranty" },
     description: "Engineered for next-gen 40G infrastructure. Flat ribbon form factor easily slides under doors and carpets.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N8A02 - N8A08.png"
+    image: "assets/products/patch-cable/N8A02 - N8A08.png"
   },
   {
     id: "hw-patch-cat8-flat-n8c04",
@@ -781,7 +781,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["3M"], colors: ["Yellow PVC"] },
     specs: { "SKU Code": "N8C04", "Conductor": "Pure Copper 30AWG", "Speed": "40 Gbps / 2GHz", "Warranty": "12-Month Warranty" },
     description: "High-density 3-meter flat Cat8 Ethernet cable optimized for server switches.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N8C04.png"
+    image: "assets/products/patch-cable/N8C04.png"
   },
   {
     id: "hw-patch-cat8-flat-n8d04",
@@ -798,7 +798,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["3M"], colors: ["Yellow PVC"] },
     specs: { "SKU Code": "N8D04", "Conductor": "Pure Copper 30AWG", "Speed": "40 Gbps / 2GHz", "Warranty": "12-Month Warranty" },
     description: "3-Meter Cat8 flat network cable featuring anti-interference foil shielding.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N8D04.png"
+    image: "assets/products/patch-cable/N8D04.png"
   },
   {
     id: "hw-patch-cat8-sftp-black",
@@ -816,7 +816,7 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1.5M": "N8B03", "2M": "N8B04", "3M": "N8B05", "5M": "N8B06", "10M": "N8B08" },
     specs: { "SKU Series": "N8B03 to N8B08", "Shielding": "SFTP Double Foil+Braid", "Speed": "40 Gbps / 2GHz", "Warranty": "12-Month Warranty" },
     description: "Maximum noise isolation and zero crosstalk thanks to dual-layer SFTP shielding.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N8B03 - N8B08.png"
+    image: "assets/products/patch-cable/N8B03 - N8B08.png"
   },
   {
     id: "hw-roll-cat6-utp",
@@ -833,7 +833,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["305 Meters"], colors: ["Industrial Blue"] },
     specs: { "SKU Code": "N6101", "Conductor": "CCA 22AWG", "Length": "305 Meters Pull Box", "Warranty": "12-Month Warranty" },
     description: "305-meter bulk roll cable packaged in an easy-pull box.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N6101.png"
+    image: "assets/products/patch-cable/N6101.png"
   },
   {
     id: "hw-roll-cat6-ftp",
@@ -850,7 +850,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["305 Meters"], colors: ["Black"] },
     specs: { "SKU Code": "N6201", "Shielding": "FTP Foil Shielded", "Conductor": "Solid CCA 23AWG", "Warranty": "12-Month Warranty" },
     description: "Foil shielded bulk network cable preventing electromagnetic interference.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/N6201.png"
+    image: "assets/products/patch-cable/N6201.png"
   },
   {
     id: "hw-conn-cat6-utp",
@@ -867,7 +867,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["50 Pack"], colors: ["Transparent"] },
     specs: { "SKU Code": "RC01", "Material": "3-Prong Gold-Plated Pins", "Warranty": "12-Month Warranty" },
     description: "High-grade crimp connectors guaranteeing firm latching.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/RC01.png"
+    image: "assets/products/patch-cable/RC01.png"
   },
   {
     id: "hw-conn-cat6-ftp",
@@ -884,14 +884,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["50 Pack"], colors: ["Silver Metal"] },
     specs: { "SKU Code": "RC02", "Shielding": "Full Nickel Metal Casing", "Warranty": "12-Month Warranty" },
     description: "Durable metal shielded RJ45 connector for interference-free terminations.",
-    image: "assets/Produk/Produk Batch 1/1. Patch Cable/RC02.png"
+    image: "assets/products/patch-cable/RC02.png"
   },
   {
     id: "hw-hdmi-4k-gold-h0103",
     price: 38923,
     name: "HOWELL HDMI 4K Premium Cable (H0103 - H0110)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 540,
     badge: "HDMI 4K 18Gbps",
@@ -902,14 +902,14 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1.5M": "H0103", "2M": "H0104", "3M": "H0105", "5M": "H0106", "10M": "H0108", "15M": "H0109", "20M": "H0110" },
     specs: { "SKU Series": "H0103 to H0110", "Resolution": "4K 60Hz / 18Gbps", "Warranty": "12-Month Warranty" },
     description: "Universal HDMI cable for 4K Smart TVs, gaming consoles, and workstations.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0103 - H0110.png"
+    image: "assets/products/hdmi-cable/H0103 - H0110.png"
   },
   {
     id: "hw-hdmi-4k-gold-h0203",
     price: 49087,
     name: "HOWELL HDMI 4K Gold Premium Shell (H0203 - H0210)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 420,
     badge: "HDMI 4K Premium",
@@ -920,14 +920,14 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1.5M": "H0203", "2M": "H0204", "3M": "H0205", "5M": "H0206", "10M": "H0208", "15M": "H0209", "20M": "H0210" },
     specs: { "SKU Series": "H0203 to H0210", "Resolution": "4K 60Hz / 18Gbps", "Warranty": "12-Month Warranty" },
     description: "Heavy-duty aluminum shell providing maximum connector durability.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0203 - H0210.png"
+    image: "assets/products/hdmi-cable/H0203 - H0210.png"
   },
   {
     id: "hw-hdmi-4k-core-h0303",
     price: 45498,
     name: "HOWELL HDMI 4K Pure Copper Core (H0303 - H0310)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 310,
     badge: "Pure Copper Core",
@@ -938,14 +938,14 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1.5M": "H0303", "2M": "H0304", "3M": "H0305", "5M": "H0306", "10M": "H0308", "15M": "H0309", "20M": "H0310" },
     specs: { "SKU Series": "H0303 to H0310", "Conductor": "Pure Copper Core", "Warranty": "12-Month Warranty" },
     description: "Ideal for professional AV distribution and 4K projectors.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0303 - H0310.png"
+    image: "assets/products/hdmi-cable/H0303 - H0310.png"
   },
   {
     id: "hw-hdmi-8k-gold-h0403",
     price: 74643,
     name: "HOWELL HDMI 8K 60Hz Ultra Gold (H0403 - H0408)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 380,
     badge: "HDMI 8K 48Gbps",
@@ -956,14 +956,14 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1.5M": "H0403", "2M": "H0404", "3M": "H0405", "5M": "H0406", "10M": "H0408" },
     specs: { "SKU Series": "H0403 to H0408", "Speed": "48 Gbps / 8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Designed for PS5, Xbox Series X, and OLED 8K displays.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0403 - H0408.png"
+    image: "assets/products/hdmi-cable/H0403 - H0408.png"
   },
   {
     id: "hw-hdmi-8k-core-h0503",
     price: 94074,
     name: "HOWELL HDMI 8K 60Hz Ultra Core (H0503 - H0508)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 290,
     badge: "8K 48Gbps Core",
@@ -974,14 +974,14 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "1.5M": "H0503", "2M": "H0504", "3M": "H0505", "5M": "H0506", "10M": "H0508" },
     specs: { "SKU Series": "H0503 to H0508", "Speed": "48 Gbps / 8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "High refresh rate 4K 120Hz / 8K 60Hz gaming connection.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0503 - H0507.png"
+    image: "assets/products/hdmi-cable/H0503 - H0507.png"
   },
   {
     id: "hw-hdmi-fo-8k-h0601",
     price: 522326,
     name: "HOWELL Active Optical Fiber HDMI 8K (H0601 - H0612)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 210,
     badge: "Optic 200M 8K",
@@ -992,14 +992,14 @@ const HOWELL_PRODUCTS = [
     lengthSkuMap: { "10M": "H0601", "15M": "H0602", "20M": "H0603", "25M": "H0604", "30M": "H0605", "50M": "H0607", "100M": "H0610", "200M": "H0612" },
     specs: { "SKU Series": "H0601 to H0612", "Core": "Active Optical Fiber Hybrid", "Warranty": "12-Month Warranty" },
     description: "Commercial auditorium and video wall optical HDMI link.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0601 - H0612.png"
+    image: "assets/products/hdmi-cable/H0601 - H0612.png"
   },
   {
     id: "hw-hdmi-4k-slim-h0703",
     price: 45000,
     name: "HOWELL HDMI 4K Slim Cable 2M (H0703)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.8,
     reviewsCount: 140,
     badge: "Slim 4K 2M",
@@ -1009,14 +1009,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "H0703", "OD": "3.8mm Ultra Slim", "Warranty": "12-Month Warranty" },
     description: "Lightweight, highly flexible HDMI cord.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0703.png"
+    image: "assets/products/hdmi-cable/H0703.png"
   },
   {
     id: "hw-hdmi-4k-90d-h0803",
     price: 48000,
     name: "HOWELL HDMI 4K 90-Degree Angle Cable 2M (H0803)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 165,
     badge: "90D Right Angle",
@@ -1026,14 +1026,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "H0803", "Angle": "90-Degree Right Angle", "Warranty": "12-Month Warranty" },
     description: "Ideal for flush wall-mounted displays and tight equipment racks.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0803.png"
+    image: "assets/products/hdmi-cable/H0803.png"
   },
   {
     id: "hw-hdmi-4k-braid-h0903",
     price: 52000,
     name: "HOWELL HDMI 4K High Speed Braided Cable 2M (H0903)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 155,
     badge: "Nylon Braided",
@@ -1043,14 +1043,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Grey Nylon Braid"] },
     specs: { "SKU Code": "H0903", "Resolution": "4K 60Hz HDR", "Conductor": "OFC Copper", "Warranty": "12-Month Warranty" },
     description: "Durable nylon exterior prevents abrasion and tangling.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H0903.png"
+    image: "assets/products/hdmi-cable/H0903.png"
   },
   {
     id: "hw-hdmi-4k-flat-h1003",
     price: 55000,
     name: "HOWELL HDMI 4K Ultra-Flexible Flat Cable 2M (H1003)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 130,
     badge: "Flat Profile",
@@ -1060,14 +1060,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Matte Black"] },
     specs: { "SKU Code": "H1003", "Form Factor": "Ultra Flat", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Slides effortlessly along baseboards and under doors.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1003.png"
+    image: "assets/products/hdmi-cable/H1003.png"
   },
   {
     id: "hw-hdmi-4k-zinc-h1103",
     price: 58000,
     name: "HOWELL HDMI 4K Zinc Alloy Premium Shell 2M (H1103)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 142,
     badge: "Zinc Alloy Shell",
@@ -1077,14 +1077,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Space Grey Metal"] },
     specs: { "SKU Code": "H1103", "Shell Material": "Zinc Alloy", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Engineered for harsh industrial and broadcast environments.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1103.png"
+    image: "assets/products/hdmi-cable/H1103.png"
   },
   {
     id: "hw-hdmi-4k-hd-h1303",
     price: 62000,
     name: "HOWELL HDMI 4K Heavy-Duty Armor Cable 2M (H1303)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 128,
     badge: "Armored Jacket",
@@ -1094,14 +1094,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black Armor"] },
     specs: { "SKU Code": "H1303", "Jacket": "Heavy-Duty Armor", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Built tough to withstand heavy foot traffic and bending.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1303.png"
+    image: "assets/products/hdmi-cable/H1303.png"
   },
   {
     id: "hw-hdmi-4k-short-h1401",
     price: 35000,
     name: "HOWELL HDMI 4K Patch Jumper Cable 1M (H1401)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.8,
     reviewsCount: 115,
     badge: "1M Patch",
@@ -1111,14 +1111,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "H1401", "Length": "1 Meter", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Eliminates cable clutter behind media centers.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1401.png"
+    image: "assets/products/hdmi-cable/H1401.png"
   },
   {
     id: "hw-hdmi-4k-alu-h1603",
     price: 54000,
     name: "HOWELL HDMI 4K Aluminum Shell Pro Cable 2M (H1603)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 135,
     badge: "Aluminum Shell",
@@ -1128,14 +1128,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Silver Aluminum"] },
     specs: { "SKU Code": "H1603", "Shielding": "Triple Layer Foil+Braid", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Sleek metallic aesthetics matching modern laptops and monitors.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1603.png"
+    image: "assets/products/hdmi-cable/H1603.png"
   },
   {
     id: "hw-hdmi-4k-goldpins-h1703",
     price: 49000,
     name: "HOWELL HDMI 4K 24K Gold-Plated High-Speed Cable 2M (H1703)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 160,
     badge: "24K Gold",
@@ -1145,14 +1145,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black"] },
     specs: { "SKU Code": "H1703", "Plating": "24K Gold Contacts", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Corrosion resistant connector for coastal or humid environments.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1703.png"
+    image: "assets/products/hdmi-cable/H1703.png"
   },
   {
     id: "hw-hdmi-4k-hdr-h1803",
     price: 53000,
     name: "HOWELL HDMI 4K Dynamic HDR Audio-Video Cable 2M (H1803)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 144,
     badge: "Dynamic HDR",
@@ -1162,14 +1162,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Dark Grey"] },
     specs: { "SKU Code": "H1803", "Color Depth": "12-Bit Deep Color", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Vibrant cinematic contrast for 4K OLED and QLED displays.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H1803.png"
+    image: "assets/products/hdmi-cable/H1803.png"
   },
   {
     id: "hw-hdmi-4k-port-h2001",
     price: 36000,
     name: "HOWELL HDMI 4K Compact Portable Cable 1M (H2001)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.8,
     reviewsCount: 108,
     badge: "1M Portable",
@@ -1179,14 +1179,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "H2001", "Length": "1 Meter", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Easy to store in laptop sleeves for business trips.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2001.png"
+    image: "assets/products/hdmi-cable/H2001.png"
   },
   {
     id: "hw-hdmi-4k-studio-h2103",
     price: 56000,
     name: "HOWELL HDMI 4K Pro Studio Broadcast Cable 2M (H2103)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 122,
     badge: "Pro Studio",
@@ -1196,14 +1196,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Matte Black"] },
     specs: { "SKU Code": "H2103", "Application": "Studio & Broadcast", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Low jitter digital audio/video transmission for streaming rigs.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2103.png"
+    image: "assets/products/hdmi-cable/H2103.png"
   },
   {
     id: "hw-hdmi-8k-pro-h2303",
     price: 85000,
     name: "HOWELL HDMI 8K Dynamic HDR Ultra Pro Cable 2M (H2303)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 180,
     badge: "HDMI 8K Pro",
@@ -1213,14 +1213,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Space Grey"] },
     specs: { "SKU Code": "H2303", "Bandwidth": "48 Gbps", "Resolution": "8K 60Hz / 4K 120Hz", "Warranty": "12-Month Warranty" },
     description: "Tear-free gaming experience for PlayStation 5 and RTX 40 series.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2303.png"
+    image: "assets/products/hdmi-cable/H2303.png"
   },
   {
     id: "hw-hdmi-8k-braid-h2403",
     price: 89000,
     name: "HOWELL HDMI 8K 48Gbps Braided Shielded Cable 2M (H2403)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 165,
     badge: "8K Braided",
@@ -1230,14 +1230,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black/Silver Braid"] },
     specs: { "SKU Code": "H2403", "Jacket": "Cotton Braid", "Resolution": "8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Premium look and feel with industrial-level bend protection.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2403.png"
+    image: "assets/products/hdmi-cable/H2403.png"
   },
   {
     id: "hw-hdmi-8k-slim-h2503",
     price: 92000,
     name: "HOWELL HDMI 8K Ultra-Slim Flexible Cable 2M (H2503)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 138,
     badge: "8K Slim",
@@ -1247,14 +1247,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Matte Black"] },
     specs: { "SKU Code": "H2503", "OD": "4.2mm Ultra Thin", "Resolution": "8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Unmatched flexibility for compact camera monitors and gimbal rigs.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2503.png"
+    image: "assets/products/hdmi-cable/H2503.png"
   },
   {
     id: "hw-hdmi-8k-earc-h2603",
     price: 88000,
     name: "HOWELL HDMI 8K eARC High Refresh Cable 2M (H2603)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 172,
     badge: "eARC Master",
@@ -1264,14 +1264,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Charcoal Grey"] },
     specs: { "SKU Code": "H2603", "Audio": "Lossless eARC / Dolby Atmos", "Resolution": "8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Pristine audio return channel for high-end home theater soundbars.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2603.png"
+    image: "assets/products/hdmi-cable/H2603.png"
   },
   {
     id: "hw-hdmi-4k-multi-h2703",
     price: 50000,
     name: "HOWELL HDMI 4K Multi-Shielded AV Cable 2M (H2703)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 119,
     badge: "Multi-Shield",
@@ -1281,14 +1281,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black"] },
     specs: { "SKU Code": "H2703", "Shielding": "Quad Layer Foil+Mesh", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Zero signal dropout in high electromagnetic environments.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2703.png"
+    image: "assets/products/hdmi-cable/H2703.png"
   },
   {
     id: "hw-hdmi-4k-carbon-h2803",
     price: 65000,
     name: "HOWELL HDMI 4K Carbon Fiber Shell Cable 2M (H2803)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 140,
     badge: "Carbon Fiber",
@@ -1298,14 +1298,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Carbon Black"] },
     specs: { "SKU Code": "H2803", "Hood Material": "Carbon Fiber + Zinc", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "High-end automotive inspired styling for executive desks.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2803.png"
+    image: "assets/products/hdmi-cable/H2803.png"
   },
   {
     id: "hw-hdmi-4k-cotton-h2903",
     price: 58000,
     name: "HOWELL HDMI 4K Cotton Braided Designer Cable 2M (H2903)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 126,
     badge: "Cotton Braid",
@@ -1315,14 +1315,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Grey Cotton"] },
     specs: { "SKU Code": "H2903", "Jacket": "Braided Cotton", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Smooth, kink-free flexibility for clean desktop setups.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H2903.png"
+    image: "assets/products/hdmi-cable/H2903.png"
   },
   {
     id: "hw-hdmi-8k-game-h3003",
     price: 96000,
     name: "HOWELL HDMI 8K Next-Gen Gaming Cable 2M (H3003)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 188,
     badge: "Gaming 8K",
@@ -1332,14 +1332,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Cyber Black"] },
     specs: { "SKU Code": "H3003", "Features": "ALLM, QFT, VRR", "Resolution": "8K 60Hz / 4K 144Hz", "Warranty": "12-Month Warranty" },
     description: "Ultra responsive gameplay with minimum display lag.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H3003.png"
+    image: "assets/products/hdmi-cable/H3003.png"
   },
   {
     id: "hw-hdmi-4k-tangle-h3103",
     price: 52000,
     name: "HOWELL HDMI 4K Anti-Tangle Cable 2M (H3103)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.8,
     reviewsCount: 110,
     badge: "Anti-Tangle",
@@ -1349,14 +1349,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Matte Black"] },
     specs: { "SKU Code": "H3103", "Texture": "Ribbed Anti-Tangle", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Tough exterior that coils smoothly every single time.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H3103.png"
+    image: "assets/products/hdmi-cable/H3103.png"
   },
   {
     id: "hw-hdmi-4k-pro-h3203",
     price: 55000,
     name: "HOWELL HDMI 4K Pro Video Transmission Cable 2M (H3203)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 115,
     badge: "Pro Video",
@@ -1366,14 +1366,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black"] },
     specs: { "SKU Code": "H3203", "Conductor": "OFC Copper 99.99%", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Accurate color rendering for graphic design and video editing.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H3203.png"
+    image: "assets/products/hdmi-cable/H3203.png"
   },
   {
     id: "hw-hdmi-8k-bw-h3303",
     price: 98000,
     name: "HOWELL HDMI 8K High-Bandwidth 48Gbps Cable 2M (H3303)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 154,
     badge: "48Gbps Ultra",
@@ -1383,14 +1383,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Gunmetal Grey"] },
     specs: { "SKU Code": "H3303", "Bandwidth": "48 Gbps", "Resolution": "8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Ready for high-end cinema projectors and master monitors.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H3303.png"
+    image: "assets/products/hdmi-cable/H3303.png"
   },
   {
     id: "hw-hdmi-8k-lux-h3403",
     price: 105000,
     name: "HOWELL HDMI 8K Gold Plated Luxury Edition 2M (H3403)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 5.0,
     reviewsCount: 166,
     badge: "Luxury Gold",
@@ -1400,14 +1400,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Gold Mirror"] },
     specs: { "SKU Code": "H3403", "Finish": "Gold Mirror Alloy", "Resolution": "8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Flagship audiovisual cable for luxury home theater installations.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H3403.png"
+    image: "assets/products/hdmi-cable/H3403.png"
   },
   {
     id: "hw-hdmi-4k-comm-h3503",
     price: 59000,
     name: "HOWELL HDMI 4K Commercial Grade Cable 2M (H3503)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 120,
     badge: "Commercial",
@@ -1417,14 +1417,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Matte Black"] },
     specs: { "SKU Code": "H3503", "Fire Rating": "CL3 In-Wall Certified", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Safe for in-wall routing inside conference rooms and offices.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/H3503.png"
+    image: "assets/products/hdmi-cable/H3503.png"
   },
   {
     id: "hw-hdmi-typec-ch0101",
     price: 78000,
     name: "HOWELL Type-C to HDMI 4K 60Hz Converter Cable (CH0101)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 210,
     badge: "Type-C 4K 60Hz",
@@ -1434,14 +1434,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.8M"], colors: ["Space Grey Metal"] },
     specs: { "SKU Code": "CH0101", "Interface": "USB-C to HDMI", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Direct plug and play connection with no drivers needed.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/CH0101.png"
+    image: "assets/products/hdmi-cable/CH0101.png"
   },
   {
     id: "hw-hdmi-typec-ch0201",
     price: 69000,
     name: "HOWELL Type-C to HDMI Adapter Aluminum 4K (CH0201)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.8,
     reviewsCount: 185,
     badge: "Type-C Adapter",
@@ -1451,14 +1451,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Dongle 15cm"], colors: ["Silver Aluminum"] },
     specs: { "SKU Code": "CH0201", "Material": "Aluminum Alloy", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Essential pocket dongle for modern ultrabooks and MacBooks.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/CH0201.png"
+    image: "assets/products/hdmi-cable/CH0201.png"
   },
   {
     id: "hw-hdmi-typec-ch0301",
     price: 82000,
     name: "HOWELL Type-C to HDMI Braided Cable 4K 60Hz (CH0301)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 195,
     badge: "Type-C Braided",
@@ -1468,14 +1468,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Grey Nylon Braid"] },
     specs: { "SKU Code": "CH0301", "Jacket": "High Density Nylon", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Seamless mirror and extend modes for dual-screen productivity.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/CH0301.png"
+    image: "assets/products/hdmi-cable/CH0301.png"
   },
   {
     id: "hw-hdmi-dp-dh0103",
     price: 68000,
     name: "HOWELL DisplayPort to HDMI 4K Converter Cable 2M (DH0103)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 160,
     badge: "DP to HDMI",
@@ -1485,14 +1485,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DH0103", "Direction": "DP Source to HDMI Sink", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Connect GPU DisplayPort output directly to 4K HDMI TV.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/DH0103.png"
+    image: "assets/products/hdmi-cable/DH0103.png"
   },
   {
     id: "hw-hdmi-minidp-dh0203",
     price: 65000,
     name: "HOWELL Mini DisplayPort to HDMI Cable 2M (DH0203)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.8,
     reviewsCount: 140,
     badge: "Mini DP to HDMI",
@@ -1502,14 +1502,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["White / Black"] },
     specs: { "SKU Code": "DH0203", "Compatibility": "Mini DP / Thunderbolt 2", "Resolution": "4K 30Hz / 1080P 120Hz", "Warranty": "12-Month Warranty" },
     description: "Connect Surface Pro or older MacBooks to external HDMI displays.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/DH0203.png"
+    image: "assets/products/hdmi-cable/DH0203.png"
   },
   {
     id: "hw-hdmi-dp-dh0301",
     price: 55000,
     name: "HOWELL DisplayPort to HDMI 4K Adapter Converter (DH0301)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 175,
     badge: "DP Adapter",
@@ -1519,14 +1519,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["Black"] },
     specs: { "SKU Code": "DH0301", "Connector": "DP Male to HDMI Female", "Resolution": "4K 30Hz / 1080P 60Hz", "Warranty": "12-Month Warranty" },
     description: "Easily adapts existing HDMI cables to graphics card DP ports.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/DH0301.png"
+    image: "assets/products/hdmi-cable/DH0301.png"
   },
   {
     id: "hw-hdmi-mini-mh0301",
     price: 48000,
     name: "HOWELL Mini HDMI to HDMI High-Speed Cable (MH0301)",
     category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    categoryName: "HDMI Cables",
     rating: 4.9,
     reviewsCount: 132,
     badge: "Mini HDMI",
@@ -1536,14 +1536,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.5M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "MH0301", "Connector": "Mini HDMI Type-C to Type-A", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Essential link for camera field monitors and capture devices.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/MH0301.png"
+    image: "assets/products/hdmi-cable/MH0301.png"
   },
   {
     id: "hw-hdmi-usb-usb0206",
     price: 115000,
     name: "HOWELL USB 3.0 to HDMI Multi-Display Adapter (USB0206)",
-    category: "hdmi-video",
-    categoryName: "HDMI & Video Cables",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 4.8,
     reviewsCount: 145,
     badge: "USB to HDMI",
@@ -1553,14 +1553,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Dongle Cable 20cm"], colors: ["Silver Aluminum"] },
     specs: { "SKU Code": "USB0206", "Input": "USB 3.0 5Gbps", "Resolution": "1080P 60Hz", "Warranty": "12-Month Warranty" },
     description: "Instantly expand your workstation to a dual-screen productivity setup.",
-    image: "assets/Produk/Produk Batch 1/2. HDMI Cable/USB0206.png"
+    image: "assets/products/hdmi-cable/USB0206.png"
   },
   {
     id: "hw-audio-au0103",
     price: 52301,
     name: "HOWELL 6.35mm Male to XLR Female Audio Cable 2M (AU0103)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.9,
     reviewsCount: 185,
     badge: "XLR to 6.35mm",
@@ -1570,14 +1570,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Grey Cotton Braided"] },
     specs: { "SKU Code": "AU0103", "Conductor": "OFC Pure Copper", "Jacket": "Cotton Braided", "Warranty": "12-Month Warranty" },
     description: "Pro-audio studio connection for microphones and mixers.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0103.png"
+    image: "assets/products/audio-cable/AU0103.png"
   },
   {
     id: "hw-audio-au0203",
     price: 52301,
     name: "HOWELL 6.35mm Male to XLR Male Audio Cable 2M (AU0203)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.9,
     reviewsCount: 160,
     badge: "XLR to 6.35mm M",
@@ -1587,14 +1587,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Grey Cotton Braided"] },
     specs: { "SKU Code": "AU0203", "Conductor": "OFC 99.99%", "Jacket": "Cotton Braided", "Warranty": "12-Month Warranty" },
     description: "Stage-ready audio interconnect cable.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0203.png"
+    image: "assets/products/audio-cable/AU0203.png"
   },
   {
     id: "hw-audio-au0303",
     price: 34290,
     name: "HOWELL 3.5mm Aux to 6.35mm Guitar Cable 2M (AU0303)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.9,
     reviewsCount: 220,
     badge: "Aux to 6.35mm",
@@ -1604,14 +1604,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Red Cotton Braided"] },
     specs: { "SKU Code": "AU0303", "Conductor": "OFC Oxygen Free Copper", "Warranty": "12-Month Warranty" },
     description: "Connect smartphones or laptops to amplifiers and audio interfaces.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0303.png"
+    image: "assets/products/audio-cable/AU0303.png"
   },
   {
     id: "hw-audio-au0403",
     price: 38000,
     name: "HOWELL 6.35mm TRS Male to Male Audio Cable 2M (AU0403)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 5.0,
     reviewsCount: 140,
     badge: "6.35mm Stereo",
@@ -1621,14 +1621,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Red Cotton Braided"] },
     specs: { "SKU Code": "AU0403", "Conductor": "OFC Core", "Warranty": "12-Month Warranty" },
     description: "Electric guitar and synthesizer audio cable.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0403.png"
+    image: "assets/products/audio-cable/AU0403.png"
   },
   {
     id: "hw-audio-au0503",
     price: 36500,
     name: "HOWELL 3.5mm Male to 2RCA Stereo Audio Cable 2M (AU0503)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.9,
     reviewsCount: 210,
     badge: "3.5mm to 2RCA",
@@ -1638,14 +1638,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC / Gold"] },
     specs: { "SKU Code": "AU0503", "Connector": "3.5mm to 2x RCA Male", "Plating": "24K Gold", "Warranty": "12-Month Warranty" },
     description: "Crisp analog audio delivery with low crosstalk.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0503.png"
+    image: "assets/products/audio-cable/AU0503.png"
   },
   {
     id: "hw-audio-au0603",
     price: 32000,
     name: "HOWELL 3.5mm Aux Male to Male Braided Cable 2M (AU0603)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.8,
     reviewsCount: 245,
     badge: "3.5mm Aux",
@@ -1655,14 +1655,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black Braided"] },
     specs: { "SKU Code": "AU0603", "Connector": "3.5mm Male to Male", "Warranty": "12-Month Warranty" },
     description: "Ideal for car stereos, headphones, and portable Bluetooth speakers.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0603.png"
+    image: "assets/products/audio-cable/AU0603.png"
   },
   {
     id: "hw-audio-au0703",
     price: 42000,
     name: "HOWELL 2RCA to 2RCA Male Stereo Hi-Fi Cable 2M (AU0703)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.9,
     reviewsCount: 165,
     badge: "2RCA to 2RCA",
@@ -1672,14 +1672,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Charcoal Grey"] },
     specs: { "SKU Code": "AU0703", "Connector": "2RCA Male to 2RCA Male", "Conductor": "OFC 99.99%", "Warranty": "12-Month Warranty" },
     description: "Audiophile grade low-capacitance cable for warm analog sound.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0703.png"
+    image: "assets/products/audio-cable/AU0703.png"
   },
   {
     id: "hw-audio-au0803",
     price: 45000,
     name: "HOWELL Optical Toslink Digital Audio Cable 2M (AU0803)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 5.0,
     reviewsCount: 190,
     badge: "Optical Toslink",
@@ -1689,14 +1689,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Matte Black"] },
     specs: { "SKU Code": "AU0803", "Core": "PMMA Optical Fiber", "Audio": "Dolby Digital & DTS", "Warranty": "12-Month Warranty" },
     description: "Zero ground loop electrical hum thanks to optical isolation.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0803.png"
+    image: "assets/products/audio-cable/AU0803.png"
   },
   {
     id: "hw-audio-au0903",
     price: 58000,
     name: "HOWELL XLR Male to XLR Female Balanced Mic Cable 2M (AU0903)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 5.0,
     reviewsCount: 215,
     badge: "XLR Balanced",
@@ -1706,14 +1706,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black"] },
     specs: { "SKU Code": "AU0903", "Connector": "3-Pin XLR Male to Female", "Conductor": "Balanced OFC Twisted Pair", "Warranty": "12-Month Warranty" },
     description: "Noise-free signal for condenser microphones and audio consoles.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU0903.png"
+    image: "assets/products/audio-cable/AU0903.png"
   },
   {
     id: "hw-audio-au1003",
     price: 31000,
     name: "HOWELL 3.5mm Headphone Jack Extension Cable 2M (AU1003)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.8,
     reviewsCount: 178,
     badge: "3.5mm Extension",
@@ -1723,14 +1723,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "AU1003", "Connector": "3.5mm M to 3.5mm F", "Warranty": "12-Month Warranty" },
     description: "Convenient extra reach without audio fidelity degradation.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU1003.png"
+    image: "assets/products/audio-cable/AU1003.png"
   },
   {
     id: "hw-audio-au1103",
     price: 28000,
     name: "HOWELL 3.5mm Audio Y-Splitter Cable (AU1103)",
     category: "audio",
-    categoryName: "Audio & Instrument Cables",
+    categoryName: "Audio Cables",
     rating: 4.8,
     reviewsCount: 142,
     badge: "Audio Splitter",
@@ -1740,14 +1740,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["20cm"], colors: ["Black"] },
     specs: { "SKU Code": "AU1103", "Type": "1 Male to 2 Female Splitter", "Warranty": "12-Month Warranty" },
     description: "Compact Y-splitter for flights and shared listening sessions.",
-    image: "assets/Produk/Produk Batch 1/3. Audio Cable/AU1103.png"
+    image: "assets/products/audio-cable/AU1103.png"
   },
   {
     id: "hw-acc-ac01",
     price: 38000,
     name: "HOWELL USB-A to Lightning Fast Charging Cable (AC01)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 260,
     badge: "Fast Charge",
@@ -1757,14 +1757,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["White"] },
     specs: { "SKU Code": "AC01", "Output": "5V 2.4A", "Connector": "USB-A to Lightning", "Warranty": "12-Month Warranty" },
     description: "Smart chip prevents over-voltage damage to your phone battery.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/AC01.png"
+    image: "assets/products/acc-ponsel/AC01.png"
   },
   {
     id: "hw-acc-ac02",
     price: 35000,
     name: "HOWELL USB-A to Type-C 3A Fast Charging Cable (AC02)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 230,
     badge: "QC 3.0 3A",
@@ -1774,14 +1774,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["Black"] },
     specs: { "SKU Code": "AC02", "Output": "3A Max / QC 3.0", "Connector": "USB-A to Type-C", "Warranty": "12-Month Warranty" },
     description: "Compatible with Samsung, Xiaomi, and other Type-C smartphones.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/AC02.png"
+    image: "assets/products/acc-ponsel/AC02.png"
   },
   {
     id: "hw-acc-ac03",
     price: 29000,
     name: "HOWELL USB-A to Micro USB Durable Data Cable (AC03)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.8,
     reviewsCount: 180,
     badge: "Micro USB 2.4A",
@@ -1791,14 +1791,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["Black"] },
     specs: { "SKU Code": "AC03", "Output": "5V 2.4A", "Connector": "USB-A to Micro USB", "Warranty": "12-Month Warranty" },
     description: "Built with pure copper wires for efficient charging.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/AC03.png"
+    image: "assets/products/acc-ponsel/AC03.png"
   },
   {
     id: "hw-acc-ac04",
     price: 48000,
     name: "HOWELL 3-in-1 Universal Multi-Charging Cable (AC04)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 310,
     badge: "3-in-1 Multi",
@@ -1808,14 +1808,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.2M"], colors: ["Red Braid / Black"] },
     specs: { "SKU Code": "AC04", "Output": "3.5A Total Max", "Connectors": "Lightning, Type-C, Micro-USB", "Warranty": "12-Month Warranty" },
     description: "The ultimate travel cable for family trips and road trips.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/AC04.png"
+    image: "assets/products/acc-ponsel/AC04.png"
   },
   {
     id: "hw-acc-ac05",
     price: 45000,
     name: "HOWELL Type-C to Lightning PD 20W Fast Cable (AC05)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 5.0,
     reviewsCount: 275,
     badge: "PD 20W Fast",
@@ -1825,14 +1825,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["White"] },
     specs: { "SKU Code": "AC05", "Power Delivery": "PD 20W Max", "Connector": "USB-C to Lightning", "Warranty": "12-Month Warranty" },
     description: "Charges iPhone from 0 to 50% in approximately 30 minutes.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/AC05.png"
+    image: "assets/products/acc-ponsel/AC05.png"
   },
   {
     id: "hw-acc-cc01",
     price: 49000,
     name: "HOWELL Dual USB Fast Car Charger 3.1A Metal (CC01)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 195,
     badge: "Dual USB Car",
@@ -1842,14 +1842,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Car Adapter"], colors: ["Metallic Black"] },
     specs: { "SKU Code": "CC01", "Input": "DC 12V-24V", "Output": "5V 3.1A Dual", "Warranty": "12-Month Warranty" },
     description: "Heavy-duty aluminum alloy body with soft blue LED power ring.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/CC01.png"
+    image: "assets/products/acc-ponsel/CC01.png"
   },
   {
     id: "hw-acc-cc02",
     price: 65000,
     name: "HOWELL USB-C PD + USB-A 36W Fast Car Charger (CC02)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 5.0,
     reviewsCount: 180,
     badge: "PD 36W Car",
@@ -1859,14 +1859,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Car Adapter"], colors: ["Space Grey"] },
     specs: { "SKU Code": "CC02", "Total Output": "36W Max", "Ports": "1x USB-C PD, 1x USB-A QC3.0", "Warranty": "12-Month Warranty" },
     description: "Multi-protection circuit against overheating and short-circuits.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/CC02.png"
+    image: "assets/products/acc-ponsel/CC02.png"
   },
   {
     id: "hw-charger-gan-65w",
     price: 298842,
     name: "HOWELL GaN III 65W Fast Charger (HW-C01)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 5.0,
     reviewsCount: 280,
     badge: "GaN III 65W",
@@ -1876,14 +1876,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Wall Plug"], colors: ["Matte Black"] },
     specs: { "SKU Code": "HW-C01", "Output": "65W Max PD 3.0", "Warranty": "12-Month Warranty" },
     description: "High-efficiency Gallium Nitride III power delivery wall adapter.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/HW-C01.png"
+    image: "assets/products/acc-ponsel/HW-C01.png"
   },
   {
     id: "hw-charger-pd-30w",
     price: 149378,
     name: "HOWELL 30W USB-C PD Fast Charger (HW-C02A)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 230,
     badge: "PD 30W Fast",
@@ -1893,14 +1893,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Wall Plug"], colors: ["Pure White"] },
     specs: { "SKU Code": "HW-C02A", "Output": "30W Max PD/PPS", "Warranty": "12-Month Warranty" },
     description: "Compact fast charger for latest iPhone and Samsung devices.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/HW-C02A.png"
+    image: "assets/products/acc-ponsel/HW-C02A.png"
   },
   {
     id: "hw-acc-hwc03",
     price: 58000,
     name: "HOWELL 100W PD Type-C to Type-C Braided Cable 1.5M (HW-C03)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 5.0,
     reviewsCount: 210,
     badge: "100W PD 5A",
@@ -1910,14 +1910,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.5M"], colors: ["Black Braided"] },
     specs: { "SKU Code": "HW-C03", "Power": "100W (20V/5A)", "Chip": "Smart E-Marker", "Warranty": "12-Month Warranty" },
     description: "Charges MacBook Pro, Dell XPS, and iPads at top speeds.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/HW-C03.png"
+    image: "assets/products/acc-ponsel/HW-C03.png"
   },
   {
     id: "hw-acc-hwc03a",
     price: 42000,
     name: "HOWELL 60W Type-C to Type-C Fast Charging Cable 1M (HW-C03A)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 185,
     badge: "60W PD 3A",
@@ -1927,14 +1927,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1M"], colors: ["White"] },
     specs: { "SKU Code": "HW-C03A", "Power": "60W (20V/3A)", "Warranty": "12-Month Warranty" },
     description: "Fast charging for iPad Pro, Nintendo Switch, and USB-C phones.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/HW-C03A.png"
+    image: "assets/products/acc-ponsel/HW-C03A.png"
   },
   {
     id: "hw-acc-hwc04",
     price: 89000,
     name: "HOWELL 15W Magnetic Fast Wireless Charger (HW-C04)",
-    category: "computer-acc",
-    categoryName: "Chargers & Mobile Acc",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 165,
     badge: "15W MagCharge",
@@ -1944,7 +1944,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Charging Pad + 1M Cable"], colors: ["Silver Alloy"] },
     specs: { "SKU Code": "HW-C04", "Output": "15W / 10W / 7.5W / 5W", "Warranty": "12-Month Warranty" },
     description: "Strong magnetic alignment with sleek brushed aluminum body.",
-    image: "assets/Produk/Produk Batch 1/4. Acc Ponsel/HW-C04.png"
+    image: "assets/products/acc-ponsel/HW-C04.png"
   },
   {
     id: "hw-power-cpu-c13-15m",
@@ -1961,7 +1961,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.5M", "1.8M"], colors: ["Black PVC"] },
     specs: { "SKU Series": "POW-101 to POW-102", "Rating": "10A / 250V", "Warranty": "12-Month Warranty" },
     description: "Reliable power cable with molded plug stress relief.",
-    image: "assets/Produk/Produk Batch 1/5. Cable Power/POW-101 - POW-102.png"
+    image: "assets/products/cable-power/POW-101 - POW-102.png"
   },
   {
     id: "hw-power-c5-mickey-15m",
@@ -1978,7 +1978,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.5M", "1.8M"], colors: ["Black PVC"] },
     specs: { "SKU Series": "POW-201 to POW-202", "Rating": "10A / 250V", "Warranty": "12-Month Warranty" },
     description: "Universal laptop charger power cord.",
-    image: "assets/Produk/Produk Batch 1/5. Cable Power/POW-201 - POW-202.png"
+    image: "assets/products/cable-power/POW-201 - POW-202.png"
   },
   {
     id: "hw-power-server-c14-c13",
@@ -1995,14 +1995,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.8M", "3M"], colors: ["Black PVC"] },
     specs: { "SKU Series": "POW-301 to POW-302", "Current": "10A 250V", "Wire": "3x0.75mmÂ² Solid Core", "Warranty": "12-Month Warranty" },
     description: "Industrial server rack PDU jumper for data centers and UPS connections.",
-    image: "assets/Produk/Produk Batch 1/5. Cable Power/POW-301 - POW-302.png"
+    image: "assets/products/cable-power/POW-301 - POW-302.png"
   },
   {
     id: "hw-tws-hw01",
     price: 358628,
     name: "HOWELL ANC Wireless TWS Earbuds (HW01)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 5.0,
     reviewsCount: 190,
     badge: "35dB ANC",
@@ -2012,14 +2012,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Earbuds + Case"], colors: ["Midnight Black"] },
     specs: { "SKU Code": "HW01", "ANC Depth": "35dB Hybrid ANC", "Battery": "32 Hours Total", "Warranty": "12-Month Warranty" },
     description: "Studio acoustics and immersive noise isolation TWS.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW01.png"
+    image: "assets/products/earphone/HW01.png"
   },
   {
     id: "hw-tws-hw02b",
     price: 268971,
     name: "HOWELL Dynamic Bass In-Ear Earphones Black (HW02-B)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 165,
     badge: "Deep Bass",
@@ -2029,14 +2029,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Earbuds + Case"], colors: ["Midnight Black"] },
     specs: { "SKU Code": "HW02-B", "Latency": "40ms Game Mode", "Color": "Midnight Black", "Warranty": "12-Month Warranty" },
     description: "Zero audio lag mobile gaming TWS.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW02-B.png"
+    image: "assets/products/earphone/HW02-B.png"
   },
   {
     id: "hw-tws-hw02w",
     price: 268971,
     name: "HOWELL Dynamic Bass In-Ear Earphones White (HW02-W)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 150,
     badge: "Deep Bass",
@@ -2046,14 +2046,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Earbuds + Case"], colors: ["Pure White"] },
     specs: { "SKU Code": "HW02-W", "Latency": "40ms Game Mode", "Color": "Pure White", "Warranty": "12-Month Warranty" },
     description: "Crisp acoustic soundstage with powerful dynamic bass punch.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW02-W.png"
+    image: "assets/products/earphone/HW02-W.png"
   },
   {
     id: "hw-tws-hw03",
     price: 194195,
     name: "HOWELL Studio In-Ear Monitor Dual Driver (HW03-W & HW03-B)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.8,
     reviewsCount: 140,
     badge: "Studio Dual",
@@ -2063,14 +2063,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.2M Cable"], colors: ["Black & White Edition"] },
     specs: { "SKU Series": "HW03-W & HW03-B", "Driver": "10mm Titanium Dual Core", "Warranty": "12-Month Warranty" },
     description: "Clean voice calls and uncolored audiophile music listening.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW03-W & HW03-B.png"
+    image: "assets/products/earphone/HW03-W & HW03-B.png"
   },
   {
     id: "hw-tws-hw04",
     price: 78000,
     name: "HOWELL Type-C Digital Hi-Fi Earphones with Mic (HW04)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.8,
     reviewsCount: 175,
     badge: "Type-C DAC",
@@ -2080,14 +2080,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.2M Cable"], colors: ["Metallic Grey"] },
     specs: { "SKU Code": "HW04", "DAC": "24-Bit / 96kHz Digital", "Connector": "USB Type-C", "Warranty": "12-Month Warranty" },
     description: "Plug and play digital earphones for Samsung, iPad, and Xiaomi.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW04.png"
+    image: "assets/products/earphone/HW04.png"
   },
   {
     id: "hw-tws-hw05",
     price: 85000,
     name: "HOWELL Lightning DAC In-Ear Earphones for iPhone (HW05)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 160,
     badge: "Lightning DAC",
@@ -2097,14 +2097,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.2M Cable"], colors: ["Pure White"] },
     specs: { "SKU Code": "HW05", "Interface": "Apple Lightning", "Driver": "10mm Composite Diaphragm", "Warranty": "12-Month Warranty" },
     description: "Direct Lightning earphones with clear call microphone.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW05.png"
+    image: "assets/products/earphone/HW05.png"
   },
   {
     id: "hw-tws-hw06",
     price: 135000,
     name: "HOWELL Sport Wireless Bluetooth Neckband Earphones (HW06)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.8,
     reviewsCount: 145,
     badge: "Sport Neckband",
@@ -2114,14 +2114,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Neckband"], colors: ["Sport Black"] },
     specs: { "SKU Code": "HW06", "Waterproof": "IPX5 Sweatproof", "Playtime": "18 Hours Continuous", "Warranty": "12-Month Warranty" },
     description: "Secure fit magnetic earbuds that won't fall out during vigorous exercise.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW06.png"
+    image: "assets/products/earphone/HW06.png"
   },
   {
     id: "hw-tws-hw07",
     price: 175000,
     name: "HOWELL True Wireless Stereo ENC Earbuds (HW07)",
-    category: "earphone-tws",
-    categoryName: "Audio & Earphones",
+    category: "gadget-acc",
+    categoryName: "Gadget Acc",
     rating: 4.9,
     reviewsCount: 185,
     badge: "Dual Mic ENC",
@@ -2131,14 +2131,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Earbuds + Case"], colors: ["Glossy White"] },
     specs: { "SKU Code": "HW07", "ENC": "Quad-Mic Noise Canceling", "Bluetooth": "v5.3 Low Energy", "Warranty": "12-Month Warranty" },
     description: "Filters out background street and office noise during phone calls.",
-    image: "assets/Produk/Produk Batch 1/6. Earphone/HW07.png"
+    image: "assets/products/earphone/HW07.png"
   },
   {
     id: "hw-adp-001",
     price: 28000,
     name: "HOWELL HDMI Male to Female 90-Degree Angle Adapter (ADP001)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 210,
     badge: "90D HDMI",
@@ -2148,14 +2148,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black Gold Plated"] },
     specs: { "SKU Code": "ADP001", "Angle": "90 Degree Right Angle", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Prevents severe bending and damage to HDMI cables on wall installations.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP001.png"
+    image: "assets/products/adapter/ADP001.png"
   },
   {
     id: "hw-adp-series",
     price: 35000,
     name: "HOWELL High-Precision Display & Audio Adapter Series (ADP002 - ADP013)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 5.0,
     reviewsCount: 180,
     badge: "Adapter Series",
@@ -2165,14 +2165,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Universal"], colors: ["Gold / Black"] },
     specs: { "SKU Series": "ADP002 to ADP013", "Material": "High Impact PVC + Gold Pins", "Warranty": "12-Month Warranty" },
     description: "Versatile adapter selection covering HDMI, DVI, VGA, and DisplayPort requirements.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP002 - ADP013.png"
+    image: "assets/products/adapter/ADP002 - ADP013.png"
   },
   {
     id: "hw-adp-002",
     price: 25000,
     name: "HOWELL HDMI Female to Female Coupler Extender (ADP002)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 195,
     badge: "HDMI Coupler",
@@ -2182,14 +2182,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Coupler"], colors: ["Black"] },
     specs: { "SKU Code": "ADP002", "Connector": "HDMI Female to HDMI Female", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Sturdy female-to-female barrel connector with gold-plated pins.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP002.png"
+    image: "assets/products/adapter/ADP002.png"
   },
   {
     id: "hw-adp-003",
     price: 28000,
     name: "HOWELL HDMI Male to Mini HDMI Female Adapter (ADP003)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 140,
     badge: "Mini HDMI",
@@ -2199,14 +2199,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black"] },
     specs: { "SKU Code": "ADP003", "Connectors": "HDMI Male to Mini HDMI Female", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Essential adapter for tablets, camcorders, and graphics cards.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP003.png"
+    image: "assets/products/adapter/ADP003.png"
   },
   {
     id: "hw-adp-004",
     price: 28000,
     name: "HOWELL HDMI Male to Micro HDMI Female Adapter (ADP004)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 135,
     badge: "Micro HDMI",
@@ -2216,14 +2216,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black"] },
     specs: { "SKU Code": "ADP004", "Connectors": "HDMI Male to Micro HDMI Female", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Compatible with action cameras, Raspberry Pi 4, and ultrabooks.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP004.png"
+    image: "assets/products/adapter/ADP004.png"
   },
   {
     id: "hw-adp-005",
     price: 32000,
     name: "HOWELL DVI 24+1 Male to HDMI Female Adapter (ADP005)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 170,
     badge: "DVI to HDMI",
@@ -2233,14 +2233,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black Gold Plated"] },
     specs: { "SKU Code": "ADP005", "Connectors": "DVI-D 24+1 Male to HDMI Female", "Resolution": "1920x1200 / 1080P", "Warranty": "12-Month Warranty" },
     description: "Thumb screws secure firm connection to computer graphics ports.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP005.png"
+    image: "assets/products/adapter/ADP005.png"
   },
   {
     id: "hw-adp-006",
     price: 32000,
     name: "HOWELL DVI 24+1 Female to HDMI Male Adapter (ADP006)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 155,
     badge: "HDMI to DVI",
@@ -2250,14 +2250,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black Gold Plated"] },
     specs: { "SKU Code": "ADP006", "Connectors": "HDMI Male to DVI-D Female", "Resolution": "1080P 60Hz", "Warranty": "12-Month Warranty" },
     description: "Gold-plated pins ensure clean digital signal transmission.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP006.png"
+    image: "assets/products/adapter/ADP006.png"
   },
   {
     id: "hw-adp-007",
     price: 30000,
     name: "HOWELL VGA Male to DVI 24+5 Female Converter Adapter (ADP007)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 125,
     badge: "VGA to DVI",
@@ -2267,14 +2267,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["White / Black"] },
     specs: { "SKU Code": "ADP007", "Connectors": "VGA Male to DVI-I 24+5 Female", "Type": "Analog Passthrough", "Warranty": "12-Month Warranty" },
     description: "Molded housing with secure finger thumb screws.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP007.png"
+    image: "assets/products/adapter/ADP007.png"
   },
   {
     id: "hw-adp-008",
     price: 30000,
     name: "HOWELL VGA Female to DVI 24+5 Male Converter Adapter (ADP008)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 130,
     badge: "DVI to VGA",
@@ -2284,14 +2284,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["White / Black"] },
     specs: { "SKU Code": "ADP008", "Connectors": "DVI-I 24+5 Male to VGA Female", "Type": "Analog Passthrough", "Warranty": "12-Month Warranty" },
     description: "Converts DVI-I port on PC to standard 15-pin VGA monitor.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP008.png"
+    image: "assets/products/adapter/ADP008.png"
   },
   {
     id: "hw-adp-009",
     price: 42000,
     name: "HOWELL DisplayPort Male to HDMI Female Adapter (ADP009)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 185,
     badge: "DP to HDMI",
@@ -2301,14 +2301,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["Black"] },
     specs: { "SKU Code": "ADP009", "Connectors": "DisplayPort Male to HDMI Female", "Resolution": "4K 30Hz / 1080P", "Warranty": "12-Month Warranty" },
     description: "Latch button prevents accidental disconnection from GPU port.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP009.png"
+    image: "assets/products/adapter/ADP009.png"
   },
   {
     id: "hw-adp-010",
     price: 45000,
     name: "HOWELL Mini DisplayPort to HDMI Converter Adapter (ADP010)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 165,
     badge: "Mini DP HDMI",
@@ -2318,14 +2318,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["White"] },
     specs: { "SKU Code": "ADP010", "Connectors": "Mini DP Male to HDMI Female", "Resolution": "1080P / 4K 30Hz", "Warranty": "12-Month Warranty" },
     description: "Compact dongle for connecting MacBooks to meeting room displays.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP010.png"
+    image: "assets/products/adapter/ADP010.png"
   },
   {
     id: "hw-adp-011",
     price: 48000,
     name: "HOWELL DisplayPort Male to VGA Female Adapter (ADP011)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 150,
     badge: "DP to VGA",
@@ -2335,14 +2335,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["Black"] },
     specs: { "SKU Code": "ADP011", "Connectors": "DP Male to VGA 15-Pin Female", "Chipset": "Active Digital to Analog", "Warranty": "12-Month Warranty" },
     description: "Active digital conversion delivers crisp 1080P analog video.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP011.png"
+    image: "assets/products/adapter/ADP011.png"
   },
   {
     id: "hw-adp-012",
     price: 49000,
     name: "HOWELL Mini DisplayPort to VGA Converter Adapter (ADP012)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 140,
     badge: "Mini DP VGA",
@@ -2352,14 +2352,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["White"] },
     specs: { "SKU Code": "ADP012", "Connectors": "Mini DP to VGA Female", "Resolution": "1920x1200 / 1080P", "Warranty": "12-Month Warranty" },
     description: "Reliable classroom and office presentation companion.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP012.png"
+    image: "assets/products/adapter/ADP012.png"
   },
   {
     id: "hw-adp-013",
     price: 46000,
     name: "HOWELL DisplayPort Male to DVI Female Adapter (ADP013)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 135,
     badge: "DP to DVI",
@@ -2369,14 +2369,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["Black"] },
     specs: { "SKU Code": "ADP013", "Connectors": "DP Male to DVI-D Female", "Resolution": "1920x1080 Full HD", "Warranty": "12-Month Warranty" },
     description: "Direct digital video connection with locking DP latch.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP013.png"
+    image: "assets/products/adapter/ADP013.png"
   },
   {
     id: "hw-adp-014",
     price: 24000,
     name: "HOWELL USB 3.0 to Type-C OTG Metal Adapter (ADP014)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 4.9,
     reviewsCount: 220,
     badge: "OTG Metal",
@@ -2386,14 +2386,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Plug"], colors: ["Space Grey Metal"] },
     specs: { "SKU Code": "ADP014", "Speed": "USB 3.0 5Gbps", "Material": "Zinc Alloy Shell", "Warranty": "12-Month Warranty" },
     description: "Compact metal casing resistant to scratches and overheating.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP014.png"
+    image: "assets/products/adapter/ADP014.png"
   },
   {
     id: "hw-adp-015",
     price: 24000,
     name: "HOWELL Type-C to USB 3.0 Female OTG Adapter (ADP015)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 4.9,
     reviewsCount: 240,
     badge: "Type-C OTG",
@@ -2403,14 +2403,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Plug"], colors: ["Space Grey Metal"] },
     specs: { "SKU Code": "ADP015", "Interface": "Type-C to USB 3.0 A Female", "Speed": "5Gbps SuperSpeed", "Warranty": "12-Month Warranty" },
     description: "Instant OTG support for tablets and smartphones.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP015.png"
+    image: "assets/products/adapter/ADP015.png"
   },
   {
     id: "hw-adp-016",
     price: 18000,
     name: "HOWELL Micro USB to Type-C Adapter Converter (ADP016)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 175,
     badge: "Micro to Type-C",
@@ -2420,14 +2420,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Plug"], colors: ["Black / Silver"] },
     specs: { "SKU Code": "ADP016", "Connectors": "Micro USB F to Type-C M", "Support": "Charging & Sync", "Warranty": "12-Month Warranty" },
     description: "Compact plug converter with 56kÎ© pull-up safety resistor.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP016.png"
+    image: "assets/products/adapter/ADP016.png"
   },
   {
     id: "hw-adp-017",
     price: 18000,
     name: "HOWELL Type-C to Micro USB Adapter Converter (ADP017)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 160,
     badge: "Type-C to Micro",
@@ -2437,14 +2437,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Plug"], colors: ["Black / Silver"] },
     specs: { "SKU Code": "ADP017", "Connectors": "Type-C F to Micro USB M", "Warranty": "12-Month Warranty" },
     description: "Keep one Type-C charger for all your devices.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP017.png"
+    image: "assets/products/adapter/ADP017.png"
   },
   {
     id: "hw-adp-018",
     price: 22000,
     name: "HOWELL USB-A Male to USB-A Female 90-Degree Adapter (ADP018)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 4.8,
     reviewsCount: 130,
     badge: "90D USB-A",
@@ -2454,14 +2454,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black PVC"] },
     specs: { "SKU Code": "ADP018", "Angle": "90 Degree Right Angle", "Speed": "USB 3.0 5Gbps", "Warranty": "12-Month Warranty" },
     description: "Ideal for tight wall mounts and behind PC cases.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP018.png"
+    image: "assets/products/adapter/ADP018.png"
   },
   {
     id: "hw-adp-019",
     price: 20000,
     name: "HOWELL USB-A Female to Female Coupler Extension (ADP019)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 4.8,
     reviewsCount: 140,
     badge: "USB Coupler",
@@ -2471,14 +2471,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Coupler"], colors: ["Black"] },
     specs: { "SKU Code": "ADP019", "Connectors": "USB 3.0 Female to Female", "Speed": "5Gbps SuperSpeed", "Warranty": "12-Month Warranty" },
     description: "High-speed USB extension coupler with gold-plated pins.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP019.png"
+    image: "assets/products/adapter/ADP019.png"
   },
   {
     id: "hw-adp-020",
     price: 26000,
     name: "HOWELL 3.5mm Male to 6.35mm Female Gold Audio Adapter (ADP020)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 195,
     badge: "3.5 to 6.35",
@@ -2488,14 +2488,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Audio Plug"], colors: ["Full Gold Plated"] },
     specs: { "SKU Code": "ADP020", "Connectors": "3.5mm M to 6.35mm F", "Plating": "24K Gold", "Warranty": "12-Month Warranty" },
     description: "Solid brass construction with knurled grip pattern.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP020.png"
+    image: "assets/products/adapter/ADP020.png"
   },
   {
     id: "hw-adp-021",
     price: 26000,
     name: "HOWELL 6.35mm Male to 3.5mm Female Gold Audio Adapter (ADP021)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 205,
     badge: "6.35 to 3.5",
@@ -2505,14 +2505,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Audio Plug"], colors: ["Full Gold Plated"] },
     specs: { "SKU Code": "ADP021", "Connectors": "6.35mm M to 3.5mm F", "Plating": "24K Gold", "Warranty": "12-Month Warranty" },
     description: "Audiophile grade connection for electric instruments and mixers.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP021.png"
+    image: "assets/products/adapter/ADP021.png"
   },
   {
     id: "hw-adp-022",
     price: 25000,
     name: "HOWELL 3.5mm Female to Dual RCA Male Audio Splitter (ADP022)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 150,
     badge: "3.5F to 2RCA",
@@ -2522,14 +2522,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black / Red / White"] },
     specs: { "SKU Code": "ADP022", "Connectors": "3.5mm F to 2x RCA M", "Channels": "Stereo Left/Right", "Warranty": "12-Month Warranty" },
     description: "Connect mobile devices to vintage stereo receivers.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP022.png"
+    image: "assets/products/adapter/ADP022.png"
   },
   {
     id: "hw-adp-023",
     price: 25000,
     name: "HOWELL 2RCA Female to 3.5mm Male Stereo Adapter (ADP023)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 145,
     badge: "2RCA to 3.5M",
@@ -2539,14 +2539,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black Gold Plated"] },
     specs: { "SKU Code": "ADP023", "Connectors": "2x RCA F to 3.5mm M", "Warranty": "12-Month Warranty" },
     description: "Simple audio routing for soundcards and powered speakers.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP023.png"
+    image: "assets/products/adapter/ADP023.png"
   },
   {
     id: "hw-adp-024",
     price: 20000,
     name: "HOWELL RCA Female to RCA Female Coupler Joiner (ADP024)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 120,
     badge: "RCA Coupler",
@@ -2556,14 +2556,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Coupler"], colors: ["Gold / Silver"] },
     specs: { "SKU Code": "ADP024", "Connectors": "RCA Female to RCA Female", "Warranty": "12-Month Warranty" },
     description: "Compact barrel joiner for subwoofer or composite video cables.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP024.png"
+    image: "assets/products/adapter/ADP024.png"
   },
   {
     id: "hw-adp-025",
     price: 22000,
     name: "HOWELL Optical Toslink to 3.5mm Mini Toslink Adapter (ADP025)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 135,
     badge: "Mini Toslink",
@@ -2573,14 +2573,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Gold Plated Tip"] },
     specs: { "SKU Code": "ADP025", "Type": "Digital Optical Audio", "Warranty": "12-Month Warranty" },
     description: "Lossless S/PDIF digital fiber optic conversion.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP025.png"
+    image: "assets/products/adapter/ADP025.png"
   },
   {
     id: "hw-adp-026",
     price: 22000,
     name: "HOWELL Optical Toslink Female Coupler Adapter (ADP026)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 125,
     badge: "Toslink Coupler",
@@ -2590,14 +2590,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Coupler"], colors: ["Black Gold"] },
     specs: { "SKU Code": "ADP026", "Connectors": "Toslink F to Toslink F", "Warranty": "12-Month Warranty" },
     description: "Precision alignment sleeve protects the fiber optic lens.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP026.png"
+    image: "assets/products/adapter/ADP026.png"
   },
   {
     id: "hw-adp-027",
     price: 22000,
     name: "HOWELL 3.5mm Male to Female Right Angle 90D Adapter (ADP027)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 160,
     badge: "90D Audio",
@@ -2607,14 +2607,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Gold Plated"] },
     specs: { "SKU Code": "ADP027", "Pole": "4-Pole TRRS (Mic Supported)", "Angle": "90 Degree", "Warranty": "12-Month Warranty" },
     description: "Prevents bending fatigue on headphone wires plugged into phones.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP027.png"
+    image: "assets/products/adapter/ADP027.png"
   },
   {
     id: "hw-adp-028",
     price: 38000,
     name: "HOWELL Type-C to 3.5mm Headphone Jack DAC Adapter (ADP028)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 210,
     badge: "Type-C DAC",
@@ -2624,14 +2624,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Dongle 10cm"], colors: ["Silver Aluminum"] },
     specs: { "SKU Code": "ADP028", "DAC": "24-Bit / 96kHz Digital", "Connector": "USB-C to 3.5mm Female", "Warranty": "12-Month Warranty" },
     description: "Compatible with iPad, Samsung Galaxy, and Pixel devices.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP028.png"
+    image: "assets/products/adapter/ADP028.png"
   },
   {
     id: "hw-adp-029",
     price: 42000,
     name: "HOWELL Lightning to 3.5mm Headphone Jack Audio Adapter (ADP029)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 195,
     badge: "Lightning Audio",
@@ -2641,14 +2641,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Dongle 10cm"], colors: ["Pure White"] },
     specs: { "SKU Code": "ADP029", "Interface": "Lightning to 3.5mm F", "Warranty": "12-Month Warranty" },
     description: "High fidelity audio conversion with inline volume control support.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP029.png"
+    image: "assets/products/adapter/ADP029.png"
   },
   {
     id: "hw-adp-030",
     price: 20000,
     name: "HOWELL RJ45 Female to Female Network Coupler Joiner (ADP030)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 180,
     badge: "RJ45 Coupler",
@@ -2658,14 +2658,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Coupler"], colors: ["White / Black"] },
     specs: { "SKU Code": "ADP030", "Bandwidth": "Gigabit 1000Mbps", "Type": "RJ45 8P8C Coupler", "Warranty": "12-Month Warranty" },
     description: "Gold-plated 8P8C contacts ensure reliable network handoff.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP030.png"
+    image: "assets/products/adapter/ADP030.png"
   },
   {
     id: "hw-adp-031",
     price: 28000,
     name: "HOWELL RJ45 1 to 2 Ethernet Splitter Adapter (ADP031)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 160,
     badge: "RJ45 Splitter",
@@ -2675,14 +2675,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter"], colors: ["Black"] },
     specs: { "SKU Code": "ADP031", "Interface": "1 RJ45 In, 2 RJ45 Out", "Warranty": "12-Month Warranty" },
     description: "Convenient hardware network splitter.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP031.png"
+    image: "assets/products/adapter/ADP031.png"
   },
   {
     id: "hw-adp-032",
     price: 95000,
     name: "HOWELL USB 3.0 to Gigabit RJ45 Ethernet Adapter (ADP032)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 4.9,
     reviewsCount: 215,
     badge: "USB Gigabit LAN",
@@ -2692,14 +2692,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Dongle 15cm"], colors: ["Silver Aluminum"] },
     specs: { "SKU Code": "ADP032", "Speed": "10/100/1000 Mbps", "Interface": "USB 3.0 to RJ45", "Warranty": "12-Month Warranty" },
     description: "High-speed wired network connection for ultrabooks without LAN ports.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP032.png"
+    image: "assets/products/adapter/ADP032.png"
   },
   {
     id: "hw-adp-033",
     price: 98000,
     name: "HOWELL Type-C to Gigabit RJ45 Ethernet Lan Adapter (ADP033)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 5.0,
     reviewsCount: 230,
     badge: "Type-C LAN",
@@ -2709,14 +2709,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Dongle 15cm"], colors: ["Space Grey Aluminum"] },
     specs: { "SKU Code": "ADP033", "Speed": "1000 Mbps Gigabit", "Interface": "Type-C to RJ45", "Warranty": "12-Month Warranty" },
     description: "Low latency gaming and video conference network connectivity.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP033.png"
+    image: "assets/products/adapter/ADP033.png"
   },
   {
     id: "hw-adp-035",
     price: 75000,
     name: "HOWELL VGA to HDMI 1080P Converter with Audio Jack (ADP035)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.8,
     reviewsCount: 150,
     badge: "VGA to HDMI",
@@ -2726,14 +2726,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["Black"] },
     specs: { "SKU Code": "ADP035", "Input": "VGA + 3.5mm Audio", "Output": "HDMI 1080P", "Warranty": "12-Month Warranty" },
     description: "Breathes new life into older PCs by connecting them to modern HDMI TVs.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP035.png"
+    image: "assets/products/adapter/ADP035.png"
   },
   {
     id: "hw-adp-037",
     price: 68000,
     name: "HOWELL HDMI to VGA 1080P Active Converter Adapter (ADP037)",
     category: "adapter",
-    categoryName: "Adapters & Converters",
+    categoryName: "Adapter, Switch & Splitter",
     rating: 4.9,
     reviewsCount: 185,
     badge: "HDMI to VGA",
@@ -2743,14 +2743,14 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Adapter Dongle"], colors: ["Black"] },
     specs: { "SKU Code": "ADP037", "Input": "HDMI Male", "Output": "VGA 15-Pin Female", "Resolution": "1080P 60Hz", "Warranty": "12-Month Warranty" },
     description: "Essential meeting room dongle for business presentations.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP037.png"
+    image: "assets/products/adapter/ADP037.png"
   },
   {
     id: "hw-adp-038",
     price: 135000,
     name: "HOWELL Multiport Type-C 4-in-1 Hub HDMI VGA USB 3.0 (ADP038)",
-    category: "adapter",
-    categoryName: "Adapters & Converters",
+    category: "computer-acc",
+    categoryName: "Computer Acc",
     rating: 5.0,
     reviewsCount: 240,
     badge: "4-in-1 Hub",
@@ -2760,7 +2760,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["Hub 15cm Cable"], colors: ["Space Grey Aluminum"] },
     specs: { "SKU Code": "ADP038", "Ports": "HDMI 4K, VGA 1080P, USB 3.0, PD 87W", "Warranty": "12-Month Warranty" },
     description: "One USB-C port unlocks complete workstation connectivity.",
-    image: "assets/Produk/Produk Batch 1/7. Adapter/ADP038.png"
+    image: "assets/products/adapter/ADP038.png"
   },
   {
     id: "hw-dp-8k-dp0203",
@@ -2777,7 +2777,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DP0203", "Speed": "32.4 Gbps / 8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "G-Sync and FreeSync gaming monitor link.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0203.png"
+    image: "assets/products/dp-cable/DP0203.png"
   },
   {
     id: "hw-dp-fo-8k-dp0303",
@@ -2794,7 +2794,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["20M"], colors: ["Zinc Alloy Shell"] },
     specs: { "SKU Code": "DP0303", "Core": "Active Optic Fiber", "Warranty": "12-Month Warranty" },
     description: "Professional workstation and multi-monitor optical DP link.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0303.png"
+    image: "assets/products/dp-cable/DP0303.png"
   },
   {
     id: "hw-dp-16k-dp0403",
@@ -2811,7 +2811,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Space Grey Metal"] },
     specs: { "SKU Code": "DP0403", "Bandwidth": "80 Gbps UHBR10", "Resolution": "16K 60Hz / 8K 120Hz", "Warranty": "12-Month Warranty" },
     description: "Extreme bandwidth for VR headsets and high-end visual design monitors.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0403.png"
+    image: "assets/products/dp-cable/DP0403.png"
   },
   {
     id: "hw-dp-braid-dp0503",
@@ -2828,7 +2828,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black/Silver Braid"] },
     specs: { "SKU Code": "DP0503", "Jacket": "High Density Braid", "Resolution": "8K 60Hz / 4K 144Hz", "Warranty": "12-Month Warranty" },
     description: "Abrasion resistant braided jacket protects against pet chews and friction.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0503.png"
+    image: "assets/products/dp-cable/DP0503.png"
   },
   {
     id: "hw-dp-minidp-dp0703",
@@ -2845,7 +2845,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DP0703", "Connectors": "Mini DP Male to Standard DP Male", "Resolution": "8K 60Hz / 4K 144Hz", "Warranty": "12-Month Warranty" },
     description: "Flawless gaming connection from Surface or ThinkPad to gaming screen.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0703.png"
+    image: "assets/products/dp-cable/DP0703.png"
   },
   {
     id: "hw-dp-hdmi-dp0803",
@@ -2862,7 +2862,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DP0803", "Direction": "DisplayPort Source to HDMI Sink", "Resolution": "4K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Smooth 4K 60Hz output without needing separate adapters.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0803.png"
+    image: "assets/products/dp-cable/DP0803.png"
   },
   {
     id: "hw-dp-dvi-dp0903",
@@ -2879,7 +2879,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DP0903", "Connectors": "DP Male to DVI-D 24+1 Male", "Resolution": "1920x1080 Full HD", "Warranty": "12-Month Warranty" },
     description: "Direct PC to DVI monitor interconnect.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP0903.png"
+    image: "assets/products/dp-cable/DP0903.png"
   },
   {
     id: "hw-dp-optic-dp1006",
@@ -2896,7 +2896,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["15M"], colors: ["Metallic Shell"] },
     specs: { "SKU Code": "DP1006", "Length": "15 Meters Optical", "Resolution": "8K 60Hz", "Warranty": "12-Month Warranty" },
     description: "Zero latency and electromagnetic immunity across 15 meters.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP1006.png"
+    image: "assets/products/dp-cable/DP1006.png"
   },
   {
     id: "hw-dp-minihdmi-dp1203",
@@ -2913,7 +2913,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["White / Black"] },
     specs: { "SKU Code": "DP1203", "Connectors": "Mini DP to HDMI Male", "Resolution": "4K 30Hz / 1080P", "Warranty": "12-Month Warranty" },
     description: "Simple plug-and-play direct connection.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP1203.png"
+    image: "assets/products/dp-cable/DP1203.png"
   },
   {
     id: "hw-dp-240hz-dp1303",
@@ -2930,7 +2930,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Cyber Black"] },
     specs: { "SKU Code": "DP1303", "Refresh Rates": "240Hz (1080P), 165Hz (2K), 144Hz (4K)", "Warranty": "12-Month Warranty" },
     description: "Smooth frame pacing for competitive esports tournament play.",
-    image: "assets/Produk/Produk Batch 1/8. DP Cable/DP1303.png"
+    image: "assets/products/dp-cable/DP1303.png"
   },
   {
     id: "hw-dvi-fo-20m",
@@ -2947,7 +2947,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["20M"], colors: ["Gold Casing"] },
     specs: { "SKU Code": "DVI0103", "Resolution": "2560x1600 Dual-Link", "Warranty": "12-Month Warranty" },
     description: "Zero signal degradation optical DVI extension link.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/DVI0103.png"
+    image: "assets/products/dvi-cable/DVI0103.png"
   },
   {
     id: "hw-dvi-dual-link-2m",
@@ -2964,7 +2964,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DVI0203", "Ferrite Cores": "Dual Anti-Interference", "Warranty": "12-Month Warranty" },
     description: "Stable DVI monitor connection for desktop PCs.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/DVI0203.png"
+    image: "assets/products/dvi-cable/DVI0203.png"
   },
   {
     id: "hw-dvi-braid-dvi0403",
@@ -2981,7 +2981,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black/Grey Braid"] },
     specs: { "SKU Code": "DVI0403", "Jacket": "High Density Nylon Braid", "Resolution": "2560x1600", "Warranty": "12-Month Warranty" },
     description: "Tough exterior protects against desk pinch points.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/DVI0403.png"
+    image: "assets/products/dvi-cable/DVI0403.png"
   },
   {
     id: "hw-dvi-vga-dvi0503",
@@ -2998,7 +2998,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DVI0503", "Connectors": "DVI-I 24+5 to VGA 15-Pin", "Resolution": "1080P Full HD", "Warranty": "12-Month Warranty" },
     description: "Direct cable eliminating the need for bulky adapter blocks.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/DVI0503.png"
+    image: "assets/products/dvi-cable/DVI0503.png"
   },
   {
     id: "hw-dvi-hd-dvi0601",
@@ -3015,7 +3015,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.5M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "DVI0601", "Length": "1.5 Meters", "Resolution": "2560x1600", "Warranty": "12-Month Warranty" },
     description: "Clean cable management for office workstations.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/DVI0601.png"
+    image: "assets/products/dvi-cable/DVI0601.png"
   },
   {
     id: "hw-dvi-hdmi-hd0102",
@@ -3032,7 +3032,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["1.5M"], colors: ["Black PVC"] },
     specs: { "SKU Code": "HD0102", "Direction": "Bi-Directional", "Resolution": "1080P 60Hz", "Warranty": "12-Month Warranty" },
     description: "Connect Raspberry Pi, PlayStation, or PC to DVI monitors.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/HD0102.png"
+    image: "assets/products/dvi-cable/HD0102.png"
   },
   {
     id: "hw-dvi-hdmi-hd0203",
@@ -3049,7 +3049,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Black / Gold"] },
     specs: { "SKU Code": "HD0203", "Plating": "24K Gold Plated Contacts", "Resolution": "1920x1200 / 1080P", "Warranty": "12-Month Warranty" },
     description: "High-durability gold connectors for frequent plugging and unplugging.",
-    image: "assets/Produk/Produk Batch 1/9. DVI Cable/HD0203.png"
+    image: "assets/products/dvi-cable/HD0203.png"
   },
   {
     id: "hw-vga-vga0106",
@@ -3066,7 +3066,7 @@ const HOWELL_PRODUCTS = [
     variants: { lengths: ["2M"], colors: ["Industrial Black"] },
     specs: { "SKU Code": "VGA0106", "Conductor": "3+6 OFC Pure Copper", "Ferrite Cores": "Dual Anti-Interference Chokes", "Resolution": "1920x1080 Full HD", "Warranty": "12-Month Warranty" },
     description: "Anti-ghosting coaxial wiring delivers ghost-free video on projectors and monitors.",
-    image: "assets/Produk/Produk Batch 1/10. VGA Cable/VGA0106.png"
+    image: "assets/products/vga-cable/VGA0106.png"
   }
 ];
 

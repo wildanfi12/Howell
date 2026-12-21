@@ -1,0 +1,846 @@
+/* ============================================================
+TYPOGRAPHY: STRICTLY 3 FONTS ONLY (UPRIGHT & CRISP — NO ITALIC)
+1. SF Pro Display (Display / Headings)
+2. SF Pro Text (Body / Interface / Numbers)
+3. sans-serif (Universal System Fallback)
+Supported Weights: 300 (Light), 400 (Regular), 500 (Medium),
+600 (Semibold), 700 (Bold), 800 (Extrabold), 900 (Black)
+============================================================ */
+
+/* ── SF Pro Display Weights (Normal / Upright) ── */
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 300;
+src: local('SF Pro Display Light'), local('SFProDisplay-Light'), local('.SFUIDisplay-Light'), local('SF Pro Display');
+}
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 400;
+src: local('SF Pro Display Regular'), local('SFProDisplay-Regular'), local('.SFUIDisplay-Regular'), local('SF Pro Display');
+}
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 500;
+src: local('SF Pro Display Medium'), local('SFProDisplay-Medium'), local('.SFUIDisplay-Medium'), local('SF Pro Display');
+}
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 600;
+src: local('SF Pro Display Semibold'), local('SFProDisplay-Semibold'), local('.SFUIDisplay-Semibold'), local('SF Pro Display');
+}
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 700;
+src: local('SF Pro Display Bold'), local('SFProDisplay-Bold'), local('.SFUIDisplay-Bold'), local('SF Pro Display');
+}
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 800;
+src: local('SF Pro Display Heavy'), local('SFProDisplay-Heavy'), local('.SFUIDisplay-Heavy'), local('SF Pro Display');
+}
+@font-face {
+font-family: 'SF Pro Display';
+font-style: normal;
+font-weight: 900;
+src: local('SF Pro Display Black'), local('SFProDisplay-Black'), local('.SFUIDisplay-Black'), local('SF Pro Display');
+}
+
+/* ── SF Pro Text Weights (Normal / Upright) ── */
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 300;
+src: local('SF Pro Text Light'), local('SFProText-Light'), local('.SFUIText-Light'), local('SF Pro Text');
+}
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 400;
+src: local('SF Pro Text Regular'), local('SFProText-Regular'), local('.SFUIText-Regular'), local('SF Pro Text');
+}
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 500;
+src: local('SF Pro Text Medium'), local('SFProText-Medium'), local('.SFUIText-Medium'), local('SF Pro Text');
+}
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 600;
+src: local('SF Pro Text Semibold'), local('SFProText-Semibold'), local('.SFUIText-Semibold'), local('SF Pro Text');
+}
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 700;
+src: local('SF Pro Text Bold'), local('SFProText-Bold'), local('.SFUIText-Bold'), local('SF Pro Text');
+}
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 800;
+src: local('SF Pro Text Heavy'), local('SFProText-Heavy'), local('.SFUIText-Heavy'), local('SF Pro Text');
+}
+@font-face {
+font-family: 'SF Pro Text';
+font-style: normal;
+font-weight: 900;
+src: local('SF Pro Text Black'), local('SFProText-Black'), local('.SFUIText-Black'), local('SF Pro Text');
+}
+
+/* ── Typography Weight Helper Classes (Always Upright) ── */
+.font-light, .weight-light { font-weight: 300 !important; font-style: normal !important; }
+.font-normal, .weight-regular { font-weight: 400 !important; font-style: normal !important; }
+.font-medium, .weight-medium { font-weight: 500 !important; font-style: normal !important; }
+.font-semibold, .weight-semibold { font-weight: 600 !important; font-style: normal !important; }
+.font-bold, .weight-bold { font-weight: 700 !important; font-style: normal !important; }
+.font-extrabold, .weight-extrabold { font-weight: 800 !important; font-style: normal !important; }
+.font-black, .weight-black { font-weight: 900 !important; font-style: normal !important; }
+
+/* Enforce upright non-italic style universally across website */
+*, *::before, *::after, html, body, p, span, h1, h2, h3, h4, h5, h6, a, button, input, select, textarea, div, table, th, td {
+font-style: normal !important;
+}
+
+
+:root {
+  /* ── Apple-Inspired Typography System Tokens ──────────────── */
+  --font-family-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+
+  --font-display: var(--font-family-display);
+  --font-primary: var(--font-family-body);
+  --font-mono: var(--font-family-mono);
+
+  --color-text-primary: #1d1d1f;
+  --color-text-secondary: #6e6e73;
+  --color-text-tertiary: #86868b;
+  --color-text-inverse: #f5f5f7;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-primary);
+  background: #f1f5f9;
+  color: #111111;
+  font-size: 11px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+/* Screen-only Interactive Header / Toolbar */
+.screen-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 14px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border-bottom: 2px solid #FFC700;
+}
+
+.toolbar-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toolbar-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.toolbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.toolbar-brand-badge {
+  background: #FFC700;
+  color: #000000;
+  font-weight: 800;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.toolbar-title {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #ffffff;
+}
+
+.toolbar-stats {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Language Switcher Pills */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 9999px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+.lang-btn:hover {
+  color: #ffffff;
+}
+.lang-btn.active {
+  background: #FFC700;
+  color: #000000;
+  font-weight: 800;
+}
+
+.btn-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  border: none;
+  font-family: inherit;
+}
+
+.btn-print-primary {
+  background: #FFC700;
+  color: #000000;
+  box-shadow: 0 2px 8px rgba(255, 199, 0, 0.4);
+}
+.btn-print-primary:hover {
+  background: #eab308;
+  transform: translateY(-1px);
+}
+
+.btn-print-all {
+  background: #1e293b;
+  color: #FFC700;
+  border: 1px solid #334155;
+}
+.btn-print-all:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+.btn-back {
+  background: #334155;
+  color: #f8fafc;
+}
+.btn-back:hover {
+  background: #475569;
+}
+
+.toolbar-filters-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.filter-select {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-family: inherit;
+  outline: none;
+  cursor: pointer;
+  min-width: 220px;
+}
+.filter-select:focus {
+  border-color: #FFC700;
+}
+
+.search-box {
+  position: relative;
+  flex: 1;
+  max-width: 380px;
+  min-width: 200px;
+}
+
+.search-input {
+  width: 100%;
+  background: #1e293b;
+  color: #ffffff;
+  border: 1px solid #475569;
+  padding: 6px 32px 6px 12px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-family: inherit;
+  outline: none;
+}
+.search-input:focus {
+  border-color: #FFC700;
+  background: #0f172a;
+}
+.search-input::placeholder {
+  color: #64748b;
+}
+
+.search-clear {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  display: none;
+}
+
+/* Category Quick Chips */
+.category-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: thin;
+}
+
+.chip-btn {
+  background: #1e293b;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+.chip-btn:hover {
+  background: #334155;
+  color: #ffffff;
+}
+.chip-btn.active {
+  background: #FFC700;
+  color: #000000;
+  border-color: #FFC700;
+  font-weight: 800;
+}
+
+/* Main Printable Catalog Sheet Wrapper */
+.catalog-wrapper {
+  max-width: 1080px;
+  margin: 28px auto 40px auto;
+  background: #ffffff;
+  padding: 36px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Catalog Header */
+.header-box {
+  border-bottom: 3px solid #111827;
+  padding-bottom: 14px;
+  margin-bottom: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.brand-title {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #111827;
+  line-height: 1.1;
+}
+
+.catalog-subtitle {
+  font-size: 12px;
+  font-weight: 800;
+  color: #000000;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin: 6px 0 0 0;
+}
+
+.company-meta {
+  font-size: 8.8px;
+  letter-spacing: -0.15px;
+  color: #4b5563;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: baseline;
+  width: 100%;
+  gap: 12px;
+}
+
+.company-meta span {
+  white-space: nowrap;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.company-meta span:last-child {
+  text-align: right;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.edition-badge {
+  background: #111827;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 6px;
+  letter-spacing: 0.3px;
+}
+
+.header-summary-text {
+  font-size: 11px;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Category Section */
+.category-section {
+  margin-bottom: 26px;
+  page-break-inside: auto;
+  break-inside: auto;
+}
+
+.category-header {
+  background: #111116;
+  color: #ffffff;
+  padding: 9px 16px;
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #FFC700;
+  page-break-after: avoid !important;
+  page-break-inside: avoid !important;
+  break-after: avoid !important;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+.category-title {
+  font-weight: 800;
+  font-size: 12.5px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.category-bullet {
+  color: #FFC700;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.category-count {
+  font-size: 11px;
+  font-weight: 700;
+  color: #FFC700;
+  letter-spacing: 0.2px;
+}
+
+/* Catalog Table */
+.catalog-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 11px;
+}
+
+.catalog-table thead {
+  display: table-header-group;
+}
+
+.catalog-table th {
+  background-color: #FFC700 !important;
+  color: #000000 !important;
+  font-weight: 800;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 9px 12px;
+  border: 2px solid #ffffff !important;
+  text-align: center;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+.catalog-table td {
+  padding: 8px 12px;
+  border: 2px solid #ffffff !important;
+  vertical-align: middle;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+  overflow: hidden;
+  word-wrap: break-word;
+}
+
+.catalog-table tr {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+/* Alternating rows */
+.catalog-table tr.row-odd td {
+  background-color: #FFFFFF !important;
+}
+
+.catalog-table tr.row-even td {
+  background-color: #ECEFF1 !important;
+}
+
+/* Columns Width & Alignment */
+.col-sku {
+  width: 15%;
+  text-align: center;
+  font-size: 11px;
+}
+
+th.col-sku {
+  font-family: var(--font-primary);
+  font-weight: 700;
+}
+
+td.col-sku {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: normal;
+}
+
+.col-desc {
+  width: 54%;
+  text-align: left;
+  padding-left: 16px !important;
+}
+
+.product-name {
+  font-weight: 700;
+  color: #111827;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.product-spec {
+  font-size: 9.5px;
+  color: #4b5563;
+  margin-top: 2px;
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.col-len {
+  width: 15%;
+  text-align: center;
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 11px;
+}
+
+.col-qty {
+  width: 16%;
+  text-align: center;
+  font-weight: 700;
+  color: #1f2937;
+  font-size: 11px;
+}
+
+/* Catalog Footer */
+.catalog-footer {
+  border-top: 2px solid #111827;
+  padding-top: 14px;
+  margin-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  color: #4b5563;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* Empty state */
+.no-results {
+  padding: 36px 16px;
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  background: #f8fafc;
+  border-radius: 6px;
+  border: 1px dashed #cbd5e1;
+  margin: 16px 0;
+}
+
+/* Responsive Screen Styling */
+@media screen and (max-width: 768px) {
+  .screen-toolbar {
+    padding: 12px 14px;
+  }
+  .toolbar-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .toolbar-actions {
+    width: 100%;
+  }
+  .btn-action {
+    flex: 1;
+    justify-content: center;
+    padding: 7px 12px;
+    font-size: 11px;
+  }
+  .toolbar-filters-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-select {
+    min-width: 100%;
+  }
+  .search-box {
+    max-width: 100%;
+  }
+  .catalog-wrapper {
+    margin: 12px auto 24px auto;
+    padding: 18px 14px;
+  }
+  .header-box {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .header-right {
+    text-align: left;
+  }
+  .company-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  .company-meta span {
+    white-space: normal;
+  }
+  .category-section {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .catalog-table {
+    min-width: 580px;
+  }
+  .col-sku {
+    white-space: nowrap;
+  }
+}
+
+/* PRINT SPECIFIC STYLING */
+@media print {
+  .screen-toolbar {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 9.5px !important;
+  }
+
+  .catalog-wrapper {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 10mm 8mm;
+  }
+
+  .header-box {
+    margin-bottom: 14px !important;
+    padding-bottom: 10px !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  .category-section {
+    margin-bottom: 14px !important;
+  }
+
+  .category-header {
+    background: #111116 !important;
+    color: #ffffff !important;
+    border-left: 5px solid #FFC700 !important;
+    padding: 7px 12px !important;
+    page-break-after: avoid !important;
+    page-break-inside: avoid !important;
+    break-after: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .category-title {
+    font-size: 11px !important;
+  }
+
+  .category-count {
+    font-size: 10px !important;
+    color: #FFC700 !important;
+  }
+
+  .catalog-table {
+    page-break-inside: auto !important;
+    break-inside: auto !important;
+    margin-bottom: 12px !important;
+    font-size: 9.5px !important;
+  }
+
+  .catalog-table thead {
+    display: table-header-group !important;
+  }
+
+  .catalog-table th {
+    background-color: #FFC700 !important;
+    color: #000000 !important;
+    padding: 6px 8px !important;
+    font-size: 10px !important;
+    border: 2px solid #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .catalog-table td {
+    padding: 5px 8px !important;
+    font-size: 9.5px !important;
+    border: 2px solid #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .product-name {
+    font-size: 9.5px !important;
+  }
+
+  .product-spec {
+    font-size: 8.5px !important;
+  }
+
+  .catalog-table tr {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  .catalog-table tr.row-odd td {
+    background-color: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .catalog-table tr.row-even td {
+    background-color: #ECEFF1 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .catalog-footer {
+    margin-top: 18px !important;
+    padding-top: 8px !important;
+    font-size: 9px !important;
+  }
+}

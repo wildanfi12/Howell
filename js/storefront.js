@@ -1,0 +1,822 @@
+/* ==========================================================================
+   HOWELL INDONESIA - SIGNATURE STOREFRONT CONTROLLER (v4)
+   Hero Spotlight | 4 Hero + 1 Slow Moving | New Arrival | 9 Categories
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  const WA_CS_NUMBER = "6281188031976";
+  const STORAGE_KEY = "howell_v2_inquiry";
+  const PAGE_SIZE = 20;
+
+  // ── Pengaturan Mudah untuk Tim HOWELL ─────────────────────────────────────
+  // 4 Hero Produk + 1 Produk Slow Moving (disisipkan di posisi ke-4 agar natural)
+  const HERO_SHOWCASE_SLOTS = [
+    { id: "hw-hdmi-8k-gold-h0403", tag: "HDMI 8K" },
+    { id: "hw-patch-cat8-flat-yellow", tag: "LAN Cat 8" },
+    { id: "hw-dp-16k-dp0403", tag: "DisplayPort" },
+    { id: "hw-dvi-fo-20m", tag: "DVI Fiber Optic" }, // 1 produk slow moving (high-value optic B2B)
+    { id: "hw-charger-gan-65w", tag: "Charger GaN 65W" }
+  ];
+
+  // Produk Baru / New Arrival
+  const NEW_PRODUCT_IDS = [
+    "hw-dp-16k-dp0403",
+    "hw-hdmi-8k-pro-h2303",
+    "hw-charger-gan-65w",
+    "hw-adp-038"
+  ];
+
+  // Slide Produk pada panggung Hero Utama (Obsidian Banner)
+  const HERO_STAGE_IDS = [
+    "hw-hdmi-8k-gold-h0403",
+    "hw-patch-cat8-flat-yellow",
+    "hw-dp-16k-dp0403",
+    "hw-charger-gan-65w"
+  ];
+
+  const state = {
+    activeCategory: "all",
+    searchQuery: "",
+    sortBy: "relevance",
+    visibleCount: PAGE_SIZE,
+    stageIndex: 0,
+    stagePaused: false,
+    inquiry: loadInquiry()
+  };
+
+  const CATEGORY_ICONS = {
+    "patch-cable": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>`,
+    "hdmi-video": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="12" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>`,
+    "displayport": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>`,
+    "dvi-vga": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="7" cy="11" r="1"/><circle cx="12" cy="11" r="1"/><circle cx="17" cy="11" r="1"/><line x1="7" y1="15" x2="17" y2="15"/></svg>`,
+    "audio": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
+    "power-cable": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a6 6 0 0 1-12 0V8z"/></svg>`,
+    "adapter": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>`,
+    "gadget-acc": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>`,
+    "computer-acc": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>`
+  };
+
+  function getProducts() {
+    return typeof HOWELL_PRODUCTS !== "undefined" ? HOWELL_PRODUCTS : [];
+  }
+
+  function getCategories() {
+    return typeof HOWELL_CATEGORIES !== "undefined" ? HOWELL_CATEGORIES : [];
+  }
+
+  function formatPrice(val) {
+    if (typeof window.formatRupiah === "function") return window.formatRupiah(val);
+    return "Rp " + Math.round(val || 0).toLocaleString("id-ID");
+  }
+
+  function escapeHtml(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function encodeAssetPath(p) {
+    if (!p) return "assets/brand/howell-logo.png";
+    return p.split("/").map(encodeURIComponent).join("/");
+  }
+
+  function loadInquiry() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveInquiry() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.inquiry));
+    } catch {}
+    updateInquiryBadges();
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("is-visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2400);
+  }
+
+  function scrollToSection(selector) {
+    const el = typeof selector === "string" ? document.querySelector(selector) : selector;
+    if (!el) return;
+    const header = document.getElementById("site-header");
+    const offset = header ? header.offsetHeight + 12 : 90;
+    const top = el.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+
+  // ── Category Strip, Mobile Menu, Chips & Collections ──────────────────────
+  function renderCategoryMenus() {
+    const cats = getCategories();
+
+    const mobileCats = document.getElementById("mobile-category-list");
+    if (mobileCats) {
+      const chevron = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`;
+      mobileCats.innerHTML = cats
+        .map(
+          cat =>
+            `<li><button type="button" class="cat-sidebar-btn" data-filter-category="${escapeHtml(cat.id)}"><span>${escapeHtml(cat.name)}</span>${chevron}</button></li>`
+        )
+        .join("");
+    }
+
+    const footerList = document.getElementById("footer-category-links");
+    if (footerList) {
+      footerList.innerHTML = cats
+        .slice(0, 6)
+        .map(
+          cat =>
+            `<li><button type="button" class="footer-link" data-filter-category="${escapeHtml(cat.id)}">${escapeHtml(cat.name)}</button></li>`
+        )
+        .join("");
+    }
+
+    renderCategoryChips();
+    renderCollectionsGrid();
+  }
+
+  function renderCategoryChips() {
+    const wrap = document.getElementById("catalog-category-chips");
+    if (wrap) {
+      const cats = getCategories();
+      const isAll = state.activeCategory === "all";
+      wrap.innerHTML =
+        `<button type="button" role="tab" aria-selected="${isAll}" class="chip-btn ${isAll ? "is-active" : ""}" data-filter-category="all" data-no-scroll="true">Semua</button>` +
+        cats
+          .map(cat => {
+            const active = state.activeCategory === cat.id;
+            return `<button type="button" role="tab" aria-selected="${active}" class="chip-btn ${active ? "is-active" : ""}" data-filter-category="${escapeHtml(cat.id)}" data-no-scroll="true">${escapeHtml(cat.name)}</button>`;
+          })
+          .join("");
+    }
+
+    document.querySelectorAll(".cat-sidebar-btn[data-filter-category]").forEach(btn => {
+      btn.classList.toggle("is-active", btn.getAttribute("data-filter-category") === state.activeCategory);
+    });
+  }
+
+  function renderCollectionsGrid() {
+    const grid = document.getElementById("collections-grid");
+    if (!grid) return;
+    const cats = getCategories();
+    grid.innerHTML = cats
+      .map(cat => {
+        const icon = CATEGORY_ICONS[cat.id] || CATEGORY_ICONS["adapter"];
+        return `
+          <div class="collection-card">
+            <div class="collection-icon">${icon}</div>
+            <div class="collection-body">
+              <h3 class="collection-title">${escapeHtml(cat.name)}</h3>
+              <p class="collection-desc">${escapeHtml(cat.desc || "")}</p>
+              <button type="button" class="collection-cta" data-filter-category="${escapeHtml(cat.id)}">Lihat ${escapeHtml(cat.name)} &raquo;</button>
+            </div>
+          </div>`;
+      })
+      .join("");
+  }
+
+  // ── Product Card Builder ──────────────────────────────────────────────────
+  function createProductCardHtml(product, opts) {
+    const options = opts || {};
+    const imgSrc = encodeAssetPath(product.image);
+    const safeName = escapeHtml(product.name);
+    const safeSku = escapeHtml(product.sku || "-");
+    const safeId = escapeHtml(product.id);
+    const pdpUrl = `product.html?id=${encodeURIComponent(product.id)}`;
+    const badgeLabel = options.badgeLabel || product.badge || "";
+    const badgeClass = options.badgeVariant === "new" ? "product-badge product-badge--new" : "product-badge";
+    const badgeHtml = badgeLabel ? `<span class="${badgeClass}">${escapeHtml(badgeLabel)}</span>` : "";
+
+    return `
+      <article class="product-card" data-product-id="${safeId}">
+        <div class="product-media">
+          ${badgeHtml}
+          <a href="${pdpUrl}" class="product-media-btn" aria-label="Lihat detail ${safeName}">
+            <img src="${imgSrc}" alt="${safeName}" width="240" height="240" loading="lazy" decoding="async" onerror="this.src='assets/brand/howell-logo.png'">
+          </a>
+          <div class="product-hover-actions">
+            <button type="button" class="product-icon-btn" data-add-inquiry="${safeId}" aria-label="Tambah ${safeName} ke Keranjang" title="Tambah ke Keranjang">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </button>
+            <button type="button" class="product-icon-btn" data-open-product="${safeId}" aria-label="Lihat cepat ${safeName}" title="Quick View">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-body">
+          <a href="${pdpUrl}" class="product-title-btn">${safeName}</a>
+          <div class="product-sku">SKU: ${safeSku}</div>
+          <div class="product-price">${formatPrice(product.price)}</div>
+          <div class="product-mobile-actions">
+            <a href="${pdpUrl}" class="btn-outline-pill">Detail</a>
+            <button type="button" class="btn-primary-pill" data-add-inquiry="${safeId}">+ Keranjang</button>
+          </div>
+        </div>
+      </article>`;
+  }
+
+  // ── Full-Bleed Editorial Studio Hero ──────────────────────────────────────
+  function initEditorialHero() {
+    const hero = document.getElementById("hero-editorial");
+    const slides = Array.from(document.querySelectorAll(".hero-ed-slide"));
+    const tabs = Array.from(document.querySelectorAll(".hero-ed-tab"));
+    if (!hero || slides.length === 0) return;
+
+    const goTo = idx => {
+      state.stageIndex = (idx + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("is-active", i === state.stageIndex));
+      tabs.forEach((t, i) => {
+        const active = i === state.stageIndex;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+    };
+
+    const prev = document.getElementById("hero-prev");
+    const next = document.getElementById("hero-next");
+    if (prev) prev.addEventListener("click", () => goTo(state.stageIndex - 1));
+    if (next) next.addEventListener("click", () => goTo(state.stageIndex + 1));
+    tabs.forEach(t => t.addEventListener("click", () => goTo(Number(t.getAttribute("data-ed-tab")))));
+
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduced) {
+      hero.addEventListener("mouseenter", () => (state.stagePaused = true));
+      hero.addEventListener("mouseleave", () => (state.stagePaused = false));
+      hero.addEventListener("focusin", () => (state.stagePaused = true));
+      hero.addEventListener("focusout", () => (state.stagePaused = false));
+      setInterval(() => {
+        if (!state.stagePaused && !document.hidden) goTo(state.stageIndex + 1);
+      }, 6000);
+    }
+  }
+
+  // ── Hero Products (4 Hero + 1 Slow Moving) & New Products ─────────────────
+  function renderHeroAndNewSections() {
+    const products = getProducts();
+
+    const heroGrid = document.getElementById("hero-products-grid");
+    if (heroGrid) {
+      const items = HERO_SHOWCASE_SLOTS
+        .map(slot => {
+          const p = products.find(x => x.id === slot.id);
+          return p ? { product: p, tag: slot.tag } : null;
+        })
+        .filter(Boolean);
+      heroGrid.innerHTML = items.map(item => createProductCardHtml(item.product, { badgeLabel: item.tag })).join("");
+    }
+
+    const newGrid = document.getElementById("new-products-grid");
+    if (newGrid) {
+      const newItems = NEW_PRODUCT_IDS.map(id => products.find(x => x.id === id)).filter(Boolean);
+      newGrid.innerHTML = newItems.map(p => createProductCardHtml(p, { badgeLabel: "BARU", badgeVariant: "new" })).join("");
+    }
+  }
+
+  // ── Catalog Filtering, Sorting & Pagination ───────────────────────────────
+  function getFilteredProducts() {
+    const q = state.searchQuery.trim().toLowerCase();
+    let list = getProducts().filter(p => {
+      if (state.activeCategory !== "all" && p.category !== state.activeCategory) return false;
+      if (!q) return true;
+      const hay = [p.name, p.sku, p.tagline, p.categoryName, p.summary, p.badge].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (state.sortBy === "sku") {
+      list = [...list].sort((a, b) => (a.sku || "").localeCompare(b.sku || ""));
+    } else if (state.sortBy === "name") {
+      list = [...list].sort((a, b) => (a.name || "").localeCompare(b.name || ""));
+    } else if (state.sortBy === "price-asc") {
+      list = [...list].sort((a, b) => (a.price || 0) - (b.price || 0));
+    } else if (state.sortBy === "price-desc") {
+      list = [...list].sort((a, b) => (b.price || 0) - (a.price || 0));
+    }
+    return list;
+  }
+
+  function renderCatalog() {
+    const grid = document.getElementById("catalog-grid");
+    const countEl = document.getElementById("catalog-count");
+    const moreWrap = document.getElementById("catalog-load-more");
+    const banner = document.getElementById("active-filter-banner");
+    const bannerText = document.getElementById("active-filter-text");
+    if (!grid) return;
+
+    const filtered = getFilteredProducts();
+    if (countEl) countEl.textContent = `${filtered.length} produk`;
+
+    if (banner && bannerText) {
+      const notes = [];
+      if (state.activeCategory !== "all") {
+        const cat = getCategories().find(c => c.id === state.activeCategory);
+        if (cat) notes.push(`Kategori: ${cat.name}`);
+      }
+      if (state.searchQuery.trim()) {
+        notes.push(`Pencarian: "${state.searchQuery.trim()}"`);
+      }
+      if (notes.length > 0) {
+        bannerText.textContent = `Filter aktif (${notes.join(" | ")}) - ${filtered.length} hasil ditemukan`;
+        banner.classList.add("is-visible");
+      } else {
+        banner.classList.remove("is-visible");
+      }
+    }
+
+    renderCategoryChips();
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `
+        <div class="catalog-empty">
+          <h3>Produk tidak ditemukan</h3>
+          <p>Coba gunakan kata kunci lain atau pilih kategori berbeda untuk melihat koleksi HOWELL.</p>
+          <button type="button" class="btn-primary-pill" id="empty-reset-btn">Reset Filter</button>
+        </div>`;
+      if (moreWrap) moreWrap.innerHTML = "";
+      const resetBtn = document.getElementById("empty-reset-btn");
+      if (resetBtn) resetBtn.addEventListener("click", resetFilters);
+      return;
+    }
+
+    const slice = filtered.slice(0, state.visibleCount);
+    grid.innerHTML = slice.map(p => createProductCardHtml(p)).join("");
+
+    if (moreWrap) {
+      const remaining = filtered.length - slice.length;
+      if (remaining > 0) {
+        moreWrap.innerHTML = `
+          <button type="button" class="btn-outline-pill" id="btn-load-more">Lihat Lebih Banyak (${remaining} tersisa)</button>
+          <button type="button" class="btn-dark-pill" id="btn-show-all">Tampilkan Semua (${filtered.length})</button>`;
+        document.getElementById("btn-load-more").addEventListener("click", () => {
+          state.visibleCount += PAGE_SIZE;
+          renderCatalog();
+        });
+        document.getElementById("btn-show-all").addEventListener("click", () => {
+          state.visibleCount = filtered.length;
+          renderCatalog();
+        });
+      } else if (filtered.length > PAGE_SIZE) {
+        moreWrap.innerHTML = `<button type="button" class="btn-outline-pill" id="btn-collapse">Ringkas Kembali</button>`;
+        document.getElementById("btn-collapse").addEventListener("click", () => {
+          state.visibleCount = PAGE_SIZE;
+          renderCatalog();
+          scrollToSection("#catalog-section");
+        });
+      } else {
+        moreWrap.innerHTML = "";
+      }
+    }
+  }
+
+  function applyCategoryFilter(catId, shouldScroll) {
+    state.activeCategory = catId || "all";
+    state.visibleCount = PAGE_SIZE;
+    closeDropdown();
+    closeMobileDrawer();
+    renderCatalog();
+    if (shouldScroll) scrollToSection("#catalog-section");
+  }
+
+  function resetFilters() {
+    state.activeCategory = "all";
+    state.searchQuery = "";
+    state.sortBy = "relevance";
+    state.visibleCount = PAGE_SIZE;
+    const headInput = document.getElementById("header-search-input");
+    const mobInput = document.getElementById("mobile-search-input");
+    const sortSelect = document.getElementById("catalog-sort-select");
+    if (headInput) headInput.value = "";
+    if (mobInput) mobInput.value = "";
+    if (sortSelect) sortSelect.value = "relevance";
+    renderCatalog();
+  }
+
+  // ── Quick-View Modal ──────────────────────────────────────────────────────
+  let lastTriggerEl = null;
+
+  function openProductModal(productId, triggerEl) {
+    const product = getProducts().find(p => p.id === productId);
+    const modal = document.getElementById("product-detail-modal");
+    const dialog = document.getElementById("product-detail-dialog");
+    if (!product || !modal || !dialog) return;
+
+    lastTriggerEl = triggerEl || document.activeElement;
+    const lengths = (product.variants && product.variants.lengths) || [];
+    let activeVariant = lengths.length > 0 ? lengths[0] : "Standard";
+    const getSku = () => (product.lengthSkuMap && product.lengthSkuMap[activeVariant]) || product.sku || "-";
+
+    const specsRows = product.specs
+      ? Object.entries(product.specs)
+          .map(([k, v]) => `<tr><th scope="row">${escapeHtml(k)}</th><td>${escapeHtml(v)}</td></tr>`)
+          .join("")
+      : "";
+
+    const variantHtml =
+      lengths.length > 0
+        ? `<div class="variant-group">
+            <div class="variant-label">Pilih Panjang / Varian</div>
+            <div class="variant-pills">
+              ${lengths
+                .map(
+                  (len, idx) =>
+                    `<button type="button" class="variant-pill ${idx === 0 ? "is-active" : ""}" data-variant="${escapeHtml(len)}">${escapeHtml(len)}</button>`
+                )
+                .join("")}
+            </div>
+          </div>`
+        : "";
+
+    dialog.innerHTML = `
+      <div class="modal-grid">
+        <div class="modal-img-box">
+          <img src="${encodeAssetPath(product.image)}" alt="${escapeHtml(product.name)}" width="380" height="380" onerror="this.src='assets/brand/howell-logo.png'">
+        </div>
+        <div>
+          ${product.badge ? `<span class="modal-badge">${escapeHtml(product.badge)}</span>` : ""}
+          <h2 class="modal-title" id="modal-product-title">${escapeHtml(product.name)}</h2>
+          <div class="modal-sku">SKU: <span id="modal-sku-value">${escapeHtml(getSku())}</span> | ${escapeHtml(product.categoryName || "")}</div>
+          <div class="modal-price">${formatPrice(product.price)}</div>
+          <p class="modal-desc">${escapeHtml(product.description || product.summary || "")}</p>
+          ${variantHtml}
+          ${specsRows ? `<table class="specs-table" aria-label="Spesifikasi produk"><tbody>${specsRows}</tbody></table>` : ""}
+          <div class="modal-actions">
+            <button type="button" class="btn-primary-pill" id="modal-add-inquiry-btn">+ Tambah ke Keranjang</button>
+            <a href="product.html?id=${encodeURIComponent(product.id)}" class="btn-dark-pill">Halaman Lengkap</a>
+          </div>
+          <p class="modal-hint">Klik di luar kotak atau tekan Esc untuk kembali.</p>
+        </div>
+      </div>`;
+
+    dialog.querySelectorAll(".variant-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeVariant = btn.getAttribute("data-variant") || "Standard";
+        dialog.querySelectorAll(".variant-pill").forEach(b => b.classList.toggle("is-active", b === btn));
+        const skuEl = document.getElementById("modal-sku-value");
+        if (skuEl) skuEl.textContent = getSku();
+      });
+    });
+
+    const addBtn = document.getElementById("modal-add-inquiry-btn");
+    if (addBtn) {
+      addBtn.addEventListener("click", () => addToInquiry(product.id, activeVariant, getSku()));
+    }
+
+    modal.classList.add("is-open");
+    document.body.classList.add("modal-open");
+    if (addBtn) addBtn.focus();
+  }
+
+  function closeProductModal() {
+    const modal = document.getElementById("product-detail-modal");
+    if (!modal || !modal.classList.contains("is-open")) return;
+    modal.classList.remove("is-open");
+    document.body.classList.remove("modal-open");
+    if (lastTriggerEl && typeof lastTriggerEl.focus === "function") lastTriggerEl.focus();
+  }
+
+  // ── Inquiry Drawer ────────────────────────────────────────────────────────
+  function addToInquiry(productId, variant, skuOverride) {
+    const product = getProducts().find(p => p.id === productId);
+    if (!product) return;
+    const v = variant || ((product.variants && product.variants.lengths && product.variants.lengths[0]) || "Standard");
+    const sku = skuOverride || (product.lengthSkuMap && product.lengthSkuMap[v]) || product.sku || "-";
+    const existing = state.inquiry.find(item => item.id === product.id && item.variant === v);
+    if (existing) existing.qty += 1;
+    else state.inquiry.push({ id: product.id, name: product.name, price: product.price || 0, image: product.image, variant: v, sku, qty: 1 });
+    saveInquiry();
+    showToast(`${product.name} ditambahkan ke Keranjang`);
+  }
+
+  function updateInquiryBadges() {
+    const totalQty = state.inquiry.reduce((s, item) => s + item.qty, 0);
+    ["header-inquiry-count", "mobile-inquiry-count", "bottom-inquiry-count"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = String(totalQty);
+    });
+  }
+
+  function renderInquiryDrawer() {
+    const body = document.getElementById("inquiry-drawer-body");
+    const footer = document.getElementById("inquiry-drawer-footer");
+    if (!body || !footer) return;
+
+    if (state.inquiry.length === 0) {
+      body.innerHTML = `<div class="drawer-empty"><p>Keranjang Anda masih kosong.</p><p style="margin-top:8px;font-size:13px;">Pilih produk lalu klik tombol Keranjang untuk mengirim pesanan atau pertanyaan sekaligus lewat WhatsApp.</p></div>`;
+      footer.innerHTML = `<button type="button" class="btn-outline-pill" id="inquiry-browse-btn">Lihat Produk</button>`;
+      document.getElementById("inquiry-browse-btn").addEventListener("click", () => {
+        closeInquiryDrawer();
+        scrollToSection("#catalog-section");
+      });
+      return;
+    }
+
+    body.innerHTML = state.inquiry
+      .map(
+        (item, idx) => `
+        <div class="inquiry-item">
+          <img src="${encodeAssetPath(item.image)}" alt="${escapeHtml(item.name)}" width="60" height="60" onerror="this.src='assets/brand/howell-logo.png'">
+          <div class="inquiry-item-info">
+            <div class="inquiry-item-name">${escapeHtml(item.name)}</div>
+            <div class="inquiry-item-meta">SKU: ${escapeHtml(item.sku)} | ${escapeHtml(item.variant)} | ${formatPrice(item.price)}</div>
+            <div class="qty-row">
+              <button type="button" class="qty-btn" data-qty-idx="${idx}" data-qty-delta="-1" aria-label="Kurangi jumlah">-</button>
+              <span aria-label="Jumlah">${item.qty}</span>
+              <button type="button" class="qty-btn" data-qty-idx="${idx}" data-qty-delta="1" aria-label="Tambah jumlah">+</button>
+              <button type="button" class="qty-remove" data-remove-idx="${idx}">Hapus</button>
+            </div>
+          </div>
+        </div>`
+      )
+      .join("");
+
+    const total = state.inquiry.reduce((s, item) => s + item.price * item.qty, 0);
+    const waLines = state.inquiry.map(
+      (item, i) => `${i + 1}. ${item.name} (SKU: ${item.sku}, Varian: ${item.variant}) x${item.qty} - ${formatPrice(item.price * item.qty)}`
+    );
+    const waText = `Halo HOWELL, saya ingin menanyakan stok dan penawaran untuk produk berikut:\n\n${waLines.join("\n")}\n\nEstimasi total: ${formatPrice(total)}`;
+
+    footer.innerHTML = `
+      <div style="display:flex;justify-content:space-between;font-weight:800;font-size:15px;color:#111318;">
+        <span>Estimasi Total</span>
+        <span>${formatPrice(total)}</span>
+      </div>
+      <a href="https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener noreferrer" class="btn-primary-pill" style="width:100%;">Kirim Semua ke WhatsApp</a>
+      <button type="button" class="btn-outline-pill" id="inquiry-clear-btn" style="width:100%;">Kosongkan Daftar</button>`;
+
+    body.querySelectorAll("[data-qty-idx]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.getAttribute("data-qty-idx"));
+        const delta = Number(btn.getAttribute("data-qty-delta"));
+        if (!state.inquiry[idx]) return;
+        state.inquiry[idx].qty += delta;
+        if (state.inquiry[idx].qty <= 0) state.inquiry.splice(idx, 1);
+        saveInquiry();
+        renderInquiryDrawer();
+      });
+    });
+
+    body.querySelectorAll("[data-remove-idx]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.inquiry.splice(Number(btn.getAttribute("data-remove-idx")), 1);
+        saveInquiry();
+        renderInquiryDrawer();
+      });
+    });
+
+    const clearBtn = document.getElementById("inquiry-clear-btn");
+    if (clearBtn) {
+      clearBtn.addEventListener("click", () => {
+        state.inquiry = [];
+        saveInquiry();
+        renderInquiryDrawer();
+      });
+    }
+  }
+
+  function openInquiryDrawer() {
+    renderInquiryDrawer();
+    document.getElementById("inquiry-backdrop").classList.add("is-open");
+    document.getElementById("inquiry-drawer").classList.add("is-open");
+    document.body.classList.add("modal-open");
+  }
+
+  function closeInquiryDrawer() {
+    document.getElementById("inquiry-backdrop").classList.remove("is-open");
+    document.getElementById("inquiry-drawer").classList.remove("is-open");
+    if (!document.getElementById("product-detail-modal").classList.contains("is-open")) {
+      document.body.classList.remove("modal-open");
+    }
+  }
+
+  function closeDropdown() {
+    document.querySelectorAll(".nav-dropdown-item.is-open").forEach(item => {
+      item.classList.remove("is-open");
+      const btn = item.querySelector(".nav-dropdown-trigger");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function openMobileDrawer() {
+    document.getElementById("mobile-drawer-backdrop").classList.add("is-open");
+    document.getElementById("mobile-drawer").classList.add("is-open");
+    document.getElementById("mobile-menu-trigger").setAttribute("aria-expanded", "true");
+    document.body.classList.add("modal-open");
+  }
+
+  function closeMobileDrawer() {
+    document.getElementById("mobile-drawer-backdrop").classList.remove("is-open");
+    document.getElementById("mobile-drawer").classList.remove("is-open");
+    document.getElementById("mobile-menu-trigger").setAttribute("aria-expanded", "false");
+    if (!document.getElementById("product-detail-modal").classList.contains("is-open")) {
+      document.body.classList.remove("modal-open");
+    }
+  }
+
+  // ── Events ────────────────────────────────────────────────────────────────
+  function bindEvents() {
+    document.addEventListener("click", e => {
+      const catBtn = e.target.closest("[data-filter-category]");
+      if (catBtn) {
+        applyCategoryFilter(catBtn.getAttribute("data-filter-category"), catBtn.getAttribute("data-no-scroll") !== "true");
+        return;
+      }
+
+      const prodBtn = e.target.closest("[data-open-product]");
+      if (prodBtn) {
+        openProductModal(prodBtn.getAttribute("data-open-product"), prodBtn);
+        return;
+      }
+
+      const addBtn = e.target.closest("[data-add-inquiry]");
+      if (addBtn) {
+        addToInquiry(addBtn.getAttribute("data-add-inquiry"));
+        return;
+      }
+
+      const scrollBtn = e.target.closest("[data-scroll-target]");
+      if (scrollBtn) {
+        scrollToSection(scrollBtn.getAttribute("data-scroll-target"));
+        return;
+      }
+
+      if (!e.target.closest(".nav-dropdown-item")) closeDropdown();
+    });
+
+    document.querySelectorAll(".nav-dropdown-trigger").forEach(btn => {
+      btn.addEventListener("click", e => {
+        e.stopPropagation();
+        const item = btn.closest(".nav-dropdown-item");
+        if (!item) return;
+        const willOpen = !item.classList.contains("is-open");
+        closeDropdown();
+        if (willOpen) {
+          item.classList.add("is-open");
+          btn.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    // Search: NO auto-scroll on focus/click; typing filters live; submit scrolls to catalog
+    const headForm = document.getElementById("header-search-form");
+    const headInput = document.getElementById("header-search-input");
+    const mobForm = document.getElementById("mobile-search-form");
+    const mobInput = document.getElementById("mobile-search-input");
+
+    let searchTimer = null;
+    const syncSearch = val => {
+      state.searchQuery = val;
+      state.visibleCount = PAGE_SIZE;
+      if (headInput && document.activeElement !== headInput) headInput.value = val;
+      if (mobInput && document.activeElement !== mobInput) mobInput.value = val;
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(renderCatalog, 150);
+    };
+
+    if (headInput) headInput.addEventListener("input", () => syncSearch(headInput.value));
+    if (mobInput) mobInput.addEventListener("input", () => syncSearch(mobInput.value));
+
+    if (headForm) {
+      headForm.addEventListener("submit", e => {
+        e.preventDefault();
+        state.searchQuery = headInput ? headInput.value : "";
+        state.visibleCount = PAGE_SIZE;
+        renderCatalog();
+        scrollToSection("#catalog-section");
+      });
+    }
+
+    if (mobForm) {
+      mobForm.addEventListener("submit", e => {
+        e.preventDefault();
+        state.searchQuery = mobInput ? mobInput.value : "";
+        state.visibleCount = PAGE_SIZE;
+        renderCatalog();
+        scrollToSection("#catalog-section");
+      });
+    }
+
+    const sortSelect = document.getElementById("catalog-sort-select");
+    if (sortSelect) {
+      sortSelect.addEventListener("change", () => {
+        state.sortBy = sortSelect.value;
+        renderCatalog();
+      });
+    }
+    const clearBtn = document.getElementById("clear-filter-btn");
+    if (clearBtn) clearBtn.addEventListener("click", resetFilters);
+
+    const modal = document.getElementById("product-detail-modal");
+    if (modal) modal.addEventListener("click", e => { if (e.target === modal) closeProductModal(); });
+
+    ["open-inquiry-btn", "mobile-inquiry-trigger", "mobile-tab-inquiry"].forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", openInquiryDrawer);
+    });
+    document.getElementById("close-inquiry-btn").addEventListener("click", closeInquiryDrawer);
+    document.getElementById("inquiry-backdrop").addEventListener("click", closeInquiryDrawer);
+
+    ["mobile-menu-trigger", "mobile-tab-menu"].forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", openMobileDrawer);
+    });
+    document.getElementById("close-mobile-drawer-btn").addEventListener("click", closeMobileDrawer);
+    document.getElementById("mobile-drawer-backdrop").addEventListener("click", closeMobileDrawer);
+    document.querySelectorAll(".mobile-nav-link").forEach(a => a.addEventListener("click", closeMobileDrawer));
+
+    const waForm = document.getElementById("footer-wa-form");
+    const waInput = document.getElementById("footer-wa-input");
+    if (waForm && waInput) {
+      waForm.addEventListener("submit", e => {
+        e.preventDefault();
+        const text = waInput.value.trim();
+        const msg = text
+          ? `Halo HOWELL, saya ingin berkonsultasi mengenai: ${text}`
+          : "Halo HOWELL, saya ingin berkonsultasi mengenai produk kabel dan konektivitas.";
+        window.open(`https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+        showToast("Membuka WhatsApp CS HOWELL...");
+      });
+    }
+
+    const header = document.getElementById("site-header");
+    const backBtn = document.getElementById("back-to-top-btn");
+    window.addEventListener(
+      "scroll",
+      () => {
+        const y = window.scrollY;
+        if (header) header.classList.toggle("is-scrolled", y > 40);
+        if (backBtn) backBtn.classList.toggle("is-visible", y > 420);
+      },
+      { passive: true }
+    );
+    if (backBtn) backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeProductModal();
+        closeInquiryDrawer();
+        closeMobileDrawer();
+        closeDropdown();
+      }
+    });
+  }
+
+  function cleanupLegacyCache() {
+    try {
+      ["howell_cart", "howell_wishlist", "howell_v1_cache", "howell_inquiry"].forEach(k => localStorage.removeItem(k));
+    } catch {}
+    if ("serviceWorker" in navigator && typeof navigator.serviceWorker.getRegistrations === "function") {
+      navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(r => r.unregister())).catch(() => {});
+    }
+    if ("caches" in window && typeof caches.keys === "function") {
+      caches.keys().then(keys => keys.forEach(k => caches.delete(k))).catch(() => {});
+    }
+  }
+
+  function init() {
+    cleanupLegacyCache();
+    renderCategoryMenus();
+    initEditorialHero();
+    renderHeroAndNewSections();
+
+    const params = new URLSearchParams(window.location.search);
+    const paramCat = params.get("category");
+    const paramQ = params.get("q");
+    if (paramCat) state.activeCategory = paramCat;
+    if (paramQ) {
+      state.searchQuery = paramQ;
+      const headInput = document.getElementById("header-search-input");
+      const mobInput = document.getElementById("mobile-search-input");
+      if (headInput) headInput.value = paramQ;
+      if (mobInput) mobInput.value = paramQ;
+    }
+
+    renderCatalog();
+    updateInquiryBadges();
+    bindEvents();
+
+    if (paramCat || paramQ) {
+      setTimeout(() => scrollToSection("#catalog-section"), 120);
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

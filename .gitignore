@@ -38,3 +38,7 @@ temp_edge*
 tools/
 img_list.csv
 scratch/
+
+# Local Unused Asset Archive (not needed on live server)
+_arsip/
+
