@@ -10,7 +10,7 @@
   const DEFAULT_CONFIG = {
     // Isi URL endpoint POST VPS Anda di sini, contoh:
     // apiUrl: "https://bot.howellcable.com/api/chat",
-    apiUrl: "",
+    apiUrl: "https://inventory.howellcable.site/bot-api/chat",
     apiKey: "",
     timeoutMs: 15000,
     botName: "HOWELL Assistant",
