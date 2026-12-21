@@ -98,6 +98,23 @@
     return val && val !== "0" ? val : null;
   }
 
+  const CATEGORY_SLUGS = {
+    "patch-cable": "patch-cable",
+    "hdmi-video": "hdmi-cables",
+    "displayport": "displayport",
+    "dvi-vga": "dvi-vga",
+    "audio": "audio-cables",
+    "power-cable": "power-cable",
+    "adapter": "adapter",
+    "gadget-acc": "gadget-acc",
+    "computer-acc": "computer-acc"
+  };
+
+  function categoryToPath(catId) {
+    if (!catId || catId === "all") return "/produk/";
+    return `/kategori/${CATEGORY_SLUGS[catId] || catId}/`;
+  }
+
   // ── Menus & Navigation ────────────────────────────────────────────────────
   function renderMenus() {
     const cats = getCategories();
@@ -108,7 +125,7 @@
       mobileCats.innerHTML = cats
         .map(
           cat =>
-            `<li><a href="index.html?category=${encodeURIComponent(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cat.name)}</span>${chevron}</a></li>`
+            `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cat.name)}</span>${chevron}</a></li>`
         )
         .join("");
     }
@@ -119,7 +136,7 @@
         .slice(0, 6)
         .map(
           cat =>
-            `<li><a href="index.html?category=${encodeURIComponent(cat.id)}" class="footer-link">${escapeHtml(cat.name)}</a></li>`
+            `<li><a href="${categoryToPath(cat.id)}" class="footer-link">${escapeHtml(cat.name)}</a></li>`
         )
         .join("");
     }
@@ -128,10 +145,14 @@
   // ── PDP Rendering ─────────────────────────────────────────────────────────
   function renderProductPage() {
     const products = getProducts();
+    const pathMatch = window.location.pathname.match(/^\/produk\/([^/]+)\/?$/);
     const params = new URLSearchParams(window.location.search);
-    const reqId = params.get("id");
+    const reqId = (pathMatch && decodeURIComponent(pathMatch[1])) || params.get("id");
     const product = products.find(p => p.id === reqId) || products[0];
     if (!product) return;
+
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) canonicalEl.href = `https://howellcable.com/produk/${encodeURIComponent(product.id)}/`;
 
     state.product = product;
     const lengths = (product.variants && product.variants.lengths) || [];
@@ -148,16 +169,18 @@
     const bc = document.getElementById("pdp-breadcrumb");
     if (bc) {
       bc.innerHTML = `
-        <a href="index.html">Beranda</a>
+        <a href="/">Beranda</a>
         <span aria-hidden="true">/</span>
-        <a href="index.html?category=${encodeURIComponent(product.category)}">${escapeHtml(product.categoryName || "Produk")}</a>
+        <a href="/produk/">Produk</a>
+        <span aria-hidden="true">/</span>
+        <a href="${categoryToPath(product.category)}">${escapeHtml(product.categoryName || "Produk")}</a>
         <span aria-hidden="true">/</span>
         <span class="pdp-bc-current">${escapeHtml(product.name)}</span>`;
     }
 
     const moreLink = document.getElementById("pdp-more-link");
     if (moreLink) {
-      moreLink.href = `index.html?category=${encodeURIComponent(product.category)}`;
+      moreLink.href = categoryToPath(product.category);
     }
 
     // Main PDP Hero
@@ -233,7 +256,7 @@
           </div>
 
           <div class="pdp-utility-links">
-            <a href="print-catalog.html" class="pdp-utility-link">
+            <a href="/katalog-pdf/" class="pdp-utility-link">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
               <span>Lihat Katalog PDF (Qty/Karton)</span>
             </a>
@@ -280,7 +303,7 @@
   }
 
   function createProductCardHtml(product) {
-    const url = `product.html?id=${encodeURIComponent(product.id)}`;
+    const url = `/produk/${encodeURIComponent(product.id)}/`;
     const imgSrc = encodeAssetPath(product.image);
     const safeName = escapeHtml(product.name);
     const safeSku = escapeHtml(product.sku || "-");
@@ -444,7 +467,7 @@
 
     if (state.inquiry.length === 0) {
       body.innerHTML = `<div class="drawer-empty"><p>Keranjang Anda masih kosong.</p><p style="margin-top:8px;font-size:13px;">Klik Tambahkan Ke Keranjang untuk mengumpulkan produk lalu kirim sekaligus ke WhatsApp.</p></div>`;
-      footer.innerHTML = `<a href="index.html#catalog-section" class="btn-outline-pill" style="width:100%;">Lihat Semua Produk</a>`;
+      footer.innerHTML = `<a href="/produk/" class="btn-outline-pill" style="width:100%;">Lihat Semua Produk</a>`;
       return;
     }
 
@@ -596,13 +619,13 @@
       });
     });
 
-    // Header search redirects cleanly to index.html?q=...
+    // Header search redirects cleanly to /produk/?q=...
     const headForm = document.getElementById("header-search-form");
     if (headForm) {
       headForm.addEventListener("submit", e => {
         e.preventDefault();
         const q = (document.getElementById("header-search-input").value || "").trim();
-        window.location.href = `index.html${q ? `?q=${encodeURIComponent(q)}` : ""}#catalog-section`;
+        window.location.href = `/produk/${q ? `?q=${encodeURIComponent(q)}` : ""}`;
       });
     }
 
@@ -611,7 +634,7 @@
       mobForm.addEventListener("submit", e => {
         e.preventDefault();
         const q = (document.getElementById("mobile-search-input").value || "").trim();
-        window.location.href = `index.html${q ? `?q=${encodeURIComponent(q)}` : ""}#catalog-section`;
+        window.location.href = `/produk/${q ? `?q=${encodeURIComponent(q)}` : ""}`;
       });
     }
 

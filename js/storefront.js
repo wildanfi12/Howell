@@ -11,6 +11,102 @@
   const STORAGE_KEY = "howell_v2_inquiry";
   const PAGE_SIZE = 20;
 
+  // ── Clean URL Routing Maps ────────────────────────────────────────────────
+  const CATEGORY_SLUGS = {
+    "patch-cable": "patch-cable",
+    "hdmi-video": "hdmi-cables",
+    "displayport": "displayport",
+    "dvi-vga": "dvi-vga",
+    "audio": "audio-cables",
+    "power-cable": "power-cable",
+    "adapter": "adapter",
+    "gadget-acc": "gadget-acc",
+    "computer-acc": "computer-acc"
+  };
+
+  const SLUG_TO_CATEGORY = Object.fromEntries(
+    Object.entries(CATEGORY_SLUGS).map(([id, slug]) => [slug, id])
+  );
+
+  const SECTION_ROUTES = {
+    "/": null,
+    "/produk/": "#catalog-section",
+    "/hero-produk/": "#hero-products-section",
+    "/produk-baru/": "#new-products-section",
+    "/kategori/": "#koleksi-section",
+    "/kerja-sama/": "#penawaran-section",
+    "/where-to-buy/": "#where-to-buy-section",
+    "/where-to-buy/offline/": "#where-to-buy-offline",
+    "/where-to-buy/online/": "#where-to-buy-online",
+    "/hubungi-kami/": "#hubungi-kami-section",
+    "/tentang-kami/": "#trust-section"
+  };
+
+  const HASH_TO_PATH = {
+    "#top": "/",
+    "#catalog-section": "/produk/",
+    "#hero-products-section": "/hero-produk/",
+    "#new-products-section": "/produk-baru/",
+    "#koleksi-section": "/kategori/",
+    "#penawaran-section": "/kerja-sama/",
+    "#where-to-buy-section": "/where-to-buy/",
+    "#where-to-buy-offline": "/where-to-buy/offline/",
+    "#where-to-buy-online": "/where-to-buy/online/",
+    "#hubungi-kami-section": "/hubungi-kami/",
+    "#trust-section": "/tentang-kami/"
+  };
+
+  function normalizePath(p) {
+    if (!p || p === "/" || p === "/index.html") return "/";
+    return p.endsWith("/") ? p : `${p}/`;
+  }
+
+  function categoryToPath(catId) {
+    if (!catId || catId === "all") return "/produk/";
+    return `/kategori/${CATEGORY_SLUGS[catId] || catId}/`;
+  }
+
+  function updateBrowserPath(targetPath, replace) {
+    try {
+      const current = normalizePath(window.location.pathname) + window.location.search;
+      if (current === targetPath && !window.location.hash) return;
+      if (replace) window.history.replaceState(null, "", targetPath);
+      else window.history.pushState(null, "", targetPath);
+    } catch {}
+  }
+
+  function applyRouteFromPath(pathname, smooth) {
+    const norm = normalizePath(pathname);
+    if (norm.startsWith("/kategori/") && norm !== "/kategori/") {
+      const slug = norm.slice("/kategori/".length).replace(/\/$/, "");
+      const catId = SLUG_TO_CATEGORY[slug];
+      if (catId) {
+        state.activeCategory = catId;
+        state.visibleCount = PAGE_SIZE;
+        renderCatalog();
+        if (smooth !== null) {
+          setTimeout(() => scrollToSection("#catalog-section"), smooth ? 0 : 120);
+        }
+        return true;
+      }
+    }
+    if (Object.prototype.hasOwnProperty.call(SECTION_ROUTES, norm)) {
+      const selector = SECTION_ROUTES[norm];
+      if (norm === "/produk/" && state.activeCategory !== "all") {
+        state.activeCategory = "all";
+        state.visibleCount = PAGE_SIZE;
+        renderCatalog();
+      }
+      if (!selector) {
+        window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+      } else {
+        setTimeout(() => scrollToSection(selector), smooth ? 0 : 120);
+      }
+      return true;
+    }
+    return false;
+  }
+
   // ── Pengaturan Mudah untuk Tim HOWELL ─────────────────────────────────────
   // 4 Hero Produk + 1 Produk Slow Moving (disisipkan di posisi ke-4 agar natural)
   const HERO_SHOWCASE_SLOTS = [
@@ -199,7 +295,7 @@
     const safeName = escapeHtml(product.name);
     const safeSku = escapeHtml(product.sku || "-");
     const safeId = escapeHtml(product.id);
-    const pdpUrl = `product.html?id=${encodeURIComponent(product.id)}`;
+    const pdpUrl = `/produk/${encodeURIComponent(product.id)}/`;
     const badgeLabel = options.badgeLabel || product.badge || "";
     const badgeClass = options.badgeVariant === "new" ? "product-badge product-badge--new" : "product-badge";
     const badgeHtml = badgeLabel ? `<span class="${badgeClass}">${escapeHtml(badgeLabel)}</span>` : "";
@@ -384,12 +480,13 @@
     }
   }
 
-  function applyCategoryFilter(catId, shouldScroll) {
+  function applyCategoryFilter(catId, shouldScroll, skipHistory) {
     state.activeCategory = catId || "all";
     state.visibleCount = PAGE_SIZE;
     closeDropdown();
     closeMobileDrawer();
     renderCatalog();
+    if (!skipHistory) updateBrowserPath(categoryToPath(state.activeCategory), false);
     if (shouldScroll) scrollToSection("#catalog-section");
   }
 
@@ -457,7 +554,7 @@
           ${specsRows ? `<table class="specs-table" aria-label="Spesifikasi produk"><tbody>${specsRows}</tbody></table>` : ""}
           <div class="modal-actions">
             <button type="button" class="btn-primary-pill" id="modal-add-inquiry-btn">+ Tambah ke Keranjang</button>
-            <a href="product.html?id=${encodeURIComponent(product.id)}" class="btn-dark-pill">Halaman Lengkap</a>
+            <a href="/produk/${encodeURIComponent(product.id)}/" class="btn-dark-pill">Halaman Lengkap</a>
           </div>
           <p class="modal-hint">Klik di luar kotak atau tekan Esc untuk kembali.</p>
         </div>
@@ -635,6 +732,30 @@
       if (catBtn) {
         applyCategoryFilter(catBtn.getAttribute("data-filter-category"), catBtn.getAttribute("data-no-scroll") !== "true");
         return;
+      }
+
+      const routeLink = e.target.closest("a[href]");
+      if (routeLink && !routeLink.hasAttribute("target") && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+        const href = routeLink.getAttribute("href") || "";
+        if (href.startsWith("/") && !href.startsWith("//") && !href.startsWith("/katalog-pdf/") && !href.startsWith("/produk/")) {
+          const cleanPath = normalizePath(href.split("?")[0]);
+          if (Object.prototype.hasOwnProperty.call(SECTION_ROUTES, cleanPath) || cleanPath.startsWith("/kategori/")) {
+            e.preventDefault();
+            closeDropdown();
+            closeMobileDrawer();
+            updateBrowserPath(cleanPath, false);
+            applyRouteFromPath(cleanPath, true);
+            return;
+          }
+        }
+        if (href === "/produk/") {
+          e.preventDefault();
+          closeDropdown();
+          closeMobileDrawer();
+          updateBrowserPath("/produk/", false);
+          applyRouteFromPath("/produk/", true);
+          return;
+        }
       }
 
       const prodBtn = e.target.closest("[data-open-product]");
@@ -825,7 +946,10 @@
     const params = new URLSearchParams(window.location.search);
     const paramCat = params.get("category");
     const paramQ = params.get("q");
-    if (paramCat) state.activeCategory = paramCat;
+    if (paramCat) {
+      state.activeCategory = paramCat;
+      updateBrowserPath(categoryToPath(paramCat), true);
+    }
     if (paramQ) {
       state.searchQuery = paramQ;
       const headInput = document.getElementById("header-search-input");
@@ -834,11 +958,22 @@
       if (mobInput) mobInput.value = paramQ;
     }
 
+    if (!paramCat && window.location.hash && HASH_TO_PATH[window.location.hash]) {
+      updateBrowserPath(HASH_TO_PATH[window.location.hash], true);
+    }
+
     renderCatalog();
     updateInquiryBadges();
     bindEvents();
 
-    if (paramCat || paramQ) {
+    window.addEventListener("popstate", () => {
+      applyRouteFromPath(window.location.pathname, true);
+    });
+
+    const initialNorm = normalizePath(window.location.pathname);
+    if (initialNorm !== "/" && !paramQ) {
+      applyRouteFromPath(initialNorm, false);
+    } else if (paramCat || paramQ) {
       setTimeout(() => scrollToSection("#catalog-section"), 120);
     }
   }

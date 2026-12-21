@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HOWELL Indonesia</title>
+  <script>
+    (function () {
+      var p = location.pathname || "/";
+      var q = location.search || "";
+      var m = p.match(/^\/produk\/([^/]+)\/?$/);
+      if (m) {
+        try { sessionStorage.setItem("hw_route_path", "/produk/" + m[1] + "/" + q); } catch (e) {}
+        location.replace("/product.html?id=" + encodeURIComponent(decodeURIComponent(m[1])));
+        return;
+      }
+      try { sessionStorage.setItem("hw_route_path", p + q); } catch (e) {}
+      location.replace("/");
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=/"></noscript>
+</head>
+<body></body>
+</html>
