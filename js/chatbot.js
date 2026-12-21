@@ -421,7 +421,7 @@
 
       const typing = document.createElement("div");
       typing.className = "hw-bot-msg hw-bot-msg--bot hw-bot-typing";
-      typing.innerHTML = `<div class="hw-bot-bubble">Sedang mencari jawaban...</div>`;
+      typing.innerHTML = `<div class="hw-bot-bubble">Sedang mengetik...</div>`;
       messagesEl.appendChild(typing);
       scrollToBottom();
 

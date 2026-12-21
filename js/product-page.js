@@ -10,18 +10,6 @@
   const WA_B2B_NUMBER = "6285771666931";
   const STORAGE_KEY = "howell_v2_inquiry";
 
-  const CATEGORY_GALLERY = {
-    "patch-cable": ["assets/banners/lan/13.png", "assets/banners/lan/14.png", "assets/banners/lan/15.png"],
-    "hdmi-video": ["assets/banners/hdmi/5.png", "assets/banners/hdmi/6.png", "assets/banners/hdmi/8.png"],
-    "displayport": ["assets/banners/dp/81.png", "assets/banners/dp/82.png", "assets/banners/dp/83.png"],
-    "dvi-vga": ["assets/banners/dvi/88.png", "assets/banners/vga/94.png", "assets/banners/dvi/89.png"],
-    "audio": ["assets/banners/audio/74.png", "assets/banners/audio/75.png", "assets/banners/audio/76.png"],
-    "power-cable": ["assets/banners/power/49.png", "assets/banners/power/50.png", "assets/banners/power/51.png"],
-    "adapter": ["assets/banners/adapter/55.png", "assets/banners/adapter/57.png", "assets/banners/adapter/58.png"],
-    "gadget-acc": ["assets/banners/acc-usb/40.png", "assets/banners/tws/66.png", "assets/banners/acc-usb/42.png"],
-    "computer-acc": ["assets/banners/adapter/55.png", "assets/banners/acc-usb/40.png", "assets/banners/adapter/57.png"]
-  };
-
   let state = {
     product: null,
     variant: "Standard",
@@ -160,8 +148,14 @@
     state.qty = 1;
     state.activeImgIdx = 0;
 
-    const extras = (CATEGORY_GALLERY[product.category] || []).map(src => ({ src, isCover: true }));
-    state.gallery = [{ src: product.image, isCover: false }, ...extras];
+    // Only display genuine photo(s) belonging to this exact product (never mix in other banners)
+    const ownImages = [];
+    if (product.image) ownImages.push(product.image);
+    const extraList = Array.isArray(product.gallery) ? product.gallery : (Array.isArray(product.images) ? product.images : []);
+    for (const img of extraList) {
+      if (img && !ownImages.includes(img)) ownImages.push(img);
+    }
+    state.gallery = ownImages.map(src => ({ src, isCover: false }));
 
     document.title = `${product.name} | HOWELL Indonesia`;
 
@@ -186,14 +180,17 @@
     // Main PDP Hero
     const hero = document.getElementById("pdp-hero");
     if (hero) {
-      const thumbsHtml = state.gallery
-        .map(
-          (item, i) => `
-          <button type="button" class="pdp-thumb ${i === 0 ? "is-active" : ""} ${item.isCover ? "is-cover" : ""}" data-thumb-idx="${i}" aria-label="Lihat gambar ${i + 1}">
+      const hasMultiplePhotos = state.gallery.length > 1;
+      const thumbsHtml = hasMultiplePhotos
+        ? state.gallery
+            .map(
+              (item, i) => `
+          <button type="button" class="pdp-thumb ${i === 0 ? "is-active" : ""}" data-thumb-idx="${i}" aria-label="Lihat gambar ${i + 1}">
             <img src="${encodeAssetPath(item.src)}" alt="${escapeHtml(product.name)} tampilan ${i + 1}" width="78" height="78" onerror="this.src='assets/brand/howell-logo.png'">
           </button>`
-        )
-        .join("");
+            )
+            .join("")
+        : "";
 
       const variantHtml =
         lengths.length > 0
@@ -213,8 +210,8 @@
       const carton = getCartonQty(getCurrentSku());
 
       hero.innerHTML = `
-        <div class="pdp-gallery">
-          <div class="pdp-thumbs" id="pdp-thumbs">${thumbsHtml}</div>
+        <div class="pdp-gallery ${hasMultiplePhotos ? "" : "pdp-gallery--single"}">
+          ${hasMultiplePhotos ? `<div class="pdp-thumbs" id="pdp-thumbs">${thumbsHtml}</div>` : ""}
           <div class="pdp-main-media" id="pdp-main-media">
             <img id="pdp-main-img" src="${encodeAssetPath(product.image)}" alt="${escapeHtml(product.name)}" width="580" height="580" fetchpriority="high" onerror="this.src='assets/brand/howell-logo.png'">
             <button type="button" class="pdp-zoom-btn" id="pdp-zoom-trigger" aria-label="Perbesar gambar produk" title="Perbesar gambar">

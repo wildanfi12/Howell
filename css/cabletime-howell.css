@@ -1954,6 +1954,9 @@ input:disabled {
   gap: 16px;
   align-items: start;
 }
+.pdp-gallery.pdp-gallery--single {
+  grid-template-columns: minmax(0, 1fr);
+}
 
 .pdp-thumbs {
   display: flex;
