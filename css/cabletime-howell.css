@@ -1164,7 +1164,7 @@ input:disabled {
   border-radius: var(--hw-radius-pill);
   border: 1px solid var(--hw-yellow);
   background: var(--hw-yellow);
-  color: #FFFFFF;
+  color: var(--hw-obsidian);
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
@@ -1173,7 +1173,7 @@ input:disabled {
 .chip-btn:hover {
   background: #EAB308;
   border-color: #EAB308;
-  color: #FFFFFF;
+  color: var(--hw-obsidian);
 }
 .chip-btn.is-active {
   background: #FFFFFF;
