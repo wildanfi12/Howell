@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/banners/lan/13.png" fetchpriority="high">
-  <link rel="stylesheet" href="css/cabletime-howell.css?v=20261221-prod2">
+  <link rel="stylesheet" href="css/cabletime-howell.css?v=20261221-prod3">
 </head>
 <body id="top">
   <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
@@ -45,9 +45,11 @@
               <svg class="nav-dropdown-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul class="nav-dropdown-menu">
-              <li><a href="print-catalog.html" class="nav-dropdown-link">Katalog Cetak PDF (399 SKU)</a></li>
-              <li><a href="#trust-section" class="nav-dropdown-link">Garansi Resmi 12 Bulan</a></li>
-              <li><a href="#penawaran-section" class="nav-dropdown-link">Pengadaan B2B &amp; Faktur Pajak</a></li>
+              <li><a href="print-catalog.html" class="nav-dropdown-link">Download PDF Center</a></li>
+              <li class="nav-dropdown-divider" role="separator"></li>
+              <li><a href="#where-to-buy-section" class="nav-dropdown-link nav-dropdown-group-title">Where to Buy</a></li>
+              <li><a href="#where-to-buy-offline" class="nav-dropdown-link nav-dropdown-sublink">Offline: Paperclip</a></li>
+              <li><a href="#where-to-buy-online" class="nav-dropdown-link nav-dropdown-sublink">Online: Marketplace</a></li>
             </ul>
           </li>
           <li class="nav-dropdown-item">
@@ -304,6 +306,45 @@
       </div>
     </section>
 
+    <!-- Section: Where to Buy (Offline & Online) -->
+    <section class="page-section wtb-section" id="where-to-buy-section" aria-label="Where to Buy">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Channel Pembelian Resmi</span>
+            <h2 class="section-title">Where to Buy</h2>
+          </div>
+        </div>
+        <div class="wtb-grid">
+          <article class="wtb-card" id="where-to-buy-offline">
+            <span class="wtb-badge wtb-badge--offline">Offline</span>
+            <h3 class="wtb-title">Paperclip</h3>
+            <p class="wtb-desc">Dapatkan produk kabel, adapter, dan aksesoris resmi HOWELL secara langsung di gerai offline Paperclip.</p>
+            <div class="wtb-actions">
+              <a href="https://wa.me/6281188031976?text=Halo%20HOWELL%2C%20saya%20ingin%20tanya%20lokasi%20gerai%20offline%20Paperclip%20yang%20menjual%20produk%20HOWELL." target="_blank" rel="noopener noreferrer" class="btn-dark-pill">Tanya Lokasi Gerai Paperclip</a>
+            </div>
+          </article>
+
+          <article class="wtb-card" id="where-to-buy-online">
+            <span class="wtb-badge wtb-badge--online">Online</span>
+            <h3 class="wtb-title">Official Marketplace</h3>
+            <p class="wtb-desc">Belanja online dengan jaminan produk asli dan garansi resmi 12 bulan melalui Official Store HOWELL.</p>
+            <div class="wtb-actions">
+              <a href="https://shopee.co.id/howellcable?categoryId=100013&entryPoint=ShopByPDP&itemId=49006388534" target="_blank" rel="noopener noreferrer" class="mp-badge">
+                <img src="assets/marketplace/shopee-logo.webp" alt="" width="18" height="18" loading="lazy">Shopee
+              </a>
+              <a href="https://tk.tokopedia.com/ZSqShWPvf/" target="_blank" rel="noopener noreferrer" class="mp-badge">
+                <img src="assets/marketplace/tokopedia-logo.png" alt="" width="18" height="18" loading="lazy">Tokopedia
+              </a>
+              <a href="https://www.tiktok.com/@howell_official?_r=1&_t=ZS-99aNN6XJUF2" target="_blank" rel="noopener noreferrer" class="mp-badge">
+                <img src="assets/marketplace/tiktok-logo.avif" alt="" width="18" height="18" loading="lazy">TikTok Shop
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Trust Strip -->
     <section class="trust-strip" id="trust-section" aria-label="Keunggulan HOWELL">
       <div class="container trust-grid">
@@ -503,7 +544,8 @@
       <ul class="cat-sidebar-list" id="mobile-nav-list">
         <li><a href="#top" class="cat-sidebar-btn mobile-nav-link">Home</a></li>
         <li><a href="#catalog-section" class="cat-sidebar-btn mobile-nav-link">Produk</a></li>
-        <li><a href="print-catalog.html" class="cat-sidebar-btn mobile-nav-link">Katalog PDF</a></li>
+        <li><a href="print-catalog.html" class="cat-sidebar-btn mobile-nav-link">Download PDF Center</a></li>
+        <li><a href="#where-to-buy-section" class="cat-sidebar-btn mobile-nav-link">Where to Buy</a></li>
         <li><a href="#penawaran-section" class="cat-sidebar-btn mobile-nav-link">Kerja Sama</a></li>
         <li><a href="#hubungi-kami-section" class="cat-sidebar-btn mobile-nav-link">Hubungi Kami</a></li>
         <li><a href="#trust-section" class="cat-sidebar-btn mobile-nav-link">Tentang Kami</a></li>
@@ -542,7 +584,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/products.js?v=20261221-prod2"></script>
-  <script src="js/storefront.js?v=20261221-prod2"></script>
+  <script src="js/products.js?v=20261221-prod3"></script>
+  <script src="js/storefront.js?v=20261221-prod3"></script>
 </body>
 </html>

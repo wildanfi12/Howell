@@ -253,6 +253,37 @@ input:disabled {
   color: var(--hw-ink);
 }
 
+.nav-dropdown-divider {
+  height: 1px;
+  background: var(--hw-border-light);
+  margin: 6px 8px;
+}
+
+.nav-dropdown-group-title {
+  font-weight: 700;
+  color: var(--hw-ink);
+}
+
+.nav-dropdown-sublink {
+  padding-left: 24px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--hw-text-muted);
+  position: relative;
+}
+.nav-dropdown-sublink::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  width: 5px;
+  height: 1px;
+  background: var(--hw-border);
+}
+.nav-dropdown-sublink:hover {
+  color: var(--hw-ink);
+}
+
 /* Compact Pill Search Form */
 .header-search {
   flex: 1;
@@ -2648,6 +2679,79 @@ input:disabled {
   }
 }
 
+/* ── Where to Buy Section (Offline & Online) ───────────────────────────── */
+.wtb-section {
+  background: #F6F7F9;
+  border-top: 1px solid var(--hw-border-light);
+}
+
+.wtb-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.wtb-card {
+  background: var(--hw-bg-white);
+  border: 1px solid var(--hw-border-light);
+  border-radius: var(--hw-radius-card);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wtb-badge {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.wtb-badge--offline {
+  background: var(--hw-obsidian);
+  color: var(--hw-yellow);
+}
+.wtb-badge--online {
+  background: var(--hw-yellow);
+  color: var(--hw-obsidian);
+}
+
+.wtb-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--hw-ink);
+  margin: 2px 0 0;
+}
+
+.wtb-desc {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--hw-text-muted);
+  margin: 0 0 8px;
+  flex: 1;
+}
+
+.wtb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+@media (max-width: 820px) {
+  .wtb-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .wtb-card {
+    padding: 22px 18px;
+  }
+}
+
 /* ── Customer Contact Form Section ──────────────────────────────────────── */
 .contact-section {
   background: #F6F7F9;
@@ -2788,6 +2892,7 @@ a.contact-meta-value:hover {
 #koleksi-section,
 #catalog-section,
 #penawaran-section,
+#where-to-buy-section,
 #trust-section,
 #hubungi-kami-section {
   content-visibility: auto;
