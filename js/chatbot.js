@@ -87,6 +87,57 @@
     } catch {}
   }
 
+  function labelForBareUrl(url) {
+    if (/shopee\.co\.id/i.test(url)) return "Shopee";
+    if (/tokopedia\.com/i.test(url)) return "Tokopedia";
+    if (/tiktok\.com/i.test(url)) return "TikTok Shop";
+    if (/instagram\.com/i.test(url)) return "Instagram";
+    if (/share\.google|maps\.google|goo\.gl/i.test(url)) return "Google Maps";
+    if (/wa\.me|whatsapp\.com/i.test(url)) return "WhatsApp";
+    if (/howellcable\.com/i.test(url)) return "Website HOWELL";
+    try {
+      return new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+      return "Buka Link";
+    }
+  }
+
+  function formatBotBubbleHtml(rawText) {
+    const escaped = escapeHtml(rawText);
+    const makeLink = (label, rawHref) => {
+      const href = sanitizeHref(String(rawHref || "").replace(/&amp;/g, "&"));
+      const isExt = /^https?:\/\//i.test(href);
+      const attrs = isExt ? ` target="_blank" rel="noopener noreferrer"` : "";
+      return `<a href="${escapeHtml(href)}" class="hw-bot-inline-link"${attrs}>${label}</a>`;
+    };
+
+    // 1. Replace markdown links [Label](url) using placeholders so bare-URL pass doesn't touch them
+    const tokens = [];
+    let out = escaped.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, (_, label, url) => {
+      const idx = tokens.push(makeLink(label.trim(), url.trim())) - 1;
+      return `@@HWLINK_${idx}@@`;
+    });
+
+    // 2. Replace any stray bare https:// URLs with short labeled buttons
+    out = out.replace(/https?:\/\/[^\s<>,)]+/g, match => {
+      let cleanUrl = match;
+      let trail = "";
+      while (/[.;!?]$/.test(cleanUrl)) {
+        trail = cleanUrl.slice(-1) + trail;
+        cleanUrl = cleanUrl.slice(0, -1);
+      }
+      const rawUrl = cleanUrl.replace(/&amp;/g, "&");
+      const idx = tokens.push(makeLink(escapeHtml(labelForBareUrl(rawUrl)), rawUrl)) - 1;
+      return `@@HWLINK_${idx}@@${trail}`;
+    });
+
+    // 3. Render simple **bold** safely
+    out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+
+    // 4. Restore link button HTML
+    return out.replace(/@@HWLINK_(\d+)@@/g, (_, i) => tokens[Number(i)] || "");
+  }
+
   function sanitizeHref(href) {
     if (!href) return "/";
     if (href.startsWith("/") && !href.startsWith("//")) return href;
@@ -330,7 +381,11 @@
 
       const bubble = document.createElement("div");
       bubble.className = "hw-bot-bubble";
-      bubble.textContent = msg.text;
+      if (msg.role === "user") {
+        bubble.textContent = msg.text;
+      } else {
+        bubble.innerHTML = formatBotBubbleHtml(msg.text);
+      }
       wrap.appendChild(bubble);
 
       if (msg.role !== "user" && Array.isArray(msg.products) && msg.products.length > 0) {

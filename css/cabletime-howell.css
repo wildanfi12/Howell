@@ -3119,6 +3119,25 @@ a.contact-meta-value:hover {
   filter: brightness(0.95);
 }
 
+.hw-bot-inline-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  margin: 1px 2px;
+  border-radius: 5px;
+  background: var(--hw-yellow);
+  color: var(--hw-obsidian);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+  vertical-align: baseline;
+  transition: filter 0.15s ease;
+}
+.hw-bot-inline-link:hover {
+  filter: brightness(0.93);
+}
+
 .hw-bot-quick {
   display: flex;
   gap: 6px;
