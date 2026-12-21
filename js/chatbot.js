@@ -280,6 +280,7 @@
 
       const payload = {
         sessionId: getSessionId(),
+        lang: (window.howellGetLang ? window.howellGetLang() : localStorage.getItem("howell_lang")) || "id",
         message: userText,
         history: history.slice(-10).map(m => ({ role: m.role, text: m.text })),
         page: {
@@ -476,7 +477,8 @@
 
       const typing = document.createElement("div");
       typing.className = "hw-bot-msg hw-bot-msg--bot hw-bot-typing";
-      typing.innerHTML = `<div class="hw-bot-bubble">Sedang mengetik...</div>`;
+      const typingText = (window.howellGetDict && window.howellGetDict().bot && window.howellGetDict().bot.typing) || "Sedang mengetik...";
+      typing.innerHTML = `<div class="hw-bot-bubble">${escapeHtml(typingText)}</div>`;
       messagesEl.appendChild(typing);
       scrollToBottom();
 

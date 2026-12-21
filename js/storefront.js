@@ -253,12 +253,15 @@
     if (wrap) {
       const cats = getCategories();
       const isAll = state.activeCategory === "all";
+      const d = window.howellGetDict ? window.howellGetDict() : null;
+      const catName = (cat) => (window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name);
+      const allLabel = (d && d.ui && d.ui.allChip) || "Semua";
       wrap.innerHTML =
-        `<button type="button" role="tab" aria-selected="${isAll}" class="chip-btn ${isAll ? "is-active" : ""}" data-filter-category="all" data-no-scroll="true">Semua</button>` +
+        `<button type="button" role="tab" aria-selected="${isAll}" class="chip-btn ${isAll ? "is-active" : ""}" data-filter-category="all" data-no-scroll="true">${escapeHtml(allLabel)}</button>` +
         cats
           .map(cat => {
             const active = state.activeCategory === cat.id;
-            return `<button type="button" role="tab" aria-selected="${active}" class="chip-btn ${active ? "is-active" : ""}" data-filter-category="${escapeHtml(cat.id)}" data-no-scroll="true">${escapeHtml(cat.name)}</button>`;
+            return `<button type="button" role="tab" aria-selected="${active}" class="chip-btn ${active ? "is-active" : ""}" data-filter-category="${escapeHtml(cat.id)}" data-no-scroll="true">${escapeHtml(catName(cat))}</button>`;
           })
           .join("");
     }
@@ -272,16 +275,19 @@
     const grid = document.getElementById("collections-grid");
     if (!grid) return;
     const cats = getCategories();
+    const d = window.howellGetDict ? window.howellGetDict() : null;
     grid.innerHTML = cats
       .map(cat => {
         const icon = CATEGORY_ICONS[cat.id] || CATEGORY_ICONS["adapter"];
+        const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
+        const ctaText = d && d.ui ? d.ui.viewCat(cName) : `Lihat ${cName} »`;
         return `
           <div class="collection-card">
             <div class="collection-icon">${icon}</div>
             <div class="collection-body">
-              <h3 class="collection-title">${escapeHtml(cat.name)}</h3>
+              <h3 class="collection-title">${escapeHtml(cName)}</h3>
               <p class="collection-desc">${escapeHtml(cat.desc || "")}</p>
-              <button type="button" class="collection-cta" data-filter-category="${escapeHtml(cat.id)}">Lihat ${escapeHtml(cat.name)} &raquo;</button>
+              <button type="button" class="collection-cta" data-filter-category="${escapeHtml(cat.id)}">${escapeHtml(ctaText)}</button>
             </div>
           </div>`;
       })
@@ -296,7 +302,11 @@
     const safeSku = escapeHtml(product.sku || "-");
     const safeId = escapeHtml(product.id);
     const pdpUrl = `/produk/${encodeURIComponent(product.id)}/`;
-    const badgeLabel = options.badgeLabel || product.badge || "";
+    const d = window.howellGetDict ? window.howellGetDict() : null;
+    const detailLbl = (d && d.ui && d.ui.detail) || "Detail";
+    const addLbl = (d && d.ui && d.ui.addCartShort) || "+ Keranjang";
+    const newBadge = (d && d.ui && d.ui.newBadge) || "BARU";
+    const badgeLabel = options.badgeVariant === "new" ? newBadge : (options.badgeLabel || product.badge || "");
     const badgeClass = options.badgeVariant === "new" ? "product-badge product-badge--new" : "product-badge";
     const badgeHtml = badgeLabel ? `<span class="${badgeClass}">${escapeHtml(badgeLabel)}</span>` : "";
 
@@ -321,8 +331,8 @@
           <div class="product-sku">SKU: ${safeSku}</div>
           <div class="product-price">${formatPrice(product.price)}</div>
           <div class="product-mobile-actions">
-            <a href="${pdpUrl}" class="btn-outline-pill">Detail</a>
-            <button type="button" class="btn-primary-pill" data-add-inquiry="${safeId}">+ Keranjang</button>
+            <a href="${pdpUrl}" class="btn-outline-pill">${escapeHtml(detailLbl)}</a>
+            <button type="button" class="btn-primary-pill" data-add-inquiry="${safeId}">${escapeHtml(addLbl)}</button>
           </div>
         </div>
       </article>`;
@@ -415,8 +425,9 @@
     const bannerText = document.getElementById("active-filter-text");
     if (!grid) return;
 
+    const d = window.howellGetDict ? window.howellGetDict() : null;
     const filtered = getFilteredProducts();
-    if (countEl) countEl.textContent = `${filtered.length} produk`;
+    if (countEl) countEl.textContent = d && d.ui ? d.ui.productsCount(filtered.length) : `${filtered.length} produk`;
 
     if (banner && bannerText) {
       const notes = [];
@@ -440,9 +451,9 @@
     if (filtered.length === 0) {
       grid.innerHTML = `
         <div class="catalog-empty">
-          <h3>Produk tidak ditemukan</h3>
-          <p>Coba gunakan kata kunci lain atau pilih kategori berbeda untuk melihat koleksi HOWELL.</p>
-          <button type="button" class="btn-primary-pill" id="empty-reset-btn">Reset Filter</button>
+          <h3>${escapeHtml((d && d.ui && d.ui.emptyTitle) || "Produk tidak ditemukan")}</h3>
+          <p>${escapeHtml((d && d.ui && d.ui.emptyDesc) || "Coba gunakan kata kunci lain atau pilih kategori berbeda untuk melihat koleksi HOWELL.")}</p>
+          <button type="button" class="btn-primary-pill" id="empty-reset-btn">${escapeHtml((d && d.sections && d.sections.resetFilter) || "Reset Filter")}</button>
         </div>`;
       if (moreWrap) moreWrap.innerHTML = "";
       const resetBtn = document.getElementById("empty-reset-btn");
@@ -457,8 +468,8 @@
       const remaining = filtered.length - slice.length;
       if (remaining > 0) {
         moreWrap.innerHTML = `
-          <button type="button" class="btn-outline-pill" id="btn-load-more">Lihat Lebih Banyak (${remaining} tersisa)</button>
-          <button type="button" class="btn-dark-pill" id="btn-show-all">Tampilkan Semua (${filtered.length})</button>`;
+          <button type="button" class="btn-outline-pill" id="btn-load-more">${escapeHtml(d && d.ui ? d.ui.loadMore(remaining) : `Lihat Lebih Banyak (${remaining} tersisa)`)}</button>
+          <button type="button" class="btn-dark-pill" id="btn-show-all">${escapeHtml(d && d.ui ? d.ui.showAll(filtered.length) : `Tampilkan Semua (${filtered.length})`)}</button>`;
         document.getElementById("btn-load-more").addEventListener("click", () => {
           state.visibleCount += PAGE_SIZE;
           renderCatalog();
@@ -468,7 +479,7 @@
           renderCatalog();
         });
       } else if (filtered.length > PAGE_SIZE) {
-        moreWrap.innerHTML = `<button type="button" class="btn-outline-pill" id="btn-collapse">Ringkas Kembali</button>`;
+        moreWrap.innerHTML = `<button type="button" class="btn-outline-pill" id="btn-collapse">${escapeHtml((d && d.ui && d.ui.collapse) || "Ringkas Kembali")}</button>`;
         document.getElementById("btn-collapse").addEventListener("click", () => {
           state.visibleCount = PAGE_SIZE;
           renderCatalog();
@@ -965,6 +976,13 @@
     renderCatalog();
     updateInquiryBadges();
     bindEvents();
+
+    window.addEventListener("howell:langchange", () => {
+      renderCategoryMenus();
+      renderHeroAndNewSections();
+      renderCatalog();
+      renderInquiryDrawer();
+    });
 
     window.addEventListener("popstate", () => {
       applyRouteFromPath(window.location.pathname, true);

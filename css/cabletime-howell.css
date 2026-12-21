@@ -1162,22 +1162,23 @@ input:disabled {
   min-height: 38px;
   padding: 0 15px;
   border-radius: var(--hw-radius-pill);
-  border: 1px solid var(--hw-border);
-  background: var(--hw-bg-white);
-  color: var(--hw-ink);
+  border: 1px solid var(--hw-yellow);
+  background: var(--hw-yellow);
+  color: #FFFFFF;
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 .chip-btn:hover {
-  background: var(--hw-yellow-soft);
-  border-color: var(--hw-yellow);
+  background: #EAB308;
+  border-color: #EAB308;
+  color: #FFFFFF;
 }
 .chip-btn.is-active {
-  background: var(--hw-yellow);
-  border-color: var(--hw-yellow);
-  color: #FFFFFF;
+  background: #FFFFFF;
+  border-color: var(--hw-obsidian);
+  color: var(--hw-obsidian);
 }
 
 .catalog-tools-right {

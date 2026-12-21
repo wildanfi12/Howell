@@ -112,8 +112,10 @@
     if (mobileCats) {
       mobileCats.innerHTML = cats
         .map(
-          cat =>
-            `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cat.name)}</span>${chevron}</a></li>`
+          cat => {
+            const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
+            return `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cName)}</span>${chevron}</a></li>`;
+          }
         )
         .join("");
     }
@@ -123,8 +125,10 @@
       footerList.innerHTML = cats
         .slice(0, 6)
         .map(
-          cat =>
-            `<li><a href="${categoryToPath(cat.id)}" class="footer-link">${escapeHtml(cat.name)}</a></li>`
+          cat => {
+            const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
+            return `<li><a href="${categoryToPath(cat.id)}" class="footer-link">${escapeHtml(cName)}</a></li>`;
+          }
         )
         .join("");
     }
@@ -161,13 +165,17 @@
 
     // Breadcrumb
     const bc = document.getElementById("pdp-breadcrumb");
+    const d = window.howellGetDict ? window.howellGetDict() : null;
+    const pbcHome = (d && d.mobile && d.mobile.home) || "Beranda";
+    const pbcProd = (d && d.mobile && d.mobile.products) || "Produk";
+    const pbcCat = window.howellCatName ? window.howellCatName(product.category, product.categoryName || "Produk") : (product.categoryName || "Produk");
     if (bc) {
       bc.innerHTML = `
-        <a href="/">Beranda</a>
+        <a href="/">${escapeHtml(pbcHome)}</a>
         <span aria-hidden="true">/</span>
-        <a href="/produk/">Produk</a>
+        <a href="/produk/">${escapeHtml(pbcProd)}</a>
         <span aria-hidden="true">/</span>
-        <a href="${categoryToPath(product.category)}">${escapeHtml(product.categoryName || "Produk")}</a>
+        <a href="${categoryToPath(product.category)}">${escapeHtml(pbcCat)}</a>
         <span aria-hidden="true">/</span>
         <span class="pdp-bc-current">${escapeHtml(product.name)}</span>`;
     }
@@ -305,6 +313,9 @@
     const safeName = escapeHtml(product.name);
     const safeSku = escapeHtml(product.sku || "-");
     const safeId = escapeHtml(product.id);
+    const d = window.howellGetDict ? window.howellGetDict() : null;
+    const detailLbl = (d && d.ui && d.ui.detail) || "Detail";
+    const addLbl = (d && d.ui && d.ui.addCartShort) || "+ Keranjang";
     const badgeHtml = product.badge ? `<span class="product-badge">${escapeHtml(product.badge)}</span>` : "";
 
     return `
@@ -325,8 +336,8 @@
           <div class="product-sku">SKU: ${safeSku}</div>
           <div class="product-price">${formatPrice(product.price)}</div>
           <div class="product-mobile-actions">
-            <a href="${url}" class="btn-outline-pill">Detail</a>
-            <button type="button" class="btn-primary-pill" data-add-inquiry-id="${safeId}">+ Keranjang</button>
+            <a href="${url}" class="btn-outline-pill">${escapeHtml(detailLbl)}</a>
+            <button type="button" class="btn-primary-pill" data-add-inquiry-id="${safeId}">${escapeHtml(addLbl)}</button>
           </div>
         </div>
       </article>`;
@@ -716,6 +727,11 @@
     renderProductPage();
     updateInquiryBadges();
     bindGlobalEvents();
+    window.addEventListener("howell:langchange", () => {
+      renderMenus();
+      renderProductPage();
+      renderInquiryDrawer();
+    });
   }
 
   if (document.readyState === "loading") {

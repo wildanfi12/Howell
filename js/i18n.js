@@ -107,12 +107,54 @@
         catHeading: "Kategori Produk",
         cartTitle: "Keranjang"
       },
+      ui: {
+        allChip: "Semua",
+        productsCount: n => `${n} produk`,
+        detail: "Detail",
+        addCartShort: "+ Keranjang",
+        newBadge: "BARU",
+        viewCat: name => `Lihat ${name} »`,
+        sortOpts: ["Paling Relevan", "SKU: A-Z", "Nama: A-Z", "Harga Terendah", "Harga Tertinggi"],
+        loadMore: n => `Lihat Lebih Banyak (${n} tersisa)`,
+        showAll: n => `Tampilkan Semua (${n})`,
+        collapse: "Ringkas Kembali",
+        emptyTitle: "Produk tidak ditemukan",
+        emptyDesc: "Coba gunakan kata kunci lain atau pilih kategori berbeda untuk melihat koleksi HOWELL.",
+        cartEmpty1: "Keranjang Anda masih kosong.",
+        cartEmpty2: "Pilih produk lalu klik tombol Keranjang untuk mengirim pesanan atau pertanyaan sekaligus lewat WhatsApp.",
+        browseProducts: "Lihat Produk",
+        remove: "Hapus",
+        sendWa: "Kirim ke WhatsApp",
+        filterActive: (notes, n) => `Filter aktif (${notes}) - ${n} hasil ditemukan`,
+        cfLabels: ["Nama Lengkap *", "Nomor WhatsApp *", "Email (Opsional)", "Keperluan", "Pesan *"],
+        cfTopics: ["Pertanyaan Produk", "Pemesanan & Stok", "Klaim Garansi", "Kerja Sama B2B / Reseller", "Lainnya"],
+        footerHours: "Senin - Jumat, 08:30 - 17:30 WIB\nSabtu, 08:30 - 17:00 WIB | Minggu & Libur Tutup",
+        copyright: "© 2026 PT Howell Niaga Indonesia. Seluruh Hak Cipta Dilindungi."
+      },
+      cats: {
+        "patch-cable": "Patch Cable & Networking",
+        "hdmi-video": "HDMI Cables",
+        "displayport": "DisplayPort 8K / 16K",
+        "dvi-vga": "DVI & VGA Cables",
+        "audio": "Audio Cables",
+        "power-cable": "Power & PDU Cables",
+        "adapter": "Adapter, Switch & Splitter",
+        "gadget-acc": "Gadget Acc",
+        "computer-acc": "Computer Acc"
+      },
       pdp: {
+        relatedEyebrow: "Rekomendasi Serupa",
         tabDesc: "Deskripsi",
         tabSpecs: "Spesifikasi Teknis",
         tabWarranty: "Pengiriman & Garansi",
-        relatedTitle: "Produk Terkait Lainnya",
-        seeAll: "Lihat Semua »"
+        relatedTitle: "Produk Terkait",
+        seeAll: "Lihat Semua »",
+        variantLabel: "Panjang / Varian:",
+        share: "Bagikan Produk",
+        addToCart: "Tambahkan Ke Keranjang",
+        buyWa: "Beli / Tanya via WhatsApp",
+        viewPdf: "Lihat Katalog PDF",
+        consultB2b: "Konsultasi Sales B2B"
       },
       bot: {
         subtitle: "Tanya produk, SKU & spesifikasi",
@@ -120,7 +162,10 @@
         placeholder: "Tulis pertanyaan produk atau SKU...",
         send: "Kirim",
         reset: "Reset",
-        close: "Tutup"
+        close: "Tutup",
+        typing: "Sedang mengetik...",
+        welcome: "Halo, saya HOWELL Assistant. Ada yang bisa dibantu seputar produk, SKU, spesifikasi kabel, garansi, atau pembelian B2B?",
+        quick: ["Rekomendasi HDMI 8K", "Kabel LAN Cat8", "Where to Buy", "Penawaran B2B"]
       }
     },
     en: {
@@ -220,12 +265,54 @@
         catHeading: "Product Categories",
         cartTitle: "Cart"
       },
+      ui: {
+        allChip: "All",
+        productsCount: n => `${n} products`,
+        detail: "Details",
+        addCartShort: "+ Cart",
+        newBadge: "NEW",
+        viewCat: name => `View ${name} »`,
+        sortOpts: ["Most Relevant", "SKU: A-Z", "Name: A-Z", "Lowest Price", "Highest Price"],
+        loadMore: n => `Load More (${n} left)`,
+        showAll: n => `Show All (${n})`,
+        collapse: "Show Less",
+        emptyTitle: "No products found",
+        emptyDesc: "Try another keyword or choose a different category to browse HOWELL products.",
+        cartEmpty1: "Your cart is empty.",
+        cartEmpty2: "Select products and click Cart to send your order or inquiry together via WhatsApp.",
+        browseProducts: "Browse Products",
+        remove: "Remove",
+        sendWa: "Send to WhatsApp",
+        filterActive: (notes, n) => `Active filter (${notes}) - ${n} results found`,
+        cfLabels: ["Full Name *", "WhatsApp Number *", "Email (Optional)", "Inquiry Type", "Message *"],
+        cfTopics: ["Product Question", "Order & Stock", "Warranty Claim", "B2B / Reseller Partnership", "Other"],
+        footerHours: "Mon - Fri, 08:30 - 17:30 WIB\nSat, 08:30 - 17:00 WIB | Sun & Holidays Closed",
+        copyright: "© 2026 PT Howell Niaga Indonesia. All Rights Reserved."
+      },
+      cats: {
+        "patch-cable": "Patch Cable & Networking",
+        "hdmi-video": "HDMI Cables",
+        "displayport": "DisplayPort 8K / 16K",
+        "dvi-vga": "DVI & VGA Cables",
+        "audio": "Audio Cables",
+        "power-cable": "Power & PDU Cables",
+        "adapter": "Adapter, Switch & Splitter",
+        "gadget-acc": "Gadget Accessories",
+        "computer-acc": "Computer Accessories"
+      },
       pdp: {
+        relatedEyebrow: "Similar Recommendations",
         tabDesc: "Description",
         tabSpecs: "Technical Specs",
         tabWarranty: "Shipping & Warranty",
         relatedTitle: "Related Products",
-        seeAll: "View All »"
+        seeAll: "View All »",
+        variantLabel: "Length / Variant:",
+        share: "Share Product",
+        addToCart: "Add to Cart",
+        buyWa: "Buy / Ask via WhatsApp",
+        viewPdf: "View PDF Catalog",
+        consultB2b: "Consult B2B Sales"
       },
       bot: {
         subtitle: "Ask products, SKU & specs",
@@ -233,7 +320,10 @@
         placeholder: "Ask about a product or SKU...",
         send: "Send",
         reset: "Reset",
-        close: "Close"
+        close: "Close",
+        typing: "Typing...",
+        welcome: "Hello! I am HOWELL Assistant. How can I help you with products, SKU, cable specs, warranty, or B2B orders?",
+        quick: ["HDMI 8K Recommendations", "Cat8 LAN Cable", "Where to Buy", "B2B Inquiry"]
       }
     },
     zh: {
@@ -333,12 +423,54 @@
         catHeading: "产品分类",
         cartTitle: "购物车"
       },
+      ui: {
+        allChip: "全部",
+        productsCount: n => `共 ${n} 款产品`,
+        detail: "详情",
+        addCartShort: "+ 购物车",
+        newBadge: "新品",
+        viewCat: name => `查看${name} »`,
+        sortOpts: ["综合排序", "SKU: A-Z", "名称: A-Z", "价格最低", "价格最高"],
+        loadMore: n => `查看更多 (剩余 ${n} 款)`,
+        showAll: n => `显示全部 (${n})`,
+        collapse: "收起列表",
+        emptyTitle: "未找到相关产品",
+        emptyDesc: "请尝试其他关键词或切换分类浏览 HOWELL 产品。",
+        cartEmpty1: "您的购物车为空。",
+        cartEmpty2: "选择产品后点击购物车，即可通过 WhatsApp 一键发送询盘或订单。",
+        browseProducts: "浏览产品",
+        remove: "删除",
+        sendWa: "发送至 WhatsApp",
+        filterActive: (notes, n) => `当前筛选 (${notes}) - 找到 ${n} 款产品`,
+        cfLabels: ["姓名 *", "WhatsApp 号码 *", "电子邮箱 (选填)", "咨询类型", "留言内容 *"],
+        cfTopics: ["产品咨询", "下单与库存", "售后保修", "B2B / 经销合作", "其他"],
+        footerHours: "周一至周五 08:30 - 17:30 WIB\n周六 08:30 - 17:00 WIB | 周日及节假日休息",
+        copyright: "© 2026 PT Howell Niaga Indonesia. 版权所有。"
+      },
+      cats: {
+        "patch-cable": "网络跳线与布线",
+        "hdmi-video": "HDMI 高清线",
+        "displayport": "DisplayPort 8K / 16K",
+        "dvi-vga": "DVI 与 VGA 线缆",
+        "audio": "音频线缆",
+        "power-cable": "电源线与 PDU",
+        "adapter": "转接器、切换器与分配器",
+        "gadget-acc": "数码配件",
+        "computer-acc": "电脑配件"
+      },
       pdp: {
+        relatedEyebrow: "同类推荐",
         tabDesc: "产品详情",
         tabSpecs: "技术规格",
         tabWarranty: "发货与质保",
         relatedTitle: "相关产品推荐",
-        seeAll: "查看全部 »"
+        seeAll: "查看全部 »",
+        variantLabel: "长度 / 规格：",
+        share: "分享产品",
+        addToCart: "加入购物车",
+        buyWa: "通过 WhatsApp 购买 / 咨询",
+        viewPdf: "查看 PDF 目录",
+        consultB2b: "咨询 B2B 销售"
       },
       bot: {
         subtitle: "咨询产品、SKU 与规格",
@@ -346,7 +478,10 @@
         placeholder: "输入产品或 SKU 问题...",
         send: "发送",
         reset: "重置",
-        close: "关闭"
+        close: "关闭",
+        typing: "正在输入...",
+        welcome: "您好！我是 HOWELL 智能助手。请问有什么可以帮您了解产品、SKU、线缆规格、保修或 B2B 采购？",
+        quick: ["HDMI 8K 推荐", "Cat8 网线", "购买渠道", "B2B 合作"]
       }
     }
   };
@@ -519,12 +654,45 @@
     if (mTabs[2]) mTabs[2].textContent = t.mobile.products;
     if (mTabs[3]) mTabs[3].textContent = t.mobile.cart;
 
-    // PDP tabs & related
+    // Sort select options
+    const sortOpts = document.querySelectorAll("#catalog-sort-select option");
+    sortOpts.forEach((opt, i) => {
+      if (t.ui.sortOpts[i]) opt.textContent = t.ui.sortOpts[i];
+    });
+
+    // Contact form labels & topic options
+    document.querySelectorAll("#customer-contact-form label").forEach((lbl, i) => {
+      if (t.ui.cfLabels[i]) lbl.textContent = t.ui.cfLabels[i];
+    });
+    document.querySelectorAll("#cf-topic option").forEach((opt, i) => {
+      if (t.ui.cfTopics[i]) opt.textContent = t.ui.cfTopics[i];
+    });
+
+    // Footer operating hours & copyright
+    const fHours = document.querySelector("#footer-contact .footer-grid > div:first-child .footer-text");
+    if (fHours) fHours.innerHTML = t.sections.metaHoursVal.replace(" | ", "<br>");
+    const copyP = document.querySelector(".footer-bottom p");
+    if (copyP) copyP.textContent = t.ui.copyright;
+
+    // PDP static elements
+    setText(".pdp-related-section .section-eyebrow", t.pdp.relatedEyebrow);
     setText('.pdp-tab-btn[data-tab="desc"]', t.pdp.tabDesc);
     setText('.pdp-tab-btn[data-tab="specs"]', t.pdp.tabSpecs);
     setText('.pdp-tab-btn[data-tab="warranty"]', t.pdp.tabWarranty);
     setText("#pdp-more-link", t.pdp.seeAll);
     setText(".pdp-related-section .section-title", t.pdp.relatedTitle);
+    // Trust strip on PDP (no #trust-section ID)
+    document.querySelectorAll(".trust-strip:not(#trust-section) .trust-item").forEach((item, i) => {
+      if (!trustPairs[i]) return;
+      const ti = item.querySelector(".trust-title");
+      const de = item.querySelector(".trust-desc");
+      if (ti) ti.textContent = trustPairs[i][0];
+      if (de) de.textContent = trustPairs[i][1];
+    });
+
+    // Mobile drawer category heading
+    const mobCatHead = document.querySelector("#mobile-drawer .drawer-body > div:not(.mobile-lang-switcher)");
+    if (mobCatHead) mobCatHead.textContent = t.mobile.catHeading;
 
     // Floating Bot (if already mounted)
     setText(".hw-bot-subtitle", t.bot.subtitle);
@@ -533,6 +701,16 @@
     setText("#hw-bot-send", t.bot.send);
     setText("#hw-bot-reset", t.bot.reset);
     setText("#hw-bot-close", t.bot.close);
+    document.querySelectorAll("#hw-bot-quick .hw-bot-chip").forEach((chip, i) => {
+      if (t.bot.quick[i]) {
+        chip.textContent = t.bot.quick[i];
+        chip.setAttribute("data-bot-prompt", t.bot.quick[i]);
+      }
+    });
+
+    try {
+      window.dispatchEvent(new CustomEvent("howell:langchange", { detail: { lang: code, dict: t } }));
+    } catch {}
   }
 
   function init() {
@@ -543,15 +721,18 @@
     });
 
     const initial = getSavedLang();
+    applyLanguage(initial);
     if (initial !== "id") {
-      // Wait briefly so deferred bot widget can mount if present
-      applyLanguage(initial);
       setTimeout(() => applyLanguage(initial), 300);
-    } else {
-      applyLanguage("id");
     }
   }
 
+  window.howellGetLang = getSavedLang;
+  window.howellGetDict = () => DICT[getSavedLang()] || DICT.id;
+  window.howellCatName = (catId, fallback) => {
+    const d = DICT[getSavedLang()] || DICT.id;
+    return (d.cats && d.cats[catId]) || fallback || catId;
+  };
   window.howellSetLang = applyLanguage;
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
