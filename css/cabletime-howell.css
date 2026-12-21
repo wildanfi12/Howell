@@ -407,6 +407,60 @@ input:disabled {
   border: 2px solid var(--hw-bg-white);
 }
 
+/* Header Language Switcher (ID / EN / 中文) */
+.header-lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 6px;
+  background: #F4F5F7;
+  border: 1px solid var(--hw-border);
+  flex-shrink: 0;
+}
+
+.mobile-lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  margin: 4px 12px 12px;
+  border-radius: 6px;
+  background: #F4F5F7;
+  border: 1px solid var(--hw-border);
+}
+.mobile-lang-switcher .header-lang-btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.header-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--hw-text-muted);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.header-lang-btn:hover {
+  color: var(--hw-ink);
+  background: rgba(17, 19, 24, 0.06);
+}
+.header-lang-btn.is-active {
+  background: var(--hw-yellow);
+  color: var(--hw-obsidian);
+}
+
 /* Mobile-only Header Controls */
 .mobile-menu-btn,
 .mobile-inquiry-btn {

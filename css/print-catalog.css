@@ -366,21 +366,17 @@ body {
 /* Category Quick Chips */
 .category-chips {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  overflow-x: auto;
   padding-bottom: 2px;
-  scrollbar-width: none;
-}
-.category-chips::-webkit-scrollbar {
-  display: none;
 }
 
 .chip-btn {
   background: #1B1E24;
   color: #D4D4D8;
   border: 1px solid #2E323A;
-  padding: 5px 12px;
+  padding: 5px 10px;
   border-radius: 6px;
   font-size: 11px;
   font-weight: 600;

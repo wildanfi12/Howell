@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/banners/lan/13.png" fetchpriority="high">
-  <link rel="stylesheet" href="css/cabletime-howell.css?v=20261221-prod11">
+  <link rel="stylesheet" href="css/cabletime-howell.css?v=20261221-prod12">
 </head>
 <body id="top">
   <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
@@ -77,6 +77,12 @@
       </form>
 
       <div class="header-actions">
+        <div class="header-lang-switcher" role="group" aria-label="Pilih Bahasa / Language">
+          <button type="button" class="header-lang-btn is-active" data-set-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="header-lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="header-lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+
         <button type="button" class="header-action-link header-action-link--inquiry" id="open-inquiry-btn" aria-label="Buka Keranjang">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
           <span>Keranjang</span>
@@ -537,6 +543,11 @@
       <button type="button" class="drawer-close-text" id="close-mobile-drawer-btn">Tutup</button>
     </div>
     <div class="drawer-body">
+      <div class="mobile-lang-switcher" role="group" aria-label="Pilih Bahasa / Language">
+        <button type="button" class="header-lang-btn is-active" data-set-lang="id" aria-pressed="true">ID</button>
+        <button type="button" class="header-lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="header-lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+      </div>
       <ul class="cat-sidebar-list" id="mobile-nav-list">
         <li><a href="/" class="cat-sidebar-btn mobile-nav-link">Home</a></li>
         <li><a href="/produk/" class="cat-sidebar-btn mobile-nav-link">Produk</a></li>
@@ -580,8 +591,9 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/products.js?v=20261221-prod11"></script>
-  <script src="js/storefront.js?v=20261221-prod11"></script>
-  <script src="js/chatbot.js?v=20261221-prod11" defer></script>
+  <script src="js/products.js?v=20261221-prod12"></script>
+  <script src="js/storefront.js?v=20261221-prod12"></script>
+  <script src="js/chatbot.js?v=20261221-prod12" defer></script>
+  <script src="js/i18n.js?v=20261221-prod12" defer></script>
 </body>
 </html>
