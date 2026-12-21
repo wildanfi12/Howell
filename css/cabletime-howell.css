@@ -555,9 +555,9 @@ input:disabled {
 .hero-editorial-stage {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 6.2;
-  min-height: 440px;
-  max-height: 620px;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  max-height: min(76vh, 760px);
   background: #0B0C0E;
 }
 
@@ -584,7 +584,7 @@ input:disabled {
 .hero-ed-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   display: block;
 }
@@ -594,8 +594,8 @@ input:disabled {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 130px;
-  background: linear-gradient(to top, rgba(11, 12, 14, 0.85) 0%, rgba(11, 12, 14, 0.35) 55%, transparent 100%);
+  height: 64px;
+  background: linear-gradient(to top, rgba(11, 12, 14, 0.55) 0%, transparent 100%);
   pointer-events: none;
   z-index: 4;
 }
@@ -1202,13 +1202,13 @@ input:disabled {
 .offer-media {
   aspect-ratio: 16 / 9;
   width: 100%;
-  background: #101114;
+  background: #0D0E11;
   overflow: hidden;
 }
 .offer-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   transition: transform 0.3s ease;
 }
@@ -2492,7 +2492,8 @@ input:disabled {
 
   .hero-editorial-stage {
     aspect-ratio: 16 / 9;
-    min-height: 210px;
+    min-height: 0;
+    max-height: none;
   }
 
   .hero-ed-arrow {
@@ -2647,12 +2648,148 @@ input:disabled {
   }
 }
 
+/* ── Customer Contact Form Section ──────────────────────────────────────── */
+.contact-section {
+  background: #F6F7F9;
+  border-top: 1px solid var(--hw-border-light);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.contact-info-card,
+.contact-form-card {
+  background: var(--hw-bg-white);
+  border: 1px solid var(--hw-border-light);
+  border-radius: var(--hw-radius-card);
+  padding: 30px;
+}
+
+.contact-lead {
+  color: var(--hw-text-muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin-top: 10px;
+  margin-bottom: 22px;
+}
+
+.contact-meta-list {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-meta-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hw-border-light);
+}
+
+.contact-meta-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--hw-text-muted);
+}
+
+.contact-meta-value {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--hw-ink);
+  text-decoration: none;
+}
+a.contact-meta-value:hover {
+  color: #B47E00;
+}
+
+.customer-contact-form {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--hw-ink);
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--hw-border);
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: var(--hw-ink);
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  outline: none;
+  border-color: var(--hw-obsidian);
+  box-shadow: 0 0 0 2px rgba(17, 19, 24, 0.12);
+}
+
+.contact-field textarea {
+  resize: vertical;
+  min-height: 108px;
+}
+
+.contact-submit-btn {
+  width: 100%;
+  padding: 13px 20px;
+  font-size: 14.5px;
+  font-weight: 700;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .contact-form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact-info-card,
+  .contact-form-card {
+    padding: 22px 18px;
+  }
+}
+
 /* Below-the-fold paint optimization */
 #new-products-section,
 #koleksi-section,
 #catalog-section,
 #penawaran-section,
-#trust-section {
+#trust-section,
+#hubungi-kami-section {
   content-visibility: auto;
   contain-intrinsic-size: auto 600px;
 }

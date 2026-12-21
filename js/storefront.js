@@ -7,6 +7,7 @@
   "use strict";
 
   const WA_CS_NUMBER = "6281188031976";
+  const WA_B2B_NUMBER = "6285771666931";
   const STORAGE_KEY = "howell_v2_inquiry";
   const PAGE_SIZE = 20;
 
@@ -749,6 +750,34 @@
           : "Halo HOWELL, saya ingin berkonsultasi mengenai produk kabel dan konektivitas.";
         window.open(`https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
         showToast("Membuka WhatsApp CS HOWELL...");
+      });
+    }
+
+    const contactForm = document.getElementById("customer-contact-form");
+    if (contactForm) {
+      contactForm.addEventListener("submit", e => {
+        e.preventDefault();
+        const name = (document.getElementById("cf-name")?.value || "").trim();
+        const phone = (document.getElementById("cf-phone")?.value || "").trim();
+        const email = (document.getElementById("cf-email")?.value || "").trim();
+        const topic = (document.getElementById("cf-topic")?.value || "Pertanyaan Produk").trim();
+        const message = (document.getElementById("cf-message")?.value || "").trim();
+        if (!name || !phone || !message) {
+          showToast("Mohon lengkapi nama, nomor WhatsApp, dan pesan.");
+          return;
+        }
+        const targetWa = topic.includes("B2B") ? WA_B2B_NUMBER : WA_CS_NUMBER;
+        const lines = [
+          "Halo HOWELL Indonesia,",
+          `Nama: ${name}`,
+          `WhatsApp: ${phone}`,
+          ...(email ? [`Email: ${email}`] : []),
+          `Keperluan: ${topic}`,
+          `Pesan: ${message}`
+        ];
+        window.open(`https://wa.me/${targetWa}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener,noreferrer");
+        showToast("Pesan siap dikirim via WhatsApp!");
+        contactForm.reset();
       });
     }
 
