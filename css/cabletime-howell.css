@@ -1121,8 +1121,8 @@ input:disabled {
   border-color: var(--hw-yellow);
 }
 .chip-btn.is-active {
-  background: var(--hw-obsidian);
-  border-color: var(--hw-obsidian);
+  background: var(--hw-yellow);
+  border-color: var(--hw-yellow);
   color: #FFFFFF;
 }
 
