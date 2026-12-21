@@ -7,7 +7,7 @@ let currentLanguage = 'id';
 const PRINT_TRANSLATIONS = {
   id: {
     page_title: "HOWELL Official Product Catalog & Inventory - Cetak / Simpan PDF",
-    toolbar_title: "Katalog Inventaris & Qty/Karton Resmi HOWELL",
+    toolbar_title: "Katalog Resmi Produk HOWELL",
     btn_print: "Cetak / Simpan PDF",
     btn_print_all: "Cetak Semua (10 Kategori)",
     btn_back: "Kembali ke Website",
@@ -345,10 +345,14 @@ function renderCatalog() {
 
     if (matchedCatRows.length === 0) return;
 
+    matchedCatRows.sort((a, b) =>
+      String(a.sku || "").localeCompare(String(b.sku || ""), "en", { numeric: true, sensitivity: "base" })
+    );
+
     totalDisplayedRows += matchedCatRows.length;
     const localizedCatTitle = getCategoryTitle(cat.id);
 
-    // Render Section & Table matching official Howell format
+    // Render Section & Table (clean 3-column layout: SKU | PRODUCT NAME | LENGTH)
     outputHtml += `
       <div class="category-section">
         <div class="category-header">
@@ -364,22 +368,22 @@ function renderCatalog() {
               <th class="col-sku">${escapeHtml(t.col_sku)}</th>
               <th class="col-desc">${escapeHtml(t.col_name)}</th>
               <th class="col-len">${escapeHtml(t.col_length)}</th>
-              <th class="col-qty">${escapeHtml(t.col_qty)}</th>
             </tr>
           </thead>
           <tbody>
             ${matchedCatRows.map((row, idx) => {
               const rowClass = idx % 2 === 0 ? 'row-odd' : 'row-even';
-              const specDisplay = (row.description && row.description.trim()) ? row.description.trim() : '-';
+              const cleanName = String(row.name || '').replace(/\s*\(SKU\s*:\s*[^)]+\)\s*$/i, '').trim();
+              const specRaw = (row.description && row.description.trim()) ? row.description.trim() : '';
+              const showSpec = specRaw && specRaw.toLowerCase() !== String(row.length || '').trim().toLowerCase() && specRaw !== '-';
               return `
                 <tr class="${rowClass}">
                   <td class="col-sku">${escapeHtml(row.sku)}</td>
                   <td class="col-desc">
-                    <div class="product-name">${escapeHtml(row.name)}</div>
-                    <div class="product-spec">${escapeHtml(specDisplay)}</div>
+                    <div class="product-name">${escapeHtml(cleanName)}</div>
+                    ${showSpec ? `<div class="product-spec">${escapeHtml(specRaw)}</div>` : ''}
                   </td>
-                  <td class="col-len">${escapeHtml(row.length)}</td>
-                  <td class="col-qty">${escapeHtml(row.qty)}</td>
+                  <td class="col-len">${escapeHtml(row.length || '-')}</td>
                 </tr>
               `;
             }).join('')}
