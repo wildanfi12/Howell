@@ -283,8 +283,8 @@
           <div class="banner-controls">
             <div class="grid-2">
               <label class="field">
-                <span>${i === 0 ? "Nama Event / Label Tab" : "Label Tab"}</span>
-                <input type="text" data-hero-field="tabLabel" value="${escapeHtml(b.tabLabel || "")}" maxlength="40" placeholder="${i === 0 ? "Contoh: Pay Day Sale / 1.1 Mega Sale" : "Label tab banner"}">
+                <span>${i === 0 ? "Nama Event / Judul Tab (bisa diganti)" : "Judul Tab (bisa diganti)"}</span>
+                <input type="text" data-hero-field="tabLabel" value="${escapeHtml(b.tabLabel || "")}" maxlength="40" placeholder="${i === 0 ? "Contoh: Pay Day Sale / 1.1 Mega Sale" : "Masukkan judul tab banner"}">
               </label>
               <label class="field">
                 <span>Link Tujuan saat Diklik</span>
