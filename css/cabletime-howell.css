@@ -294,7 +294,7 @@ input:disabled {
   align-items: center;
   background: #F4F5F7;
   border: 1.5px solid #D8DCE3;
-  border-radius: var(--hw-radius-pill);
+  border-radius: 8px;
   overflow: hidden;
   transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -368,6 +368,8 @@ input:disabled {
 }
 
 .header-action-link--inquiry {
+  height: 42px;
+  border-radius: 8px;
   background: var(--hw-obsidian);
   color: #FFFFFF;
   padding: 0 16px 0 12px;
@@ -410,11 +412,11 @@ input:disabled {
 /* Header Language Switcher (ID / EN / 中文) */
 .header-lang-switcher {
   display: inline-flex;
-  align-items: center;
-  height: 40px;
+  align-items: stretch;
+  height: 42px;
   padding: 3px;
   gap: 2px;
-  border-radius: 6px;
+  border-radius: 8px;
   background: #F4F5F7;
   border: 1px solid var(--hw-border);
   flex-shrink: 0;
@@ -439,10 +441,10 @@ input:disabled {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 32px;
+  height: 100%;
   padding: 0 9px;
   border: 0;
-  border-radius: 4px;
+  border-radius: 6px;
   background: transparent;
   color: var(--hw-text-muted);
   font-family: inherit;
