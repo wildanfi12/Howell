@@ -221,7 +221,7 @@
 
     if (/(garansi|warranty|rusak|klaim|retur)/.test(q)) {
       return {
-        text: "Seluruh produk resmi PT Howell Niaga Indonesia dilindungi garansi resmi hingga 12 bulan. Untuk bantuan klaim garansi, silakan hubungi CS WhatsApp +62 811-8803-1976 atau isi form Hubungi Kami.",
+        text: "Seluruh produk resmi PT Howell Niaga Indonesia dilindungi garansi resmi 12 & 24 bulan (sesuai seri produk). Untuk bantuan klaim garansi, silakan hubungi CS WhatsApp +62 811-8803-1976 atau isi form Hubungi Kami.",
         link: { label: "Isi Form Hubungi Kami", href: "/hubungi-kami/" },
         products: []
       };

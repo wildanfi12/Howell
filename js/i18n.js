@@ -58,10 +58,10 @@
         wtbEyebrow: "Channel Pembelian Resmi",
         wtbTitle: "Where to Buy",
         wtbOnlineTitle: "Official Marketplace",
-        wtbOnlineDesc: "Belanja online dengan jaminan produk asli dan garansi resmi 12 bulan melalui Official Store HOWELL.",
+        wtbOnlineDesc: "Belanja online dengan jaminan produk asli dan garansi resmi 12 & 24 bulan melalui Official Store HOWELL.",
         storyEyebrow: "Kisah Brand HOWELL",
         storyTitle: "Perjalanan Kami Sejak 2009",
-        storyDesc: "Mengenal lebih dekat perjalanan PT Howell Niaga Indonesia dalam menghadirkan kabel, adapter, dan solusi konektivitas berstandar profesional dengan garansi resmi hingga 12 bulan untuk rumah, kantor, dan proyek B2B di seluruh Indonesia.",
+        storyDesc: "Mengenal lebih dekat perjalanan PT Howell Niaga Indonesia dalam menghadirkan kabel, adapter, dan solusi konektivitas berstandar profesional dengan garansi resmi 12 & 24 bulan untuk rumah, kantor, dan proyek B2B di seluruh Indonesia.",
         storyBtnProducts: "Jelajahi Produk",
         storyBtnContact: "Hubungi Kami",
         trust1Title: "Distributor Resmi",
@@ -69,7 +69,7 @@
         trust2Title: "Produk Lengkap",
         trust2Desc: "137 produk kabel & konektivitas",
         trust3Title: "Garansi Resmi",
-        trust3Desc: "Jaminan garansi hingga 12 bulan",
+        trust3Desc: "Jaminan garansi resmi 12 & 24 bulan",
         trust4Title: "Dukungan Teknis & B2B",
         trust4Desc: "Konsultasi cepat via WhatsApp",
         contactEyebrow: "Layanan Pelanggan & Kerja Sama",
@@ -188,7 +188,7 @@
         visiTitle: "VISI",
         visiQuote: "“Menjadi perusahaan trading terdepan di Indonesia dengan reputasi yang unggul, terpercaya, dan berstandar internasional.”",
         visiSub1Title: "Reputasi Unggul & Terpercaya",
-        visiSub1Desc: "Dibangun sejak 2009 melalui integritas pasokan, jaminan produk asli bergaransi resmi 12 bulan, dan kepercayaan mitra ritel, korporasi, serta institusi pemerintah.",
+        visiSub1Desc: "Dibangun sejak 2009 melalui integritas pasokan, jaminan produk asli bergaransi resmi 12 & 24 bulan, dan kepercayaan mitra ritel, korporasi, serta institusi pemerintah.",
         visiSub2Title: "Standar Kualitas Internasional",
         visiSub2Desc: "Mengadopsi spesifikasi ketat sertifikasi internasional (HDMI ATC, DisplayPort VESA, CE, RoHS) dengan bahan tembaga murni untuk transmisi optimal.",
         misiEyebrow: "KOMITMEN OPERASIONAL",
@@ -201,7 +201,7 @@
         ctaDesc: "Jelajahi 137 produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.",
         btnProducts: "Jelajahi Produk",
         btnContact: "Hubungi Kami",
-        facts: [["Berdiri", "2009"], ["Cakupan", "B2B, B2C, B2G"], ["Katalog", "137 Produk"], ["Garansi", "12 Bulan"]]
+        facts: [["Berdiri", "2009"], ["Cakupan", "B2B, B2C, B2G"], ["Katalog", "137 Produk"], ["Garansi", "12 & 24 Bulan"]]
       }
     },
     en: {
@@ -252,10 +252,10 @@
         wtbEyebrow: "Official Sales Channels",
         wtbTitle: "Where to Buy",
         wtbOnlineTitle: "Official Marketplace",
-        wtbOnlineDesc: "Shop online with authentic quality and up to 12-month official warranty via HOWELL Official Stores.",
+        wtbOnlineDesc: "Shop online with authentic quality and 12 & 24-month official warranty via HOWELL Official Stores.",
         storyEyebrow: "HOWELL Brand Story",
         storyTitle: "Our Journey Since 2009",
-        storyDesc: "Get to know PT Howell Niaga Indonesia's journey delivering professional-grade cables, adapters, and connectivity solutions backed by up to 12-month official warranty for homes, offices, and B2B projects across Indonesia.",
+        storyDesc: "Get to know PT Howell Niaga Indonesia's journey delivering professional-grade cables, adapters, and connectivity solutions backed by 12 & 24-month official warranty for homes, offices, and B2B projects across Indonesia.",
         storyBtnProducts: "Explore Products",
         storyBtnContact: "Contact Us",
         trust1Title: "Official Distributor",
@@ -263,7 +263,7 @@
         trust2Title: "Complete Lineup",
         trust2Desc: "137 cable & connectivity products",
         trust3Title: "Official Warranty",
-        trust3Desc: "Warranty coverage up to 12 months",
+        trust3Desc: "Official warranty 12 & 24 months",
         trust4Title: "Technical & B2B Support",
         trust4Desc: "Fast consultation via WhatsApp",
         contactEyebrow: "Customer Service & Partnership",
@@ -382,7 +382,7 @@
         visiTitle: "VISION",
         visiQuote: "“To become the leading trading and connectivity solutions enterprise in Indonesia, recognized for outstanding reputation, integrity, and international quality standards.”",
         visiSub1Title: "Outstanding & Trusted Reputation",
-        visiSub1Desc: "Built since 2009 through supply integrity, 12-month official warranty on genuine products, and the trust of retail, corporate, and government partners.",
+        visiSub1Desc: "Built since 2009 through supply integrity, 12 & 24-month official warranty on genuine products, and the trust of retail, corporate, and government partners.",
         visiSub2Title: "International Quality Standards",
         visiSub2Desc: "Adopting strict international certifications (HDMI ATC, DisplayPort VESA, CE, RoHS) with pure copper conductors for optimal transmission.",
         misiEyebrow: "OPERATIONAL COMMITMENT",
@@ -395,7 +395,7 @@
         ctaDesc: "Explore our 137 official cable and connectivity products or contact our team for project and B2B needs.",
         btnProducts: "Explore Products",
         btnContact: "Contact Us",
-        facts: [["Established", "2009"], ["Coverage", "B2B, B2C, B2G"], ["Catalog", "137 Products"], ["Warranty", "12 Months"]]
+        facts: [["Established", "2009"], ["Coverage", "B2B, B2C, B2G"], ["Catalog", "137 Products"], ["Warranty", "12 & 24 Months"]]
       }
     },
     zh: {
@@ -446,10 +446,10 @@
         wtbEyebrow: "官方购买渠道",
         wtbTitle: "购买渠道",
         wtbOnlineTitle: "官方线上商城",
-        wtbOnlineDesc: "通过 HOWELL 官方商城安心网购，享 12 个月官方质保。",
+        wtbOnlineDesc: "通过 HOWELL 官方商城安心网购，享 12 及 24 个月官方质保。",
         storyEyebrow: "HOWELL 品牌故事",
         storyTitle: "始于 2009 的专业之路",
-        storyDesc: "深入了解 PT Howell Niaga Indonesia 自 2009 年以来的发展历程，为家庭、办公与 B2B 工程项目提供高品质线缆与连接解决方案，享最长 12 个月官方质保。",
+        storyDesc: "深入了解 PT Howell Niaga Indonesia 自 2009 年以来的发展历程，为家庭、办公与 B2B 工程项目提供高品质线缆与连接解决方案，享 12 及 24 个月官方质保。",
         storyBtnProducts: "浏览全部产品",
         storyBtnContact: "联系我们",
         trust1Title: "官方总代理",
@@ -457,7 +457,7 @@
         trust2Title: "产品齐全",
         trust2Desc: "137 款专业线缆与连接配件",
         trust3Title: "官方质保",
-        trust3Desc: "最长 12 个月官方保修",
+        trust3Desc: "12 及 24 个月官方保修",
         trust4Title: "技术与 B2B 支持",
         trust4Desc: "WhatsApp 快速咨询服务",
         contactEyebrow: "客户服务与商务合作",
@@ -576,7 +576,7 @@
         visiTitle: "企业愿景",
         visiQuote: "“成为印尼领先的综合贸易与技术连接企业，以卓越信誉、诚信合作与国际化专业品质享誉业界。”",
         visiSub1Title: "卓越信誉与深受信赖",
-        visiSub1Desc: "始于 2009 年，凭借严苛供应链、100% 原装正品与 12 个月官方质保，赢得了零售伙伴、企业及政府机构的深度信赖。",
+        visiSub1Desc: "始于 2009 年，凭借严苛供应链、100% 原装正品与 12 及 24 个月官方质保，赢得了零售伙伴、企业及政府机构的深度信赖。",
         visiSub2Title: "国际权威品质标准",
         visiSub2Desc: "严格遵循国际标准认证（HDMI ATC、DisplayPort VESA、CE、RoHS），采用高纯度导体，确保极佳的信号稳定性与耐用度。",
         misiEyebrow: "运营承诺",
@@ -589,7 +589,7 @@
         ctaDesc: "浏览我们 137 款官方认证线缆与连接配件，或联系我们洽谈工程项目与 B2B 采购。",
         btnProducts: "浏览全部产品",
         btnContact: "联系我们",
-        facts: [["创立年份", "2009"], ["业务覆盖", "B2B, B2C, B2G"], ["产品目录", "137 款产品"], ["官方质保", "12 个月"]]
+        facts: [["创立年份", "2009"], ["业务覆盖", "B2B, B2C, B2G"], ["产品目录", "137 款产品"], ["官方质保", "12 及 24 个月"]]
       }
     }
   };
