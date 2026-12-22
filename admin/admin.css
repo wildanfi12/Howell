@@ -151,12 +151,10 @@ html, body {
 }
 
 .sidebar-brand img {
-  height: 28px;
+  height: 26px;
   width: auto;
-  filter: brightness(1.05);
-  background: #fff;
-  padding: 3px 8px;
-  border-radius: 6px;
+  object-fit: contain;
+  display: block;
 }
 
 .sidebar-tag {
