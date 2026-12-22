@@ -2830,8 +2830,8 @@ input:disabled {
 
 .brand-story-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 360px);
-  gap: 48px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr);
+  gap: 40px;
   align-items: center;
 }
 
@@ -2850,7 +2850,7 @@ input:disabled {
   font-size: 15px;
   line-height: 1.65;
   color: var(--hw-text-muted);
-  max-width: 560px;
+  max-width: 520px;
 }
 
 .brand-story-actions {
@@ -2860,16 +2860,19 @@ input:disabled {
   margin-top: 8px;
 }
 
-.brand-story-video-wrap {
+.brand-story-videos {
   width: 100%;
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
 }
 
 .brand-story-video-frame {
   position: relative;
   width: 100%;
-  max-width: 340px;
+  max-width: 320px;
+  margin: 0 auto;
   aspect-ratio: 9 / 16;
   background: #0B0C0E;
   border-radius: 18px;
@@ -2891,6 +2894,13 @@ input:disabled {
   .brand-story-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .brand-story-videos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
   }
   .brand-story-video-frame {
     max-width: 320px;
