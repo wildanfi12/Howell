@@ -175,8 +175,28 @@
       .replace(/'/g, "&#39;");
   }
 
+  function getHeroShowcaseSlots() {
+    const cms = window.HOWELL_CMS_DATA;
+    if (cms && Array.isArray(cms.heroShowcaseSlots) && cms.heroShowcaseSlots.length > 0) {
+      return cms.heroShowcaseSlots;
+    }
+    return HERO_SHOWCASE_SLOTS;
+  }
+
+  function getNewProductIds() {
+    const cms = window.HOWELL_CMS_DATA;
+    if (cms && Array.isArray(cms.newProductIds) && cms.newProductIds.length > 0) {
+      return cms.newProductIds;
+    }
+    return NEW_PRODUCT_IDS;
+  }
+
+  let heroTimer = null;
+  let heroControlsBound = false;
+
   function encodeAssetPath(p) {
     if (!p) return "assets/brand/howell-logo.png";
+    if (/^(https?:|data:|\/)/i.test(p)) return p;
     return p.split("/").map(encodeURIComponent).join("/");
   }
 
@@ -337,6 +357,58 @@
   }
 
   // ── Full-Bleed Editorial Studio Hero ──────────────────────────────────────
+  function applyCmsBanners(data) {
+    if (!data) return;
+
+    if (Array.isArray(data.heroBanners) && data.heroBanners.length > 0) {
+      const stage = document.getElementById("hero-editorial-stage");
+      const tabsWrap = document.querySelector(".hero-ed-tabs");
+      if (stage) {
+        stage.querySelectorAll(".hero-ed-slide").forEach(el => el.remove());
+        const prevBtn = document.getElementById("hero-prev");
+        data.heroBanners.forEach((b, i) => {
+          const slide = document.createElement("div");
+          slide.className = "hero-ed-slide" + (i === 0 ? " is-active" : "");
+          slide.setAttribute("data-ed-slide", String(i));
+          const href = b.link && (/^(https?:\/\/|\/)/i.test(b.link)) ? b.link : "/";
+          const alt = escapeHtml(b.alt || `Banner HOWELL ${i + 1}`);
+          const src = escapeHtml(encodeAssetPath(b.image));
+          slide.innerHTML = `<a href="${escapeHtml(href)}" class="hero-ed-link" aria-label="${alt}"><img src="${src}" alt="${alt}" class="hero-ed-img" width="1920" height="1080" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
+          if (prevBtn) stage.insertBefore(slide, prevBtn);
+          else stage.appendChild(slide);
+        });
+      }
+      if (tabsWrap) {
+        tabsWrap.innerHTML = data.heroBanners
+          .map((b, i) => {
+            const num = String(i + 1).padStart(2, "0");
+            const label = escapeHtml(b.tabLabel || `Slide ${i + 1}`);
+            return `<button type="button" class="hero-ed-tab${i === 0 ? " is-active" : ""}" role="tab" aria-selected="${i === 0}" data-ed-tab="${i}"><span class="hero-ed-tab-num">${num}</span><span class="hero-ed-tab-label">${label}</span></button>`;
+          })
+          .join("");
+      }
+      state.stageIndex = 0;
+      initEditorialHero();
+    }
+
+    if (Array.isArray(data.offerBanners) && data.offerBanners.length > 0) {
+      const cards = document.querySelectorAll("#penawaran-section .offer-card");
+      cards.forEach((card, i) => {
+        const b = data.offerBanners[i];
+        if (!b) return;
+        const img = card.querySelector(".offer-media img");
+        if (img && b.image) {
+          img.src = encodeAssetPath(b.image);
+          if (b.alt) img.alt = b.alt;
+        }
+        const titleEl = card.querySelector(".offer-title");
+        if (titleEl && b.title) titleEl.textContent = b.title;
+        const descEl = card.querySelector(".offer-desc");
+        if (descEl && b.desc) descEl.textContent = b.desc;
+      });
+    }
+  }
+
   function initEditorialHero() {
     const hero = document.getElementById("hero-editorial");
     const slides = Array.from(document.querySelectorAll(".hero-ed-slide"));
@@ -344,28 +416,43 @@
     if (!hero || slides.length === 0) return;
 
     const goTo = idx => {
-      state.stageIndex = (idx + slides.length) % slides.length;
-      slides.forEach((s, i) => s.classList.toggle("is-active", i === state.stageIndex));
-      tabs.forEach((t, i) => {
+      const curSlides = Array.from(document.querySelectorAll(".hero-ed-slide"));
+      const curTabs = Array.from(document.querySelectorAll(".hero-ed-tab"));
+      if (curSlides.length === 0) return;
+      state.stageIndex = (idx + curSlides.length) % curSlides.length;
+      curSlides.forEach((s, i) => s.classList.toggle("is-active", i === state.stageIndex));
+      curTabs.forEach((t, i) => {
         const active = i === state.stageIndex;
         t.classList.toggle("is-active", active);
         t.setAttribute("aria-selected", String(active));
       });
     };
 
-    const prev = document.getElementById("hero-prev");
-    const next = document.getElementById("hero-next");
-    if (prev) prev.addEventListener("click", () => goTo(state.stageIndex - 1));
-    if (next) next.addEventListener("click", () => goTo(state.stageIndex + 1));
     tabs.forEach(t => t.addEventListener("click", () => goTo(Number(t.getAttribute("data-ed-tab")))));
 
+    if (!heroControlsBound) {
+      const prev = document.getElementById("hero-prev");
+      const next = document.getElementById("hero-next");
+      if (prev) prev.addEventListener("click", () => goTo(state.stageIndex - 1));
+      if (next) next.addEventListener("click", () => goTo(state.stageIndex + 1));
+
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduced) {
+        hero.addEventListener("mouseenter", () => (state.stagePaused = true));
+        hero.addEventListener("mouseleave", () => (state.stagePaused = false));
+        hero.addEventListener("focusin", () => (state.stagePaused = true));
+        hero.addEventListener("focusout", () => (state.stagePaused = false));
+      }
+      heroControlsBound = true;
+    }
+
+    if (heroTimer) {
+      clearInterval(heroTimer);
+      heroTimer = null;
+    }
     const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!reduced) {
-      hero.addEventListener("mouseenter", () => (state.stagePaused = true));
-      hero.addEventListener("mouseleave", () => (state.stagePaused = false));
-      hero.addEventListener("focusin", () => (state.stagePaused = true));
-      hero.addEventListener("focusout", () => (state.stagePaused = false));
-      setInterval(() => {
+    if (!reduced && slides.length > 1) {
+      heroTimer = setInterval(() => {
         if (!state.stagePaused && !document.hidden) goTo(state.stageIndex + 1);
       }, 6000);
     }
@@ -377,7 +464,7 @@
 
     const heroGrid = document.getElementById("hero-products-grid");
     if (heroGrid) {
-      const items = HERO_SHOWCASE_SLOTS
+      const items = getHeroShowcaseSlots()
         .map(slot => {
           const p = products.find(x => x.id === slot.id);
           return p ? { product: p, tag: slot.tag } : null;
@@ -388,7 +475,7 @@
 
     const newGrid = document.getElementById("new-products-grid");
     if (newGrid) {
-      const newItems = NEW_PRODUCT_IDS.map(id => products.find(x => x.id === id)).filter(Boolean);
+      const newItems = getNewProductIds().map(id => products.find(x => x.id === id)).filter(Boolean);
       newGrid.innerHTML = newItems.map(p => createProductCardHtml(p, { badgeLabel: "BARU", badgeVariant: "new" })).join("");
     }
   }
@@ -949,7 +1036,11 @@
   function init() {
     cleanupLegacyCache();
     renderCategoryMenus();
-    initEditorialHero();
+    if (window.HOWELL_CMS_DATA) {
+      applyCmsBanners(window.HOWELL_CMS_DATA);
+    } else {
+      initEditorialHero();
+    }
     renderHeroAndNewSections();
 
     const params = new URLSearchParams(window.location.search);
@@ -980,6 +1071,13 @@
       renderHeroAndNewSections();
       renderCatalog();
       renderInquiryDrawer();
+    });
+
+    window.addEventListener("howell:cmsupdate", e => {
+      applyCmsBanners(e.detail);
+      renderCategoryMenus();
+      renderHeroAndNewSections();
+      renderCatalog();
     });
 
     window.addEventListener("popstate", () => {

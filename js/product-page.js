@@ -43,6 +43,7 @@
 
   function encodeAssetPath(p) {
     if (!p) return "assets/brand/howell-logo.png";
+    if (/^(https?:|data:|\/)/i.test(p)) return p;
     return p.split("/").map(encodeURIComponent).join("/");
   }
 
@@ -140,7 +141,11 @@
     const pathMatch = window.location.pathname.match(/^\/produk\/([^/]+)\/?$/);
     const params = new URLSearchParams(window.location.search);
     const reqId = (pathMatch && decodeURIComponent(pathMatch[1])) || params.get("id");
-    const product = products.find(p => p.id === reqId) || products[0];
+    const matched = reqId ? products.find(p => p.id === reqId) : null;
+    if (reqId && !matched && !window.HOWELL_CMS_READY) {
+      return;
+    }
+    const product = matched || products[0];
     if (!product) return;
 
     const canonicalEl = document.querySelector('link[rel="canonical"]');
@@ -731,6 +736,16 @@
       renderMenus();
       renderProductPage();
       renderInquiryDrawer();
+    });
+    window.addEventListener("howell:cmsupdate", () => {
+      renderMenus();
+      renderProductPage();
+    });
+    window.addEventListener("howell:cmsready", () => {
+      if (!state.product) {
+        renderMenus();
+        renderProductPage();
+      }
     });
   }
 

@@ -54,6 +54,7 @@
 
   function encodeAssetPath(p) {
     if (!p) return "assets/brand/howell-logo.png";
+    if (/^(https?:|data:|\/)/i.test(p)) return p;
     return p.split("/").map(encodeURIComponent).join("/");
   }
 
