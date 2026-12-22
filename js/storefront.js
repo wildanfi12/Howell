@@ -35,8 +35,8 @@
     "/produk-baru/": "#new-products-section",
     "/kategori/": "#koleksi-section",
     "/kerja-sama/": "#penawaran-section",
-    "/where-to-buy/": "#where-to-buy-section",
-    "/where-to-buy/online/": "#where-to-buy-online",
+    "/where-to-buy/": "#penawaran-section",
+    "/where-to-buy/online/": "#penawaran-section",
     "/tentang-kami/": "#trust-section"
   };
 
@@ -47,8 +47,6 @@
     "#new-products-section": "/produk-baru/",
     "#koleksi-section": "/kategori/",
     "#penawaran-section": "/kerja-sama/",
-    "#where-to-buy-section": "/where-to-buy/",
-    "#where-to-buy-online": "/where-to-buy/online/",
     "#trust-section": "/tentang-kami/"
   };
 
