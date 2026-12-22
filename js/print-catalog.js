@@ -357,7 +357,6 @@ function renderCatalog() {
       <div class="category-section">
         <div class="category-header">
           <div class="category-title">
-            <span class="category-bullet">■</span>
             <span>${escapeHtml(localizedCatTitle)}</span>
           </div>
           <div class="category-count">${t.cat_count(matchedCatRows.length)}</div>

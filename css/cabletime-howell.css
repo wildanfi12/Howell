@@ -3065,146 +3065,152 @@ input:disabled {
   }
 }
 
-/* ── About Us Page (Filosofi, 3 Pilar, Visi & Misi) ─────────────────────── */
-.about-hero-section {
-  padding-top: 36px;
-  padding-bottom: 24px;
+/* ── About Us Page (Editorial Manufaktur Bersih) ────────────────────────── */
+.about-page {
+  background: #FFFFFF;
 }
 
-.about-hero-card {
-  background: var(--hw-obsidian);
-  color: #FFFFFF;
-  border-radius: 20px;
-  padding: 40px 44px;
-  border: 1px solid rgba(255, 199, 0, 0.22);
-  box-shadow: 0 20px 44px rgba(17, 19, 24, 0.14);
-}
-
-.about-hero-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-
-.about-hero-card .section-eyebrow {
-  color: var(--hw-yellow);
-  margin: 0;
-}
-
-.about-trust-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: rgba(255, 199, 0, 0.14);
-  border: 1px solid rgba(255, 199, 0, 0.4);
-  color: var(--hw-yellow);
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.about-hero-title {
-  margin: 0 0 14px;
-  font-size: 34px;
-  line-height: 1.15;
+.about-kicker {
+  display: block;
+  font-size: 11px;
   font-weight: 800;
-  color: #FFFFFF;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8A6A00;
+  margin-bottom: 10px;
+}
+
+.about-kicker--yellow {
+  color: var(--hw-yellow);
+}
+
+.about-hero-section {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  background: #FFFFFF;
+}
+
+.about-editorial-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.85fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.about-editorial-title {
+  margin: 0 0 18px;
+  font-size: clamp(30px, 3.6vw, 44px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--hw-obsidian);
 }
 
 .about-narrative {
-  margin: 0 0 12px;
-  font-size: 16px;
-  line-height: 1.7;
-  color: #E5E7EB;
-  max-width: 820px;
+  margin: 0 0 14px;
+  font-size: 16.5px;
+  line-height: 1.72;
+  color: #1F2937;
+  max-width: 720px;
 }
 
 .about-conclusion {
   margin: 0;
   font-size: 15px;
-  line-height: 1.7;
-  color: #B4BAC6;
-  max-width: 820px;
+  line-height: 1.72;
+  color: #4B5563;
+  max-width: 720px;
+}
+
+.about-facts-list {
+  margin: 6px 0 0;
+  padding: 0;
+  border-top: 2px solid var(--hw-obsidian);
+}
+
+.about-fact-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.about-fact-row dt {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6B7280;
+}
+
+.about-fact-row dd {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--hw-obsidian);
+  text-align: right;
 }
 
 .about-pillars-section {
-  background: #F6F7F9;
-  border-top: 1px solid var(--hw-border-light);
-  border-bottom: 1px solid var(--hw-border-light);
+  background: #F7F7F5;
+  border-top: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E5E7EB;
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.about-section-head {
+  margin-bottom: 32px;
+  max-width: 680px;
+}
+
+.about-section-head .section-title {
+  margin: 0;
+  line-height: 1.25;
 }
 
 .about-pillars-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 36px;
 }
 
-.about-pillar-card {
-  background: var(--hw-bg-white);
-  border: 1px solid var(--hw-border);
-  border-radius: 16px;
-  padding: 26px 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  box-shadow: var(--hw-shadow-card);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+.about-pillar-item {
+  border-top: 2px solid var(--hw-obsidian);
+  padding-top: 20px;
 }
 
-.about-pillar-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--hw-yellow);
-  box-shadow: var(--hw-shadow-hover);
-}
-
-.about-pillar-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 4px;
-}
-
-.about-pillar-num {
-  font-size: 12px;
+.about-pillar-index {
+  display: block;
+  font-size: 32px;
+  line-height: 1;
   font-weight: 800;
-  letter-spacing: 0.08em;
-  color: #8A6A00;
-  background: #FFF6CF;
-  border: 1px solid #F6E299;
-  padding: 4px 10px;
-  border-radius: 999px;
-}
-
-.about-pillar-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: var(--hw-obsidian);
-  color: var(--hw-yellow);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  letter-spacing: -0.02em;
+  color: #C79A00;
+  margin-bottom: 14px;
 }
 
 .about-pillar-title {
-  margin: 0;
+  margin: 0 0 8px;
   font-size: 20px;
   font-weight: 800;
-  color: var(--hw-ink);
+  color: var(--hw-obsidian);
 }
 
 .about-pillar-desc {
   margin: 0;
   font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--hw-text-muted);
+  line-height: 1.65;
+  color: #4B5563;
 }
 
 .about-vm-section {
+  padding-top: 56px;
   padding-bottom: 64px;
+  background: #FFFFFF;
 }
 
 .about-vm-grid {
@@ -3214,129 +3220,108 @@ input:disabled {
   align-items: stretch;
 }
 
-.about-visi-card,
-.about-misi-card {
-  border-radius: 18px;
-  padding: 32px;
+.about-visi-block,
+.about-misi-block {
+  border-radius: 6px;
+  padding: 36px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
 }
 
-.about-visi-card {
+.about-visi-block {
   background: var(--hw-obsidian);
   color: #FFFFFF;
-  border: 1px solid rgba(255, 199, 0, 0.28);
 }
 
-.about-misi-card {
-  background: var(--hw-bg-white);
-  color: var(--hw-ink);
-  border: 1px solid var(--hw-border);
-  box-shadow: var(--hw-shadow-card);
-}
-
-.about-vm-eyebrow {
-  font-size: 11.5px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #8A6A00;
-}
-
-.about-visi-card .about-vm-eyebrow {
-  color: var(--hw-yellow);
+.about-misi-block {
+  background: #FFFFFF;
+  color: var(--hw-obsidian);
+  border: 1px solid #E5E7EB;
 }
 
 .about-vm-title {
-  margin: 0;
+  margin: 0 0 18px;
   font-size: 28px;
   font-weight: 800;
+  letter-spacing: -0.01em;
   line-height: 1.15;
 }
 
 .about-visi-quote {
-  margin: 0;
+  margin: 0 0 28px;
   font-size: 19px;
   line-height: 1.55;
   font-weight: 700;
   color: #FFFFFF;
-  border-left: 4px solid var(--hw-yellow);
+  border-left: 3px solid var(--hw-yellow);
   padding-left: 16px;
 }
 
-.about-visi-subgrid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 12px;
+.about-visi-notes {
   margin-top: auto;
-  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.about-visi-subcard {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 12px;
-  padding: 14px 16px;
+.about-visi-note {
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.about-visi-subcard h3 {
+.about-visi-note:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.about-visi-note h3 {
   margin: 0 0 4px;
   font-size: 14px;
   font-weight: 800;
   color: var(--hw-yellow);
 }
 
-.about-visi-subcard p {
+.about-visi-note p {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.55;
+  font-size: 13.5px;
+  line-height: 1.6;
   color: #D1D5DB;
 }
 
 .about-misi-list {
   list-style: none;
-  margin: 4px 0 0;
+  margin: 0;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  border-top: 1px solid #E5E7EB;
 }
 
 .about-misi-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  padding: 14px 16px;
-  border-radius: 12px;
-  background: #F6F7F9;
-  border: 1px solid var(--hw-border-light);
-  font-size: 14.5px;
-  line-height: 1.55;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 18px 0;
+  border-bottom: 1px solid #E5E7EB;
+  font-size: 15px;
+  line-height: 1.6;
   font-weight: 600;
-  color: var(--hw-ink);
+  color: var(--hw-obsidian);
+}
+
+.about-misi-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
 }
 
 .about-misi-num {
-  flex-shrink: 0;
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: var(--hw-yellow);
-  color: var(--hw-obsidian);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  letter-spacing: 0.06em;
+  color: #9A7400;
 }
 
-.about-cta-bar {
-  margin-top: 28px;
-  background: #FFF9DF;
-  border: 1px solid #F6E299;
-  border-radius: 16px;
-  padding: 24px 28px;
+.about-cta-strip {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid #E5E7EB;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -3346,7 +3331,7 @@ input:disabled {
 
 .about-cta-copy h3 {
   margin: 0 0 4px;
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 800;
   color: var(--hw-obsidian);
 }
@@ -3364,9 +3349,12 @@ input:disabled {
 }
 
 @media (max-width: 960px) {
+  .about-editorial-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
   .about-pillars-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
+    gap: 24px;
   }
   .about-vm-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -3375,40 +3363,45 @@ input:disabled {
 
 @media (max-width: 680px) {
   .about-hero-section {
-    padding-top: 20px;
+    padding-top: 28px;
+    padding-bottom: 32px;
   }
-  .about-hero-card {
-    padding: 24px 20px;
-    border-radius: 16px;
-  }
-  .about-hero-title {
-    font-size: 24px;
+  .about-editorial-title {
+    font-size: 26px;
   }
   .about-narrative {
-    font-size: 14.5px;
+    font-size: 15px;
   }
   .about-conclusion {
-    font-size: 13.5px;
+    font-size: 14px;
+  }
+  .about-pillars-section,
+  .about-vm-section {
+    padding-top: 36px;
+    padding-bottom: 40px;
   }
   .about-pillars-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
+    gap: 22px;
   }
-  .about-pillar-card {
-    padding: 20px 18px;
+  .about-pillar-index {
+    font-size: 26px;
+    margin-bottom: 10px;
   }
-  .about-visi-card,
-  .about-misi-card {
-    padding: 22px 18px;
+  .about-visi-block,
+  .about-misi-block {
+    padding: 24px 20px;
   }
   .about-vm-title {
-    font-size: 22px;
+    font-size: 23px;
   }
   .about-visi-quote {
-    font-size: 16px;
+    font-size: 16.5px;
+    margin-bottom: 20px;
   }
-  .about-cta-bar {
-    padding: 20px 18px;
+  .about-misi-list li {
+    font-size: 14px;
+    padding: 14px 0;
   }
   .about-cta-actions {
     width: 100%;

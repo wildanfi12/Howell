@@ -278,7 +278,7 @@
         <div class="banner-row" data-hero-idx="${i}">
           <div class="banner-preview">
             <img src="${escapeHtml(resolveImgUrl(b.image))}" alt="${escapeHtml(b.alt || "")}">
-            <span class="banner-num-badge">${i === 0 ? "01 • Event / Promo" : String(i + 1).padStart(2, "0")}</span>
+            <span class="banner-num-badge">${i === 0 ? "01 - Event / Promo" : String(i + 1).padStart(2, "0")}</span>
           </div>
           <div class="banner-controls">
             <div class="grid-2">

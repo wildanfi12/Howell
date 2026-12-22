@@ -173,7 +173,7 @@
         bcHome: "Beranda",
         bcCur: "Tentang Kami",
         eyebrow: "TENTANG KAMI",
-        trustBadge: "Mitra Solusi Terpercaya • Sejak 2009",
+        trustBadge: "Mitra Solusi Terpercaya Sejak 2009",
         narrative: "Didirikan pada tahun 2009, Howell telah bertransformasi dari pedagang tradisional menjadi mitra solusi terpercaya yang mencakup sektor B2B (Business to Business), B2C (Business to Consumer), hingga B2G (Business to Government).",
         conclusion: "Kami berkomitmen untuk memberikan produk dan layanan terbaik kepada pelanggan dengan mengutamakan keunggulan mutu, integritas layanan, dan kepercayaan, sehingga mampu menjangkau berbagai kebutuhan bisnis di seluruh lini industri.",
         pillarsEyebrow: "FILOSOFI PERUSAHAAN",
@@ -200,7 +200,8 @@
         ctaTitle: "Siap Bermitra dengan HOWELL Indonesia?",
         ctaDesc: "Jelajahi 137 produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.",
         btnProducts: "Jelajahi Produk",
-        btnContact: "Hubungi Kami"
+        btnContact: "Hubungi Kami",
+        facts: [["Berdiri", "2009"], ["Cakupan", "B2B, B2C, B2G"], ["Katalog", "137 Produk"], ["Garansi", "12 Bulan"]]
       }
     },
     en: {
@@ -366,7 +367,7 @@
         bcHome: "Home",
         bcCur: "About Us",
         eyebrow: "ABOUT US",
-        trustBadge: "Trusted Solution Partner • Since 2009",
+        trustBadge: "Trusted Solution Partner Since 2009",
         narrative: "Established in 2009, Howell has evolved from a traditional distributor into a trusted connectivity solutions partner serving B2B (Business-to-Business), B2C (Consumer), and B2G (Government) sectors.",
         conclusion: "We are committed to delivering exceptional products and services by prioritizing quality, performance, and trust, serving diverse enterprise needs across all industry sectors.",
         pillarsEyebrow: "COMPANY PHILOSOPHY",
@@ -393,7 +394,8 @@
         ctaTitle: "Ready to Partner with HOWELL Indonesia?",
         ctaDesc: "Explore our 137 official cable and connectivity products or contact our team for project and B2B needs.",
         btnProducts: "Explore Products",
-        btnContact: "Contact Us"
+        btnContact: "Contact Us",
+        facts: [["Established", "2009"], ["Coverage", "B2B, B2C, B2G"], ["Catalog", "137 Products"], ["Warranty", "12 Months"]]
       }
     },
     zh: {
@@ -559,7 +561,7 @@
         bcHome: "首页",
         bcCur: "关于我们",
         eyebrow: "关于我们",
-        trustBadge: "值得信赖的解决方案伙伴 • 始于 2009",
+        trustBadge: "始于 2009 年的值得信赖伙伴",
         narrative: "Howell 创立于 2009 年，已从传统渠道商转型为备受信赖的综合连接解决方案合作伙伴，业务全面覆盖企业级 B2B、消费级 B2C 及政府政企采购 B2G。",
         conclusion: "我们始终坚持以严苛品质与诚挚信誉为核心，致力于为各行业客户提供高规格、高稳定性的线缆硬件及全方位配套服务。",
         pillarsEyebrow: "企业理念",
@@ -573,7 +575,7 @@
         visiEyebrow: "企业愿景与发展战略",
         visiTitle: "企业愿景",
         visiQuote: "“成为印尼领先的综合贸易与技术连接企业，以卓越信誉、诚信合作与国际化专业品质享誉业界。”",
-        visiSub1Title: "卓越信誉 • 深受信赖",
+        visiSub1Title: "卓越信誉与深受信赖",
         visiSub1Desc: "始于 2009 年，凭借严苛供应链、100% 原装正品与 12 个月官方质保，赢得了零售伙伴、企业及政府机构的深度信赖。",
         visiSub2Title: "国际权威品质标准",
         visiSub2Desc: "严格遵循国际标准认证（HDMI ATC、DisplayPort VESA、CE、RoHS），采用高纯度导体，确保极佳的信号稳定性与耐用度。",
@@ -586,7 +588,8 @@
         ctaTitle: "准备与 HOWELL 合作了吗？",
         ctaDesc: "浏览我们 137 款官方认证线缆与连接配件，或联系我们洽谈工程项目与 B2B 采购。",
         btnProducts: "浏览全部产品",
-        btnContact: "联系我们"
+        btnContact: "联系我们",
+        facts: [["创立年份", "2009"], ["业务覆盖", "B2B, B2C, B2G"], ["产品目录", "137 款产品"], ["官方质保", "12 个月"]]
       }
     }
   };
@@ -813,7 +816,12 @@
       setText("#about-bc-home", t.about.bcHome);
       setText("#about-bc-cur", t.about.bcCur);
       setText("#about-eyebrow", t.about.eyebrow);
-      setText("#about-trust-badge", t.about.trustBadge);
+      if (Array.isArray(t.about.facts)) {
+        t.about.facts.forEach((pair, idx) => {
+          setText(`#about-fact-${idx + 1}-k`, pair[0]);
+          setText(`#about-fact-${idx + 1}-v`, pair[1]);
+        });
+      }
       setText("#about-narrative", t.about.narrative);
       setText("#about-conclusion", t.about.conclusion);
       setText("#about-pillars-eyebrow", t.about.pillarsEyebrow);
