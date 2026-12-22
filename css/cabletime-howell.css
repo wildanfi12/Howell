@@ -2822,6 +2822,74 @@ input:disabled {
   }
 }
 
+/* ── Brand Story Video Section (Bunny Stream) ───────────────────────────── */
+.brand-story-section {
+  background: #F6F7F9;
+  border-top: 1px solid var(--hw-border-light);
+}
+
+.brand-story-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr);
+  gap: 36px;
+  align-items: center;
+}
+
+.brand-story-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brand-story-copy .section-title {
+  margin: 0;
+}
+
+.brand-story-desc {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--hw-text-muted);
+}
+
+.brand-story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.brand-story-video-wrap {
+  width: 100%;
+}
+
+.brand-story-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0B0C0E;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--hw-border-light);
+  box-shadow: 0 18px 40px rgba(17, 19, 24, 0.14);
+}
+
+.brand-story-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 960px) {
+  .brand-story-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
 /* ── Customer Contact Form Section ──────────────────────────────────────── */
 .contact-section {
   background: #F6F7F9;

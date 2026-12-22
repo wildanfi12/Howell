@@ -59,6 +59,11 @@
         wtbTitle: "Where to Buy",
         wtbOnlineTitle: "Official Marketplace",
         wtbOnlineDesc: "Belanja online dengan jaminan produk asli dan garansi resmi 12 bulan melalui Official Store HOWELL.",
+        storyEyebrow: "Kisah Brand HOWELL",
+        storyTitle: "Perjalanan Kami Sejak 2009",
+        storyDesc: "Mengenal lebih dekat perjalanan PT Howell Niaga Indonesia dalam menghadirkan kabel, adapter, dan solusi konektivitas berstandar profesional dengan garansi resmi hingga 12 bulan untuk rumah, kantor, dan proyek B2B di seluruh Indonesia.",
+        storyBtnProducts: "Jelajahi Produk",
+        storyBtnContact: "Hubungi Kami",
         trust1Title: "Distributor Resmi",
         trust1Desc: "PT Howell Niaga Indonesia sejak 2009",
         trust2Title: "Produk Lengkap",
@@ -214,6 +219,11 @@
         wtbTitle: "Where to Buy",
         wtbOnlineTitle: "Official Marketplace",
         wtbOnlineDesc: "Shop online with authentic quality and up to 12-month official warranty via HOWELL Official Stores.",
+        storyEyebrow: "HOWELL Brand Story",
+        storyTitle: "Our Journey Since 2009",
+        storyDesc: "Get to know PT Howell Niaga Indonesia's journey delivering professional-grade cables, adapters, and connectivity solutions backed by up to 12-month official warranty for homes, offices, and B2B projects across Indonesia.",
+        storyBtnProducts: "Explore Products",
+        storyBtnContact: "Contact Us",
         trust1Title: "Official Distributor",
         trust1Desc: "PT Howell Niaga Indonesia since 2009",
         trust2Title: "Complete Lineup",
@@ -369,6 +379,11 @@
         wtbTitle: "购买渠道",
         wtbOnlineTitle: "官方线上商城",
         wtbOnlineDesc: "通过 HOWELL 官方商城安心网购，享 12 个月官方质保。",
+        storyEyebrow: "HOWELL 品牌故事",
+        storyTitle: "始于 2009 的专业之路",
+        storyDesc: "深入了解 PT Howell Niaga Indonesia 自 2009 年以来的发展历程，为家庭、办公与 B2B 工程项目提供高品质线缆与连接解决方案，享最长 12 个月官方质保。",
+        storyBtnProducts: "浏览全部产品",
+        storyBtnContact: "联系我们",
         trust1Title: "官方总代理",
         trust1Desc: "PT Howell Niaga Indonesia 始于 2009",
         trust2Title: "产品齐全",
@@ -583,6 +598,12 @@
     setText("#where-to-buy-section .section-title", t.sections.wtbTitle);
     setText("#where-to-buy-online .wtb-title", t.sections.wtbOnlineTitle);
     setText("#where-to-buy-online .wtb-desc", t.sections.wtbOnlineDesc);
+
+    setText("#brand-story-section .section-eyebrow", t.sections.storyEyebrow);
+    setText("#brand-story-section .section-title", t.sections.storyTitle);
+    setText("#brand-story-section .brand-story-desc", t.sections.storyDesc);
+    setText('#brand-story-section a[href="/produk/"]', t.sections.storyBtnProducts);
+    setText('#brand-story-section a[href="/hubungi-kami/"]', t.sections.storyBtnContact);
 
     const trustItems = document.querySelectorAll("#trust-section .trust-item");
     const trustPairs = [
