@@ -212,7 +212,7 @@
 
     if (/(where to buy|beli dimana|beli di mana|toko|offline|paperclip|marketplace|shopee|tokopedia|tiktok)/.test(q)) {
       return {
-        text: "Produk resmi HOWELL tersedia di:\n1. Offline: gerai Paperclip\n2. Online: Official Store di Shopee, Tokopedia, dan TikTok Shop\n\nSilakan buka halaman Where to Buy untuk tautan lengkap.",
+        text: "Saat ini produk resmi HOWELL hanya tersedia secara online melalui Official Store kami di Shopee, Tokopedia, dan TikTok Shop.\n\nSilakan buka halaman Where to Buy untuk tautan lengkap.",
         link: { label: "Buka Where to Buy", href: "/where-to-buy/" },
         products: []
       };

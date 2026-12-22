@@ -36,7 +36,6 @@
     "/kategori/": "#koleksi-section",
     "/kerja-sama/": "#penawaran-section",
     "/where-to-buy/": "#where-to-buy-section",
-    "/where-to-buy/offline/": "#where-to-buy-offline",
     "/where-to-buy/online/": "#where-to-buy-online",
     "/hubungi-kami/": "#hubungi-kami-section",
     "/tentang-kami/": "#trust-section"
@@ -50,7 +49,6 @@
     "#koleksi-section": "/kategori/",
     "#penawaran-section": "/kerja-sama/",
     "#where-to-buy-section": "/where-to-buy/",
-    "#where-to-buy-offline": "/where-to-buy/offline/",
     "#where-to-buy-online": "/where-to-buy/online/",
     "#hubungi-kami-section": "/hubungi-kami/",
     "#trust-section": "/tentang-kami/"

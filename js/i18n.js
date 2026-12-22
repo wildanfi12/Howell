@@ -18,7 +18,6 @@
         support: "Dukungan",
         pdfCenter: "Download PDF Center",
         wtb: "Where to Buy",
-        wtbOffline: "Offline: Paperclip",
         wtbOnline: "Online: Marketplace",
         partnership: "Kerja Sama",
         b2bTax: "Pengadaan B2B & Faktur Pajak",
@@ -58,8 +57,6 @@
         b2bCard3Desc: "Beli produk resmi HOWELL langsung melalui akun official store kami di Shopee, Tokopedia, dan TikTok Shop.",
         wtbEyebrow: "Channel Pembelian Resmi",
         wtbTitle: "Where to Buy",
-        wtbOfflineDesc: "Dapatkan produk kabel, adapter, dan aksesoris resmi HOWELL secara langsung di gerai offline Paperclip.",
-        wtbOfflineBtn: "Tanya Lokasi Gerai Paperclip",
         wtbOnlineTitle: "Official Marketplace",
         wtbOnlineDesc: "Belanja online dengan jaminan produk asli dan garansi resmi 12 bulan melalui Official Store HOWELL.",
         trust1Title: "Distributor Resmi",
@@ -176,7 +173,6 @@
         support: "Support",
         pdfCenter: "Download PDF Center",
         wtb: "Where to Buy",
-        wtbOffline: "Offline: Paperclip",
         wtbOnline: "Online: Marketplace",
         partnership: "Partnership",
         b2bTax: "B2B Procurement & Tax Invoice",
@@ -216,8 +212,6 @@
         b2bCard3Desc: "Buy genuine HOWELL products directly from our official stores on Shopee, Tokopedia, and TikTok Shop.",
         wtbEyebrow: "Official Sales Channels",
         wtbTitle: "Where to Buy",
-        wtbOfflineDesc: "Purchase genuine HOWELL cables, adapters, and accessories directly at Paperclip retail stores.",
-        wtbOfflineBtn: "Ask Paperclip Store Locations",
         wtbOnlineTitle: "Official Marketplace",
         wtbOnlineDesc: "Shop online with authentic quality and up to 12-month official warranty via HOWELL Official Stores.",
         trust1Title: "Official Distributor",
@@ -334,7 +328,6 @@
         support: "支持服务",
         pdfCenter: "PDF 下载中心",
         wtb: "购买渠道",
-        wtbOffline: "线下: Paperclip",
         wtbOnline: "线上: 官方旗舰店",
         partnership: "商务合作",
         b2bTax: "B2B 采购与税务发票",
@@ -374,8 +367,6 @@
         b2bCard3Desc: "通过 Shopee、Tokopedia 与 TikTok Shop 官方店购买正品。",
         wtbEyebrow: "官方购买渠道",
         wtbTitle: "购买渠道",
-        wtbOfflineDesc: "前往 Paperclip 线下门店直接选购 HOWELL 正品线缆与配件。",
-        wtbOfflineBtn: "咨询 Paperclip 门店",
         wtbOnlineTitle: "官方线上商城",
         wtbOnlineDesc: "通过 HOWELL 官方商城安心网购，享 12 个月官方质保。",
         trust1Title: "官方总代理",
@@ -526,7 +517,6 @@
     if (triggers[1]) triggers[1].textContent = t.nav.partnership;
     setText('.nav-dropdown-menu a[href="/katalog-pdf/"]', t.nav.pdfCenter);
     setText('.nav-dropdown-menu a[href="/where-to-buy/"]', t.nav.wtb);
-    setText('.nav-dropdown-menu a[href="/where-to-buy/offline/"]', t.nav.wtbOffline);
     setText('.nav-dropdown-menu a[href="/where-to-buy/online/"]', t.nav.wtbOnline);
     setText('.nav-dropdown-menu a[href="/kerja-sama/"]', t.nav.b2bTax);
     setText('.nav-dropdown-menu a[href^="https://wa.me/6285771666931"]', t.nav.waB2b);
@@ -585,8 +575,6 @@
 
     setText("#where-to-buy-section .section-eyebrow", t.sections.wtbEyebrow);
     setText("#where-to-buy-section .section-title", t.sections.wtbTitle);
-    setText("#where-to-buy-offline .wtb-desc", t.sections.wtbOfflineDesc);
-    setText("#where-to-buy-offline .btn-dark-pill", t.sections.wtbOfflineBtn);
     setText("#where-to-buy-online .wtb-title", t.sections.wtbOnlineTitle);
     setText("#where-to-buy-online .wtb-desc", t.sections.wtbOnlineDesc);
 
