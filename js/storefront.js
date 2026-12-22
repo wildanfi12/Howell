@@ -373,7 +373,7 @@
           const href = b.link && (/^(https?:\/\/|\/)/i.test(b.link)) ? b.link : "/";
           const alt = escapeHtml(b.alt || `Banner HOWELL ${i + 1}`);
           const src = escapeHtml(encodeAssetPath(b.image));
-          slide.innerHTML = `<a href="${escapeHtml(href)}" class="hero-ed-link" aria-label="${alt}"><img src="${src}" alt="${alt}" class="hero-ed-img" width="1920" height="1080" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
+          slide.innerHTML = `<a href="${escapeHtml(href)}" class="hero-ed-link" draggable="false" aria-label="${alt}"><img src="${src}" alt="${alt}" class="hero-ed-img" width="1920" height="1080" draggable="false" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
           if (prevBtn) stage.insertBefore(slide, prevBtn);
           else stage.appendChild(slide);
         });
@@ -443,6 +443,84 @@
         hero.addEventListener("focusin", () => (state.stagePaused = true));
         hero.addEventListener("focusout", () => (state.stagePaused = false));
       }
+
+      // Mouse drag & touch swipe on hero banner stage
+      const stage = document.getElementById("hero-editorial-stage");
+      if (stage) {
+        let isDragging = false;
+        let didSwipe = false;
+        let startX = 0;
+        let startY = 0;
+        let activePointerId = null;
+        let swipeTriggeredInGesture = false;
+        const SWIPE_THRESHOLD = 45;
+
+        stage.addEventListener("dragstart", e => {
+          e.preventDefault();
+        });
+
+        stage.addEventListener("pointerdown", e => {
+          if (e.target.closest(".hero-ed-arrow")) return;
+          if (e.pointerType === "mouse" && e.button !== 0) return;
+          isDragging = true;
+          didSwipe = false;
+          swipeTriggeredInGesture = false;
+          startX = e.clientX;
+          startY = e.clientY;
+          activePointerId = e.pointerId;
+          state.stagePaused = true;
+          stage.classList.add("is-dragging");
+        });
+
+        stage.addEventListener("pointermove", e => {
+          if (!isDragging || e.pointerId !== activePointerId) return;
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          if (!swipeTriggeredInGesture && Math.abs(dx) >= SWIPE_THRESHOLD && Math.abs(dx) > Math.abs(dy)) {
+            swipeTriggeredInGesture = true;
+            didSwipe = true;
+            if (dx <= -SWIPE_THRESHOLD) goTo(state.stageIndex + 1);
+            else if (dx >= SWIPE_THRESHOLD) goTo(state.stageIndex - 1);
+          }
+        });
+
+        const endDrag = e => {
+          if (!isDragging) return;
+          if (e && activePointerId !== null && e.pointerId !== activePointerId) return;
+          if (e && !swipeTriggeredInGesture) {
+            const dx = e.clientX - startX;
+            const dy = e.clientY - startY;
+            if (Math.abs(dx) >= SWIPE_THRESHOLD && Math.abs(dx) > Math.abs(dy)) {
+              didSwipe = true;
+              if (dx <= -SWIPE_THRESHOLD) goTo(state.stageIndex + 1);
+              else if (dx >= SWIPE_THRESHOLD) goTo(state.stageIndex - 1);
+            }
+          }
+          isDragging = false;
+          activePointerId = null;
+          stage.classList.remove("is-dragging");
+          state.stagePaused = false;
+        };
+
+        stage.addEventListener("pointerup", endDrag);
+        stage.addEventListener("pointercancel", endDrag);
+        stage.addEventListener("pointerleave", e => {
+          if (isDragging && e.pointerType === "mouse") endDrag(e);
+        });
+
+        stage.addEventListener(
+          "click",
+          e => {
+            if (didSwipe) {
+              e.preventDefault();
+              e.stopPropagation();
+              didSwipe = false;
+            }
+          },
+          true
+        );
+      }
+
       heroControlsBound = true;
     }
 

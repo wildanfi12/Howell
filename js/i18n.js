@@ -29,7 +29,7 @@
       searchPlaceholder: "Cari kabel, SKU, adapter...",
       searchBtn: "Cari",
       cart: "Keranjang",
-      heroTabs: ["Pay Day Sale", "HDMI Cables", "DisplayPort 8K", "Power Solutions"],
+      heroTabs: ["Pay Day Sale", "HDMI Cables", "DisplayPort 8K", "Power Solutions", "Jaringan Cat8"],
       heroCta: "Lihat Hero Produk",
       sections: {
         heroEyebrow: "Pilihan Utama",
@@ -184,7 +184,7 @@
       searchPlaceholder: "Search cables, SKU, adapters...",
       searchBtn: "Search",
       cart: "Cart",
-      heroTabs: ["Pay Day Sale", "HDMI Cables", "DisplayPort 8K", "Power Solutions"],
+      heroTabs: ["Pay Day Sale", "HDMI Cables", "DisplayPort 8K", "Power Solutions", "Cat8 Network"],
       heroCta: "View Hero Products",
       sections: {
         heroEyebrow: "Top Picks",
@@ -339,7 +339,7 @@
       searchPlaceholder: "搜索线材、SKU、转接器...",
       searchBtn: "搜索",
       cart: "购物车",
-      heroTabs: ["Pay Day Sale", "HDMI 线缆", "DisplayPort 8K", "充电与电源"],
+      heroTabs: ["Pay Day Sale", "HDMI 线缆", "DisplayPort 8K", "充电与电源", "Cat8 网线"],
       heroCta: "查看主打产品",
       sections: {
         heroEyebrow: "主打推荐",
