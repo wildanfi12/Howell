@@ -2830,8 +2830,8 @@ input:disabled {
 
 .brand-story-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr);
-  gap: 36px;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 360px);
+  gap: 48px;
   align-items: center;
 }
 
@@ -2850,6 +2850,7 @@ input:disabled {
   font-size: 15px;
   line-height: 1.65;
   color: var(--hw-text-muted);
+  max-width: 560px;
 }
 
 .brand-story-actions {
@@ -2861,17 +2862,20 @@ input:disabled {
 
 .brand-story-video-wrap {
   width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .brand-story-video-frame {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  max-width: 340px;
+  aspect-ratio: 9 / 16;
   background: #0B0C0E;
-  border-radius: 16px;
+  border-radius: 18px;
   overflow: hidden;
   border: 1px solid var(--hw-border-light);
-  box-shadow: 0 18px 40px rgba(17, 19, 24, 0.14);
+  box-shadow: 0 18px 40px rgba(17, 19, 24, 0.16);
 }
 
 .brand-story-video-frame iframe {
@@ -2886,7 +2890,10 @@ input:disabled {
 @media (max-width: 960px) {
   .brand-story-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    gap: 28px;
+  }
+  .brand-story-video-frame {
+    max-width: 320px;
   }
 }
 
