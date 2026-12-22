@@ -42,8 +42,7 @@
     "/kategori/": "#koleksi-section",
     "/kerja-sama/": "#penawaran-section",
     "/where-to-buy/": "#penawaran-section",
-    "/where-to-buy/online/": "#penawaran-section",
-    "/tentang-kami/": "#trust-section"
+    "/where-to-buy/online/": "#penawaran-section"
   };
 
   const HASH_TO_PATH = {
@@ -52,8 +51,7 @@
     "#hero-products-section": "/hero-produk/",
     "#new-products-section": "/produk-baru/",
     "#koleksi-section": "/kategori/",
-    "#penawaran-section": "/kerja-sama/",
-    "#trust-section": "/tentang-kami/"
+    "#penawaran-section": "/kerja-sama/"
   };
 
   function normalizePath(p) {

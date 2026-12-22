@@ -1,1 +1,366 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HOWELL Indonesia</title><script>try{sessionStorage.setItem("hw_route_path","/tentang-kami/");}catch(e){}location.replace("/");</script><noscript><meta http-equiv="refresh" content="0;url=/"></noscript></head><body></body></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
+  <title>Tentang Kami - Filosofi, Visi &amp; Misi | HOWELL Indonesia</title>
+  <meta name="description" content="Tentang PT Howell Niaga Indonesia sejak 2009: filosofi layanan dengan 3 pilar utama (Kualitas Cermat, Integritas, Kepercayaan), Visi, dan Misi perusahaan.">
+  <link rel="canonical" href="https://howellcable.com/tentang-kami/">
+  <link rel="icon" type="image/png" href="assets/brand/howell-favicon-color.png?v=20261222-prod31">
+  <link rel="apple-touch-icon" href="assets/brand/howell-icon-swirl.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/cabletime-howell.css?v=20261222-prod31">
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Single-Row Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-main">
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-trigger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+
+      <a href="/" class="header-brand" aria-label="HOWELL Indonesia Beranda">
+        <img src="assets/brand/howell-logo.png" alt="HOWELL Indonesia" width="128" height="34">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi Utama">
+        <ul class="main-nav-links">
+          <li><a href="/" class="main-nav-link">Home</a></li>
+          <li><a href="/produk/" class="main-nav-link">Produk</a></li>
+          <li class="nav-dropdown-item">
+            <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              <span>Dukungan</span>
+              <svg class="nav-dropdown-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/katalog-pdf/" class="nav-dropdown-link">Download PDF Center</a></li>
+              <li class="nav-dropdown-divider" role="separator"></li>
+              <li><a href="/where-to-buy/" class="nav-dropdown-link nav-dropdown-group-title">Where to Buy</a></li>
+              <li><a href="/where-to-buy/online/" class="nav-dropdown-link nav-dropdown-sublink">Online: Marketplace</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown-item">
+            <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              <span>Kerja Sama</span>
+              <svg class="nav-dropdown-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/kerja-sama/" class="nav-dropdown-link">Pengadaan B2B &amp; Faktur Pajak</a></li>
+              <li><a href="https://wa.me/6285771666931?text=Halo%20Sales%20B2B%20Howell%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pengadaan%20B2B." target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">WhatsApp Sales B2B</a></li>
+              <li><a href="/hubungi-kami/" class="nav-dropdown-link">Kemitraan Reseller &amp; Distributor</a></li>
+            </ul>
+          </li>
+          <li><a href="/hubungi-kami/" class="main-nav-link">Hubungi Kami</a></li>
+          <li><a href="/tentang-kami/" class="main-nav-link" aria-current="page">Tentang Kami</a></li>
+        </ul>
+      </nav>
+
+      <form class="header-search header-search--desktop" id="header-search-form" role="search" aria-label="Cari produk HOWELL">
+        <label for="header-search-input" class="sr-only">Kata kunci produk</label>
+        <input type="search" id="header-search-input" class="header-search-input" placeholder="Cari kabel, SKU, adapter..." autocomplete="off">
+        <button type="submit" class="header-search-submit">Cari</button>
+      </form>
+
+      <div class="header-actions">
+        <div class="header-lang-switcher" role="group" aria-label="Pilih Bahasa / Language">
+          <button type="button" class="header-lang-btn is-active" data-set-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="header-lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="header-lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" class="header-action-link header-action-link--inquiry" id="open-inquiry-btn" aria-label="Buka Keranjang">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Keranjang</span>
+          <span class="badge-count" id="header-inquiry-count">0</span>
+        </button>
+      </div>
+
+      <button type="button" class="mobile-inquiry-btn" id="mobile-inquiry-trigger" aria-label="Buka Keranjang">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="badge-count" id="mobile-inquiry-count">0</span>
+      </button>
+    </div>
+
+    <div class="mobile-search-row">
+      <form class="header-search header-search--mobile" id="mobile-search-form" role="search" aria-label="Cari produk HOWELL">
+        <label for="mobile-search-input" class="sr-only">Kata kunci produk</label>
+        <input type="search" id="mobile-search-input" class="header-search-input" placeholder="Cari kabel, adapter, SKU..." autocomplete="off">
+        <button type="submit" class="header-search-submit">Cari</button>
+      </form>
+    </div>
+  </header>
+
+  <main id="main-content" class="pdp-page about-page">
+    <div class="pdp-breadcrumb-bar">
+      <div class="container">
+        <nav class="pdp-breadcrumb" aria-label="Breadcrumb">
+          <a href="/" id="about-bc-home">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" id="about-bc-cur">Tentang Kami</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Section 1: Profil & Filosofi Perusahaan -->
+    <section class="page-section about-hero-section" id="about-hero-section" aria-label="Profil dan Filosofi Perusahaan">
+      <div class="container">
+        <div class="about-hero-card">
+          <div class="about-hero-top">
+            <span class="section-eyebrow" id="about-eyebrow">TENTANG KAMI</span>
+            <span class="about-trust-badge" id="about-trust-badge">Mitra Solusi Terpercaya • Sejak 2009</span>
+          </div>
+          <h1 class="about-hero-title">PT Howell Niaga Indonesia</h1>
+          <p class="about-narrative" id="about-narrative">Didirikan pada tahun 2009, Howell telah bertransformasi dari pedagang tradisional menjadi mitra solusi terpercaya yang mencakup sektor B2B (Business to Business), B2C (Business to Consumer), hingga B2G (Business to Government).</p>
+          <p class="about-conclusion" id="about-conclusion">Kami berkomitmen untuk memberikan produk dan layanan terbaik kepada pelanggan dengan mengutamakan keunggulan mutu, integritas layanan, dan kepercayaan, sehingga mampu menjangkau berbagai kebutuhan bisnis di seluruh lini industri.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 3 Pilar Utama -->
+    <section class="page-section about-pillars-section" id="about-pillars-section" aria-label="Tiga Pilar Utama HOWELL">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" id="about-pillars-eyebrow">FILOSOFI PERUSAHAAN</span>
+            <h2 class="section-title" id="about-pillars-title">Filosofi layanan kami dijalin oleh tiga pilar utama yang kokoh:</h2>
+          </div>
+        </div>
+        <div class="about-pillars-grid">
+          <article class="about-pillar-card">
+            <div class="about-pillar-head">
+              <span class="about-pillar-num">01</span>
+              <span class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+            </div>
+            <h3 class="about-pillar-title" id="pillar-1-title">Kualitas Cermat</h3>
+            <p class="about-pillar-desc" id="pillar-1-desc">Sebagai fondasi utama setiap produk.</p>
+          </article>
+
+          <article class="about-pillar-card">
+            <div class="about-pillar-head">
+              <span class="about-pillar-num">02</span>
+              <span class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </span>
+            </div>
+            <h3 class="about-pillar-title" id="pillar-2-title">Integritas</h3>
+            <p class="about-pillar-desc" id="pillar-2-desc">Sebagai panduan moral dan etika bisnis terpercaya.</p>
+          </article>
+
+          <article class="about-pillar-card">
+            <div class="about-pillar-head">
+              <span class="about-pillar-num">03</span>
+              <span class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+            </div>
+            <h3 class="about-pillar-title" id="pillar-3-title">Kepercayaan</h3>
+            <p class="about-pillar-desc" id="pillar-3-desc">Sebagai landasan kokoh bagi setiap hubungan jangka panjang.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Visi & Misi -->
+    <section class="page-section about-vm-section" id="about-visimisi-section" aria-label="Visi dan Misi HOWELL">
+      <div class="container">
+        <div class="about-vm-grid">
+          <article class="about-visi-card">
+            <span class="about-vm-eyebrow" id="visi-eyebrow">ARAH &amp; TUJUAN STRATEGIS</span>
+            <h2 class="about-vm-title" id="visi-title">VISI</h2>
+            <blockquote class="about-visi-quote" id="visi-quote">&ldquo;Menjadi perusahaan trading terdepan di Indonesia dengan reputasi yang unggul, terpercaya, dan berstandar internasional.&rdquo;</blockquote>
+            <div class="about-visi-subgrid">
+              <div class="about-visi-subcard">
+                <h3 id="visi-sub1-title">Reputasi Unggul &amp; Terpercaya</h3>
+                <p id="visi-sub1-desc">Dibangun sejak 2009 melalui integritas pasokan, jaminan produk asli bergaransi resmi 12 bulan, dan kepercayaan mitra ritel, korporasi, serta institusi pemerintah.</p>
+              </div>
+              <div class="about-visi-subcard">
+                <h3 id="visi-sub2-title">Standar Kualitas Internasional</h3>
+                <p id="visi-sub2-desc">Mengadopsi spesifikasi ketat sertifikasi internasional (HDMI ATC, DisplayPort VESA, CE, RoHS) dengan bahan tembaga murni untuk transmisi optimal.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="about-misi-card">
+            <span class="about-vm-eyebrow" id="misi-eyebrow">KOMITMEN OPERASIONAL</span>
+            <h2 class="about-vm-title" id="misi-title">MISI</h2>
+            <ol class="about-misi-list">
+              <li>
+                <span class="about-misi-num">01</span>
+                <span id="misi-item-1">Menyediakan produk berkualitas tinggi dengan harga kompetitif.</span>
+              </li>
+              <li>
+                <span class="about-misi-num">02</span>
+                <span id="misi-item-2">Memberikan pelayanan yang cepat, tepat, dan profesional.</span>
+              </li>
+              <li>
+                <span class="about-misi-num">03</span>
+                <span id="misi-item-3">Menjalin hubungan jangka panjang dengan mitra bisnis dan pelanggan.</span>
+              </li>
+              <li>
+                <span class="about-misi-num">04</span>
+                <span id="misi-item-4">Terus berinovasi mengikuti perkembangan pasar dan teknologi.</span>
+              </li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="about-cta-bar">
+          <div class="about-cta-copy">
+            <h3 id="about-cta-title">Siap Bermitra dengan HOWELL Indonesia?</h3>
+            <p id="about-cta-desc">Jelajahi 137 produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.</p>
+          </div>
+          <div class="about-cta-actions">
+            <a href="/produk/" class="btn-primary-pill" id="about-btn-products">Jelajahi Produk</a>
+            <a href="/hubungi-kami/" class="btn-outline-pill" id="about-btn-contact">Hubungi Kami</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Obsidian Footer -->
+  <footer class="site-footer" id="footer-contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading">Kontak Kami</h3>
+          <p class="footer-text">Senin - Jumat, 08:30 - 17:30 WIB<br>Sabtu, 08:30 - 17:00 WIB | Minggu &amp; Libur Tutup</p>
+          <a href="https://wa.me/6281188031976" target="_blank" rel="noopener noreferrer" class="footer-phone">+62 811-8803-1976</a>
+          <p class="footer-text">Jl. Pluit Raya Kav 19 Blok G No. 7-8 RT.7/RW.7, Penjaringan, Jakarta Utara, DKI Jakarta 14440</p>
+          <div class="footer-social-row">
+            <a href="https://www.instagram.com/howell.indonesia/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Instagram HOWELL">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@howell_official?lang=en" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="TikTok HOWELL">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61591270633006" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Facebook HOWELL">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Layanan &amp; Katalog</h3>
+          <ul class="footer-links">
+            <li><a href="/hero-produk/" class="footer-link">Hero Produk</a></li>
+            <li><a href="/produk-baru/" class="footer-link">Produk Baru</a></li>
+            <li><a href="/produk/" class="footer-link">Semua Produk</a></li>
+            <li><a href="/katalog-pdf/" class="footer-link">Katalog Cetak PDF</a></li>
+            <li><a href="https://wa.me/6285771666931" target="_blank" rel="noopener noreferrer" class="footer-link">Pengadaan B2B</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kategori Populer</h3>
+          <ul class="footer-links" id="footer-category-links"></ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Konsultasi Cepat</h3>
+          <p class="footer-text">Tulis kebutuhan kabel, panjang, atau SKU yang Anda cari untuk langsung terhubung ke WhatsApp CS HOWELL.</p>
+          <form class="footer-wa-form" id="footer-wa-form">
+            <label for="footer-wa-input" class="sr-only">Tulis kebutuhan produk</label>
+            <input type="text" id="footer-wa-input" class="footer-wa-input" placeholder="Contoh: Kabel HDMI 8K 5M...">
+            <button type="submit" class="footer-wa-btn">Kirim ke WA</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PT Howell Niaga Indonesia. Seluruh Hak Cipta Dilindungi.</p>
+        <div class="footer-marketplaces">
+          <a href="https://shopee.co.id/howellcable?categoryId=100535&amp;entryPoint=ShopByPDP&amp;itemId=56918242813" target="_blank" rel="noopener noreferrer" class="mp-badge">
+            <img src="assets/marketplace/shopee-logo.webp" alt="" width="18" height="18" loading="lazy">Shopee
+          </a>
+          <a href="https://tk.tokopedia.com/ZSGtBfw8N/" target="_blank" rel="noopener noreferrer" class="mp-badge">
+            <img src="assets/marketplace/tokopedia-logo.png" alt="" width="18" height="18" loading="lazy">Tokopedia
+          </a>
+          <a href="https://www.tiktok.com/@howell_official?lang=en" target="_blank" rel="noopener noreferrer" class="mp-badge">
+            <img src="assets/marketplace/tiktok-logo.avif" alt="" width="18" height="18" loading="lazy">TikTok
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry Drawer -->
+  <div class="drawer-backdrop" id="inquiry-backdrop"></div>
+  <aside class="drawer-panel drawer-panel--right" id="inquiry-drawer" aria-label="Keranjang Belanja">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Keranjang</h2>
+      <button type="button" class="drawer-close-text" id="close-inquiry-btn">Tutup</button>
+    </div>
+    <div class="drawer-body" id="inquiry-drawer-body"></div>
+    <div class="drawer-footer" id="inquiry-drawer-footer"></div>
+  </aside>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="drawer-panel drawer-panel--left" id="mobile-drawer" aria-label="Menu Navigasi Mobile">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Menu HOWELL</h2>
+      <button type="button" class="drawer-close-text" id="close-mobile-drawer-btn">Tutup</button>
+    </div>
+    <div class="drawer-body">
+      <div class="mobile-lang-switcher" role="group" aria-label="Pilih Bahasa / Language">
+        <button type="button" class="header-lang-btn is-active" data-set-lang="id" aria-pressed="true">ID</button>
+        <button type="button" class="header-lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="header-lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+      </div>
+      <ul class="cat-sidebar-list" id="mobile-nav-list">
+        <li><a href="/" class="cat-sidebar-btn mobile-nav-link">Home</a></li>
+        <li><a href="/produk/" class="cat-sidebar-btn mobile-nav-link">Produk</a></li>
+        <li><a href="/katalog-pdf/" class="cat-sidebar-btn mobile-nav-link">Download PDF Center</a></li>
+        <li><a href="/where-to-buy/" class="cat-sidebar-btn mobile-nav-link">Where to Buy</a></li>
+        <li><a href="/kerja-sama/" class="cat-sidebar-btn mobile-nav-link">Kerja Sama</a></li>
+        <li><a href="/hubungi-kami/" class="cat-sidebar-btn mobile-nav-link">Hubungi Kami</a></li>
+        <li><a href="/tentang-kami/" class="cat-sidebar-btn mobile-nav-link">Tentang Kami</a></li>
+      </ul>
+      <div style="margin-top: 18px; padding: 0 16px 8px; font-size: 12px; font-weight: 700; color: #555C68; text-transform: uppercase; letter-spacing: 0.05em;">Kategori Produk</div>
+      <ul class="cat-sidebar-list" id="mobile-category-list"></ul>
+    </div>
+  </aside>
+
+  <nav class="mobile-bottom-bar" aria-label="Navigasi Cepat Mobile">
+    <div class="mobile-bottom-grid">
+      <a href="/" class="mobile-tab">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Beranda</span>
+      </a>
+      <button type="button" class="mobile-tab" id="mobile-tab-menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <span>Kategori</span>
+      </button>
+      <a href="/produk/" class="mobile-tab">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <span>Produk</span>
+      </a>
+      <button type="button" class="mobile-tab" id="mobile-tab-inquiry">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="badge-count" id="bottom-inquiry-count">0</span>
+        <span>Keranjang</span>
+      </button>
+    </div>
+  </nav>
+
+  <button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Kembali ke atas">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js?v=20261222-prod31"></script>
+  <script src="js/contact-page.js?v=20261222-prod31"></script>
+  <script src="js/chatbot.js?v=20261222-prod31" defer></script>
+  <script src="js/i18n.js?v=20261222-prod31" defer></script>
+</body>
+</html>

@@ -168,6 +168,39 @@
         typing: "Sedang mengetik...",
         welcome: "Halo, saya HOWELL Assistant. Ada yang bisa dibantu seputar produk, SKU, spesifikasi kabel, garansi, atau pembelian B2B?",
         quick: ["Rekomendasi HDMI 8K", "Kabel LAN Cat8", "Where to Buy", "Penawaran B2B"]
+      },
+      about: {
+        bcHome: "Beranda",
+        bcCur: "Tentang Kami",
+        eyebrow: "TENTANG KAMI",
+        trustBadge: "Mitra Solusi Terpercaya • Sejak 2009",
+        narrative: "Didirikan pada tahun 2009, Howell telah bertransformasi dari pedagang tradisional menjadi mitra solusi terpercaya yang mencakup sektor B2B (Business to Business), B2C (Business to Consumer), hingga B2G (Business to Government).",
+        conclusion: "Kami berkomitmen untuk memberikan produk dan layanan terbaik kepada pelanggan dengan mengutamakan keunggulan mutu, integritas layanan, dan kepercayaan, sehingga mampu menjangkau berbagai kebutuhan bisnis di seluruh lini industri.",
+        pillarsEyebrow: "FILOSOFI PERUSAHAAN",
+        pillarsTitle: "Filosofi layanan kami dijalin oleh tiga pilar utama yang kokoh:",
+        p1Title: "Kualitas Cermat",
+        p1Desc: "Sebagai fondasi utama setiap produk.",
+        p2Title: "Integritas",
+        p2Desc: "Sebagai panduan moral dan etika bisnis terpercaya.",
+        p3Title: "Kepercayaan",
+        p3Desc: "Sebagai landasan kokoh bagi setiap hubungan jangka panjang.",
+        visiEyebrow: "ARAH & TUJUAN STRATEGIS",
+        visiTitle: "VISI",
+        visiQuote: "“Menjadi perusahaan trading terdepan di Indonesia dengan reputasi yang unggul, terpercaya, dan berstandar internasional.”",
+        visiSub1Title: "Reputasi Unggul & Terpercaya",
+        visiSub1Desc: "Dibangun sejak 2009 melalui integritas pasokan, jaminan produk asli bergaransi resmi 12 bulan, dan kepercayaan mitra ritel, korporasi, serta institusi pemerintah.",
+        visiSub2Title: "Standar Kualitas Internasional",
+        visiSub2Desc: "Mengadopsi spesifikasi ketat sertifikasi internasional (HDMI ATC, DisplayPort VESA, CE, RoHS) dengan bahan tembaga murni untuk transmisi optimal.",
+        misiEyebrow: "KOMITMEN OPERASIONAL",
+        misiTitle: "MISI",
+        m1: "Menyediakan produk berkualitas tinggi dengan harga kompetitif.",
+        m2: "Memberikan pelayanan yang cepat, tepat, dan profesional.",
+        m3: "Menjalin hubungan jangka panjang dengan mitra bisnis dan pelanggan.",
+        m4: "Terus berinovasi mengikuti perkembangan pasar dan teknologi.",
+        ctaTitle: "Siap Bermitra dengan HOWELL Indonesia?",
+        ctaDesc: "Jelajahi 137 produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.",
+        btnProducts: "Jelajahi Produk",
+        btnContact: "Hubungi Kami"
       }
     },
     en: {
@@ -328,6 +361,39 @@
         typing: "Typing...",
         welcome: "Hello! I am HOWELL Assistant. How can I help you with products, SKU, cable specs, warranty, or B2B orders?",
         quick: ["HDMI 8K Recommendations", "Cat8 LAN Cable", "Where to Buy", "B2B Inquiry"]
+      },
+      about: {
+        bcHome: "Home",
+        bcCur: "About Us",
+        eyebrow: "ABOUT US",
+        trustBadge: "Trusted Solution Partner • Since 2009",
+        narrative: "Established in 2009, Howell has evolved from a traditional distributor into a trusted connectivity solutions partner serving B2B (Business-to-Business), B2C (Consumer), and B2G (Government) sectors.",
+        conclusion: "We are committed to delivering exceptional products and services by prioritizing quality, performance, and trust, serving diverse enterprise needs across all industry sectors.",
+        pillarsEyebrow: "COMPANY PHILOSOPHY",
+        pillarsTitle: "Our service philosophy is built upon three unwavering pillars:",
+        p1Title: "Precision Quality",
+        p1Desc: "As the foundational cornerstone of every product.",
+        p2Title: "Integrity",
+        p2Desc: "As our moral compass in all business and professional ethics.",
+        p3Title: "Trust",
+        p3Desc: "As the enduring bedrock for lasting partnerships.",
+        visiEyebrow: "STRATEGIC VISION & PURPOSE",
+        visiTitle: "VISION",
+        visiQuote: "“To become the leading trading and connectivity solutions enterprise in Indonesia, recognized for outstanding reputation, integrity, and international quality standards.”",
+        visiSub1Title: "Outstanding & Trusted Reputation",
+        visiSub1Desc: "Built since 2009 through supply integrity, 12-month official warranty on genuine products, and the trust of retail, corporate, and government partners.",
+        visiSub2Title: "International Quality Standards",
+        visiSub2Desc: "Adopting strict international certifications (HDMI ATC, DisplayPort VESA, CE, RoHS) with pure copper conductors for optimal transmission.",
+        misiEyebrow: "OPERATIONAL COMMITMENT",
+        misiTitle: "MISSION",
+        m1: "Deliver high-quality products at competitive wholesale pricing.",
+        m2: "Provide rapid, accurate, and professional technical support.",
+        m3: "Foster lasting long-term relationships with business partners and clients.",
+        m4: "Continuously innovate alongside market trends and emerging technologies.",
+        ctaTitle: "Ready to Partner with HOWELL Indonesia?",
+        ctaDesc: "Explore our 137 official cable and connectivity products or contact our team for project and B2B needs.",
+        btnProducts: "Explore Products",
+        btnContact: "Contact Us"
       }
     },
     zh: {
@@ -488,6 +554,39 @@
         typing: "正在输入...",
         welcome: "您好！我是 HOWELL 智能助手。请问有什么可以帮您了解产品、SKU、线缆规格、保修或 B2B 采购？",
         quick: ["HDMI 8K 推荐", "Cat8 网线", "购买渠道", "B2B 合作"]
+      },
+      about: {
+        bcHome: "首页",
+        bcCur: "关于我们",
+        eyebrow: "关于我们",
+        trustBadge: "值得信赖的解决方案伙伴 • 始于 2009",
+        narrative: "Howell 创立于 2009 年，已从传统渠道商转型为备受信赖的综合连接解决方案合作伙伴，业务全面覆盖企业级 B2B、消费级 B2C 及政府政企采购 B2G。",
+        conclusion: "我们始终坚持以严苛品质与诚挚信誉为核心，致力于为各行业客户提供高规格、高稳定性的线缆硬件及全方位配套服务。",
+        pillarsEyebrow: "企业理念",
+        pillarsTitle: "我们的企业服务理念建立在三大坚实支柱之上：",
+        p1Title: "精工品质",
+        p1Desc: "作为每一款产品的核心基石。",
+        p2Title: "诚信经营",
+        p2Desc: "作为企业道德与商务往来的最高准则。",
+        p3Title: "长久信任",
+        p3Desc: "作为构筑长期互利共赢关系的根本。",
+        visiEyebrow: "企业愿景与发展战略",
+        visiTitle: "企业愿景",
+        visiQuote: "“成为印尼领先的综合贸易与技术连接企业，以卓越信誉、诚信合作与国际化专业品质享誉业界。”",
+        visiSub1Title: "卓越信誉 • 深受信赖",
+        visiSub1Desc: "始于 2009 年，凭借严苛供应链、100% 原装正品与 12 个月官方质保，赢得了零售伙伴、企业及政府机构的深度信赖。",
+        visiSub2Title: "国际权威品质标准",
+        visiSub2Desc: "严格遵循国际标准认证（HDMI ATC、DisplayPort VESA、CE、RoHS），采用高纯度导体，确保极佳的信号稳定性与耐用度。",
+        misiEyebrow: "运营承诺",
+        misiTitle: "企业使命",
+        m1: "以极具竞争力的商业价格提供卓越品质的线缆产品。",
+        m2: "提供迅速、准确且专业的技术支持与商务服务。",
+        m3: "与合作伙伴及各界客户建立长期互信的稳固共赢关系。",
+        m4: "持续紧随全球前沿技术发展与市场需求推陈出新。",
+        ctaTitle: "准备与 HOWELL 合作了吗？",
+        ctaDesc: "浏览我们 137 款官方认证线缆与连接配件，或联系我们洽谈工程项目与 B2B 采购。",
+        btnProducts: "浏览全部产品",
+        btnContact: "联系我们"
       }
     }
   };
@@ -708,6 +807,41 @@
     // Mobile drawer category heading
     const mobCatHead = document.querySelector("#mobile-drawer .drawer-body > div:not(.mobile-lang-switcher)");
     if (mobCatHead) mobCatHead.textContent = t.mobile.catHeading;
+
+    // About Us standalone page (/tentang-kami/)
+    if (t.about && document.getElementById("about-hero-section")) {
+      setText("#about-bc-home", t.about.bcHome);
+      setText("#about-bc-cur", t.about.bcCur);
+      setText("#about-eyebrow", t.about.eyebrow);
+      setText("#about-trust-badge", t.about.trustBadge);
+      setText("#about-narrative", t.about.narrative);
+      setText("#about-conclusion", t.about.conclusion);
+      setText("#about-pillars-eyebrow", t.about.pillarsEyebrow);
+      setText("#about-pillars-title", t.about.pillarsTitle);
+      setText("#pillar-1-title", t.about.p1Title);
+      setText("#pillar-1-desc", t.about.p1Desc);
+      setText("#pillar-2-title", t.about.p2Title);
+      setText("#pillar-2-desc", t.about.p2Desc);
+      setText("#pillar-3-title", t.about.p3Title);
+      setText("#pillar-3-desc", t.about.p3Desc);
+      setText("#visi-eyebrow", t.about.visiEyebrow);
+      setText("#visi-title", t.about.visiTitle);
+      setText("#visi-quote", t.about.visiQuote);
+      setText("#visi-sub1-title", t.about.visiSub1Title);
+      setText("#visi-sub1-desc", t.about.visiSub1Desc);
+      setText("#visi-sub2-title", t.about.visiSub2Title);
+      setText("#visi-sub2-desc", t.about.visiSub2Desc);
+      setText("#misi-eyebrow", t.about.misiEyebrow);
+      setText("#misi-title", t.about.misiTitle);
+      setText("#misi-item-1", t.about.m1);
+      setText("#misi-item-2", t.about.m2);
+      setText("#misi-item-3", t.about.m3);
+      setText("#misi-item-4", t.about.m4);
+      setText("#about-cta-title", t.about.ctaTitle);
+      setText("#about-cta-desc", t.about.ctaDesc);
+      setText("#about-btn-products", t.about.btnProducts);
+      setText("#about-btn-contact", t.about.btnContact);
+    }
 
     // Floating Bot (if already mounted)
     setText(".hw-bot-subtitle", t.bot.subtitle);
