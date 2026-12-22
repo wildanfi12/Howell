@@ -29,7 +29,7 @@
       searchPlaceholder: "Cari kabel, SKU, adapter...",
       searchBtn: "Cari",
       cart: "Keranjang",
-      heroTabs: ["Jaringan Cat8", "HDMI Cables", "DisplayPort 8K", "Power Solutions"],
+      heroTabs: ["Pay Day Sale", "HDMI Cables", "DisplayPort 8K", "Power Solutions"],
       heroCta: "Lihat Hero Produk",
       sections: {
         heroEyebrow: "Pilihan Utama",
@@ -184,7 +184,7 @@
       searchPlaceholder: "Search cables, SKU, adapters...",
       searchBtn: "Search",
       cart: "Cart",
-      heroTabs: ["Cat8 Network", "HDMI Cables", "DisplayPort 8K", "Power Solutions"],
+      heroTabs: ["Pay Day Sale", "HDMI Cables", "DisplayPort 8K", "Power Solutions"],
       heroCta: "View Hero Products",
       sections: {
         heroEyebrow: "Top Picks",
@@ -339,7 +339,7 @@
       searchPlaceholder: "搜索线材、SKU、转接器...",
       searchBtn: "搜索",
       cart: "购物车",
-      heroTabs: ["Cat8 网线", "HDMI 线缆", "DisplayPort 8K", "充电与电源"],
+      heroTabs: ["Pay Day Sale", "HDMI 线缆", "DisplayPort 8K", "充电与电源"],
       heroCta: "查看主打产品",
       sections: {
         heroEyebrow: "主打推荐",
@@ -531,9 +531,15 @@
     const cartSpan = document.querySelector("#open-inquiry-btn > span:not(.badge-count)");
     if (cartSpan) cartSpan.textContent = t.cart;
 
-    // Hero tabs
+    // Hero tabs (prioritize custom labels saved from Admin Dashboard CMS)
     document.querySelectorAll(".hero-ed-tab-label").forEach((el, i) => {
-      if (t.heroTabs[i]) el.textContent = t.heroTabs[i];
+      const cmsLabel = window.HOWELL_CMS_DATA && Array.isArray(window.HOWELL_CMS_DATA.heroBanners)
+        && window.HOWELL_CMS_DATA.heroBanners[i] && window.HOWELL_CMS_DATA.heroBanners[i].tabLabel;
+      if (cmsLabel) {
+        el.textContent = cmsLabel;
+      } else if (t.heroTabs[i]) {
+        el.textContent = t.heroTabs[i];
+      }
     });
     setText(".hero-ed-cta", t.heroCta);
 

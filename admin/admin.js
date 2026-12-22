@@ -278,13 +278,13 @@
         <div class="banner-row" data-hero-idx="${i}">
           <div class="banner-preview">
             <img src="${escapeHtml(resolveImgUrl(b.image))}" alt="${escapeHtml(b.alt || "")}">
-            <span class="banner-num-badge">${String(i + 1).padStart(2, "0")}</span>
+            <span class="banner-num-badge">${i === 0 ? "01 • Event / Promo" : String(i + 1).padStart(2, "0")}</span>
           </div>
           <div class="banner-controls">
             <div class="grid-2">
               <label class="field">
-                <span>Label Tab</span>
-                <input type="text" data-hero-field="tabLabel" value="${escapeHtml(b.tabLabel || "")}" maxlength="40">
+                <span>${i === 0 ? "Nama Event / Label Tab" : "Label Tab"}</span>
+                <input type="text" data-hero-field="tabLabel" value="${escapeHtml(b.tabLabel || "")}" maxlength="40" placeholder="${i === 0 ? "Contoh: Pay Day Sale / 1.1 Mega Sale" : "Label tab banner"}">
               </label>
               <label class="field">
                 <span>Link Tujuan saat Diklik</span>
