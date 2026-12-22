@@ -1120,6 +1120,7 @@ input:disabled {
   border: 0;
   background: transparent;
   padding: 0;
+  text-align: left;
   font-size: 13px;
   font-weight: 700;
   color: var(--hw-ink);
@@ -2544,6 +2545,10 @@ input:disabled {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .collection-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .offers-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
@@ -2765,15 +2770,47 @@ input:disabled {
     gap: 10px;
   }
   .collection-card {
-    padding: 14px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px;
     gap: 10px;
+  }
+  .collection-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+  .collection-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+  }
+  .collection-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+  .collection-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
   }
   .collection-title {
     font-size: 13.5px;
     line-height: 1.3;
+    margin: 0;
   }
   .collection-desc {
     display: none;
+  }
+  .collection-cta {
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.35;
+    text-decoration: none;
+    color: #7A5C00;
+    font-weight: 700;
   }
 
   .trust-grid {
