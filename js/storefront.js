@@ -9,7 +9,13 @@
   const WA_CS_NUMBER = "6281188031976";
   const WA_B2B_NUMBER = "6285771666931";
   const STORAGE_KEY = "howell_v2_inquiry";
-  const PAGE_SIZE = 20;
+  function getPageSize() {
+    const w = window.innerWidth || 1440;
+    if (w <= 680) return 8;   // HP (2 kolom × 4 baris)
+    if (w <= 1080) return 12; // Tablet (3 kolom × 4 baris)
+    if (w <= 1280) return 16; // Laptop (4 kolom × 4 baris)
+    return 20;                // Desktop lebar (5 kolom × 4 baris)
+  }
 
   // ── Clean URL Routing Maps ────────────────────────────────────────────────
   const CATEGORY_SLUGS = {
@@ -76,7 +82,8 @@
       const catId = SLUG_TO_CATEGORY[slug];
       if (catId) {
         state.activeCategory = catId;
-        state.visibleCount = PAGE_SIZE;
+        state.visibleCount = getPageSize();
+        state.hasExpanded = false;
         renderCatalog();
         if (smooth !== null) {
           setTimeout(() => scrollToSection("#catalog-section"), smooth ? 0 : 120);
@@ -88,7 +95,8 @@
       const selector = SECTION_ROUTES[norm];
       if (norm === "/produk/" && state.activeCategory !== "all") {
         state.activeCategory = "all";
-        state.visibleCount = PAGE_SIZE;
+        state.visibleCount = getPageSize();
+        state.hasExpanded = false;
         renderCatalog();
       }
       if (!selector) {
@@ -131,7 +139,8 @@
     activeCategory: "all",
     searchQuery: "",
     sortBy: "relevance",
-    visibleCount: PAGE_SIZE,
+    visibleCount: getPageSize(),
+    hasExpanded: false,
     stageIndex: 0,
     stagePaused: false,
     inquiry: loadInquiry()
@@ -630,17 +639,20 @@
           <button type="button" class="btn-outline-pill" id="btn-load-more">${escapeHtml(d && d.ui ? d.ui.loadMore(remaining) : `Lihat Lebih Banyak (${remaining} tersisa)`)}</button>
           <button type="button" class="btn-dark-pill" id="btn-show-all">${escapeHtml(d && d.ui ? d.ui.showAll(filtered.length) : `Tampilkan Semua (${filtered.length})`)}</button>`;
         document.getElementById("btn-load-more").addEventListener("click", () => {
-          state.visibleCount += PAGE_SIZE;
+          state.visibleCount += getPageSize();
+          state.hasExpanded = true;
           renderCatalog();
         });
         document.getElementById("btn-show-all").addEventListener("click", () => {
           state.visibleCount = filtered.length;
+          state.hasExpanded = true;
           renderCatalog();
         });
-      } else if (filtered.length > PAGE_SIZE) {
+      } else if (filtered.length > getPageSize()) {
         moreWrap.innerHTML = `<button type="button" class="btn-outline-pill" id="btn-collapse">${escapeHtml((d && d.ui && d.ui.collapse) || "Ringkas Kembali")}</button>`;
         document.getElementById("btn-collapse").addEventListener("click", () => {
-          state.visibleCount = PAGE_SIZE;
+          state.visibleCount = getPageSize();
+          state.hasExpanded = false;
           renderCatalog();
           scrollToSection("#catalog-section");
         });
@@ -652,7 +664,8 @@
 
   function applyCategoryFilter(catId, shouldScroll, skipHistory) {
     state.activeCategory = catId || "all";
-    state.visibleCount = PAGE_SIZE;
+    state.visibleCount = getPageSize();
+    state.hasExpanded = false;
     closeDropdown();
     closeMobileDrawer();
     renderCatalog();
@@ -664,7 +677,8 @@
     state.activeCategory = "all";
     state.searchQuery = "";
     state.sortBy = "relevance";
-    state.visibleCount = PAGE_SIZE;
+    state.visibleCount = getPageSize();
+    state.hasExpanded = false;
     const headInput = document.getElementById("header-search-input");
     const mobInput = document.getElementById("mobile-search-input");
     const sortSelect = document.getElementById("catalog-sort-select");
@@ -972,7 +986,8 @@
     let searchTimer = null;
     const syncSearch = val => {
       state.searchQuery = val;
-      state.visibleCount = PAGE_SIZE;
+      state.visibleCount = getPageSize();
+      state.hasExpanded = false;
       if (headInput && document.activeElement !== headInput) headInput.value = val;
       if (mobInput && document.activeElement !== mobInput) mobInput.value = val;
       clearTimeout(searchTimer);
@@ -986,7 +1001,8 @@
       headForm.addEventListener("submit", e => {
         e.preventDefault();
         state.searchQuery = headInput ? headInput.value : "";
-        state.visibleCount = PAGE_SIZE;
+        state.visibleCount = getPageSize();
+        state.hasExpanded = false;
         renderCatalog();
         scrollToSection("#catalog-section");
       });
@@ -996,7 +1012,8 @@
       mobForm.addEventListener("submit", e => {
         e.preventDefault();
         state.searchQuery = mobInput ? mobInput.value : "";
-        state.visibleCount = PAGE_SIZE;
+        state.visibleCount = getPageSize();
+        state.hasExpanded = false;
         renderCatalog();
         scrollToSection("#catalog-section");
       });
@@ -1157,6 +1174,20 @@
     window.addEventListener("popstate", () => {
       applyRouteFromPath(window.location.pathname, true);
     });
+
+    let resizeTimer = null;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (!state.hasExpanded) {
+          const nextSize = getPageSize();
+          if (state.visibleCount !== nextSize) {
+            state.visibleCount = nextSize;
+            renderCatalog();
+          }
+        }
+      }, 200);
+    }, { passive: true });
 
     const initialNorm = normalizePath(window.location.pathname);
     if (initialNorm !== "/" && !paramQ) {
