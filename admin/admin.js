@@ -157,6 +157,9 @@
     renderProductsTable();
     renderShowcaseEditor();
     renderKnowledgeEditor();
+    const an = state.siteConfig.analytics || {};
+    if ($("an-ga4")) $("an-ga4").value = an.ga4Id || "";
+    if ($("an-pixel")) $("an-pixel").value = an.metaPixelId || "";
   }
 
   function renderOverview() {
@@ -979,6 +982,31 @@
       }
     });
     $("save-kb-btn").addEventListener("click", saveKnowledge);
+
+    // Analytics (GA4 & Meta Pixel)
+    const anForm = $("analytics-form");
+    if (anForm) {
+      anForm.addEventListener("submit", async e => {
+        e.preventDefault();
+        const btn = $("an-save-btn");
+        btn.disabled = true;
+        try {
+          const ga4Id = $("an-ga4").value.trim().toUpperCase();
+          const metaPixelId = $("an-pixel").value.trim();
+          const res = await apiFetch("/admin/analytics", {
+            method: "PUT",
+            body: { ga4Id, metaPixelId }
+          });
+          state.siteConfig.analytics = res.analytics || { ga4Id, metaPixelId };
+          try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+          showToast("Pengaturan Analytics berhasil disimpan & langsung aktif!");
+        } catch (err) {
+          showToast(err.message || "Gagal menyimpan pengaturan Analytics.", true);
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    }
 
     // Change Password
     $("password-form").addEventListener("submit", async e => {

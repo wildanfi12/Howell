@@ -262,6 +262,28 @@
           <div class="card">
             <div class="card-head">
               <div>
+                <h3>Google Analytics (GA4) &amp; Meta Pixel</h3>
+                <p class="muted">Pantau jumlah pengunjung, produk yang dilihat, serta klik Shopee, Tokopedia, TikTok, dan WhatsApp. Kosongkan jika belum ingin mengaktifkan.</p>
+              </div>
+            </div>
+            <form id="analytics-form" class="password-form">
+              <label class="field">
+                <span>GA4 Measurement ID</span>
+                <input type="text" id="an-ga4" placeholder="Contoh: G-XXXXXXXXXX" maxlength="32">
+              </label>
+              <label class="field">
+                <span>Meta Pixel ID (angka)</span>
+                <input type="text" id="an-pixel" placeholder="Contoh: 123456789012345" maxlength="32" inputmode="numeric">
+              </label>
+              <div class="form-actions">
+                <button type="submit" id="an-save-btn" class="btn btn-primary">Simpan Pengaturan Analytics</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
                 <h3>Keamanan Akun Admin</h3>
                 <p class="muted">Disarankan mengganti password default setelah login pertama kali.</p>
               </div>
@@ -420,6 +442,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="admin.js?v=20261222-prod32"></script>
+  <script src="admin.js?v=20261223-prod35"></script>
 </body>
 </html>

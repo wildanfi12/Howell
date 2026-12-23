@@ -17,6 +17,7 @@
         products: "Produk",
         support: "Dukungan",
         pdfCenter: "Download PDF Center",
+        warranty: "Klaim Garansi & FAQ",
         wtb: "Where to Buy",
         wtbOnline: "Online: Marketplace",
         partnership: "Kerja Sama",
@@ -202,6 +203,44 @@
         btnProducts: "Jelajahi Produk",
         btnContact: "Hubungi Kami",
         facts: [["Berdiri", "2009"], ["Cakupan", "B2B, B2C, B2G"], ["Katalog", "137 Produk"], ["Garansi", "12 & 24 Bulan"]]
+      },
+      garansi: {
+        bcHome: "Beranda",
+        bcCur: "Klaim Garansi & FAQ",
+        eyebrow: "GARANSI RESMI",
+        title: "Klaim Garansi & FAQ",
+        lead: "Seluruh produk resmi PT Howell Niaga Indonesia dilindungi garansi resmi 12 & 24 bulan sesuai masing-masing seri produk. Halaman ini merangkum alur klaim, ketentuan wajib, dan jawaban pertanyaan teknis yang paling sering ditanyakan.",
+        facts: [["Masa Garansi", "12 & 24 Bulan"], ["Jam Layanan CS", "Sen-Jum 08:30-17:30 | Sab 08:30-17:00"], ["Faktur Pajak", "Gratis (B2B)"]],
+        stepsEyebrow: "ALUR KLAIM",
+        stepsTitle: "4 Langkah Mudah Klaim Garansi",
+        steps: [
+          ["Pengajuan", "Hubungi WhatsApp CS dengan menyertakan nomor pesanan, SKU produk, video unboxing, dan foto kendala."],
+          ["Verifikasi", "Tim CS memeriksa kelengkapan kemasan asli, masa garansi, dan penyebab kerusakan teknis."],
+          ["Proses Servis", "Unit diproses untuk pengecekan, perbaikan, atau penggantian sesuai syarat & ketentuan seri produk."],
+          ["Selesai", "Produk dikirim kembali ke alamat pembeli setelah pengujian fungsi dinyatakan lolos."]
+        ],
+        termsEyebrow: "SYARAT & KETENTUAN",
+        termsTitle: "Ketentuan Klaim Garansi",
+        terms: [
+          "Wajib menyertakan video unboxing paket sejak kondisi sebelum dibuka.",
+          "Kemasan asli wajib disertakan dalam kondisi baik saat pengajuan klaim.",
+          "Kerusakan fisik akibat pemakaian, tertekuk parah, terkena cairan, atau modifikasi menghanguskan garansi.",
+          "Pengajuan klaim dan kelengkapan data pengiriman sepenuhnya menjadi tanggung jawab pembeli.",
+          "Setiap klaim berhak diproses sesuai syarat dan ketentuan resmi yang berlaku pada masing-masing seri produk."
+        ],
+        faqEyebrow: "FAQ TEKNIS",
+        faqTitle: "Pertanyaan yang Sering Diajukan",
+        faqs: [
+          ["Kabel HDMI mana yang cocok untuk PS5 / Xbox Series X (4K 120Hz)?", "Gunakan seri HDMI 8K 48Gbps (HDMI 2.1) HOWELL seperti H0403 - H0408, H0503 - H0508, H2303, H3003, atau H3303 agar fitur 4K 120Hz, VRR, dan Dynamic HDR berjalan penuh."],
+          ["Apakah kabel HDMI HOWELL mendukung eARC untuk TV dan Soundbar?", "Ya. Seluruh seri HDMI 8K (HDMI 2.1) HOWELL mendukung eARC untuk menyalurkan audio resolusi tinggi antara TV dan soundbar maupun AV receiver."],
+          ["Kapan harus memakai kabel HDMI Fiber Optic (AOC)?", "Untuk instalasi jarak panjang di atas 10 meter hingga 100 meter, gunakan HDMI Active Optical Fiber (AOC) agar sinyal tetap jernih tanpa drop. Pastikan arah colokan Source dan Display tidak terbalik."],
+          ["Bagaimana membedakan masalah ada di port perangkat atau kabel?", "Coba pindahkan kabel ke port lain atau uji di perangkat berbeda. Jika normal di perangkat lain, kendala berasal dari port atau pengaturan perangkat asal. Jika tetap bermasalah di beberapa perangkat, ajukan klaim garansi ke CS WhatsApp."],
+          ["Kapan batas jam pengiriman Instant dan Reguler?", "Operasional Senin - Jumat 08:30 - 17:30 WIB dan Sabtu 08:30 - 17:00 WIB (Minggu & libur tutup). Pengiriman Reguler maksimal 15:30 WIB, sedangkan Instant mengikuti jam tutup operasional."]
+        ],
+        ctaTitle: "Butuh Bantuan Klaim Garansi atau Cek Kompatibilitas?",
+        ctaDesc: "Tim CS HOWELL siap membantu pengecekan teknis dan proses klaim selama jam operasional resmi.",
+        btnWa: "Ajukan via WhatsApp CS",
+        btnForm: "Isi Form Hubungi Kami"
       }
     },
     en: {
@@ -211,6 +250,7 @@
         products: "Products",
         support: "Support",
         pdfCenter: "Download PDF Center",
+        warranty: "Warranty & FAQ",
         wtb: "Where to Buy",
         wtbOnline: "Online: Marketplace",
         partnership: "Partnership",
@@ -396,6 +436,44 @@
         btnProducts: "Explore Products",
         btnContact: "Contact Us",
         facts: [["Established", "2009"], ["Coverage", "B2B, B2C, B2G"], ["Catalog", "137 Products"], ["Warranty", "12 & 24 Months"]]
+      },
+      garansi: {
+        bcHome: "Home",
+        bcCur: "Warranty & FAQ",
+        eyebrow: "OFFICIAL WARRANTY",
+        title: "Warranty Claim & FAQ",
+        lead: "All official PT Howell Niaga Indonesia products are covered by a 12 & 24-month official warranty depending on the series. Here is the claim workflow, mandatory terms, and technical FAQs.",
+        facts: [["Warranty Period", "12 & 24 Months"], ["CS Hours", "Mon-Fri 08:30-17:30 | Sat 08:30-17:00"], ["Tax Invoice", "Free (B2B)"]],
+        stepsEyebrow: "CLAIM WORKFLOW",
+        stepsTitle: "4 Easy Warranty Claim Steps",
+        steps: [
+          ["Submit", "Contact CS WhatsApp with your order number, SKU, unboxing video, and photos of the issue."],
+          ["Verification", "Our CS team checks the original packaging, warranty period, and technical cause."],
+          ["Processing", "The unit is inspected, repaired, or replaced according to the series terms and conditions."],
+          ["Completed", "The product is shipped back once all function checks pass."]
+        ],
+        termsEyebrow: "TERMS & CONDITIONS",
+        termsTitle: "Warranty Claim Requirements",
+        terms: [
+          "An unboxing video recorded from before opening the package is required.",
+          "Original packaging must be included in good condition when submitting a claim.",
+          "Physical damage from misuse, severe bending, liquid contact, or modification voids the warranty.",
+          "Claim submission and complete shipping details are the buyer's responsibility.",
+          "Every claim is processed under the official terms applicable to each product series."
+        ],
+        faqEyebrow: "TECHNICAL FAQ",
+        faqTitle: "Frequently Asked Questions",
+        faqs: [
+          ["Which HDMI cable supports PS5 / Xbox Series X (4K 120Hz)?", "Choose HOWELL HDMI 8K 48Gbps (HDMI 2.1) series such as H0403 - H0408, H0503 - H0508, H2303, H3003, or H3303 for full 4K 120Hz, VRR, and Dynamic HDR."],
+          ["Do HOWELL HDMI cables support eARC for TV and Soundbar?", "Yes. All HOWELL HDMI 8K (HDMI 2.1) series support eARC for high-resolution audio transmission between TV and soundbar or AV receiver."],
+          ["When should I use an HDMI Fiber Optic (AOC) cable?", "For runs longer than 10 meters up to 100 meters, use HDMI Active Optical Fiber (AOC) to prevent signal drop. Make sure Source and Display ends are connected in the right direction."],
+          ["How can I tell if the issue is the device port or the cable?", "Test the cable on another port or device. If it works normally elsewhere, the issue is the original port or display setting. If it still fails across devices, submit a warranty claim via WhatsApp CS."],
+          ["What are the daily Instant and Regular shipping cutoffs?", "Operating hours are Mon - Fri 08:30 - 17:30 WIB and Sat 08:30 - 17:00 WIB (Sun & holidays closed). Regular shipping cutoff is 15:30 WIB, while Instant follows closing time."]
+        ],
+        ctaTitle: "Need Help with a Warranty Claim or Compatibility Check?",
+        ctaDesc: "HOWELL CS is ready to assist with technical checks and warranty claims during operating hours.",
+        btnWa: "Submit via WhatsApp CS",
+        btnForm: "Open Contact Form"
       }
     },
     zh: {
@@ -405,6 +483,7 @@
         products: "产品中心",
         support: "支持服务",
         pdfCenter: "PDF 下载中心",
+        warranty: "质保与常见问题",
         wtb: "购买渠道",
         wtbOnline: "线上: 官方旗舰店",
         partnership: "商务合作",
@@ -590,9 +669,54 @@
         btnProducts: "浏览全部产品",
         btnContact: "联系我们",
         facts: [["创立年份", "2009"], ["业务覆盖", "B2B, B2C, B2G"], ["产品目录", "137 款产品"], ["官方质保", "12 及 24 个月"]]
+      },
+      garansi: {
+        bcHome: "首页",
+        bcCur: "质保与常见问题",
+        eyebrow: "官方质保",
+        title: "质保申请与常见问题",
+        lead: "PT Howell Niaga Indonesia 全部官方产品均享 12 及 24 个月官方质保（依产品系列而定）。本页汇总申请流程、必备条款及常见技术解答。",
+        facts: [["质保期限", "12 及 24 个月"], ["客服时间", "周一至五 08:30-17:30 | 周六 08:30-17:00"], ["税务发票", "免费 (B2B)"]],
+        stepsEyebrow: "申请流程",
+        stepsTitle: "4 步轻松申请质保",
+        steps: [
+          ["提交申请", "联系 WhatsApp 客服并提供订单号、产品 SKU、开箱视频与故障照片。"],
+          ["核实检查", "客服核对原包装完整性、质保期限及故障技术原因。"],
+          ["检测处理", "根据对应产品系列条款进行检测、维修或更换。"],
+          ["寄回完成", "功能测试通过后寄回买家地址。"]
+        ],
+        termsEyebrow: "条款与条件",
+        termsTitle: "质保申请须知",
+        terms: [
+          "必须提供包裹未拆封前开始录制的完整开箱视频。",
+          "申请质保时须附带保存完好的原厂包装。",
+          "因使用不当、严重弯折、进水或自行改装造成的物理损坏不在质保范围内。",
+          "提交申请及收发信息完整性由买家自行负责。",
+          "每项质保申请均依对应产品系列的官方条款进行处理。"
+        ],
+        faqEyebrow: "技术 FAQ",
+        faqTitle: "常见问题解答",
+        faqs: [
+          ["PS5 / Xbox Series X (4K 120Hz) 应选哪款 HDMI 线？", "建议选择 HOWELL HDMI 8K 48Gbps (HDMI 2.1) 系列，如 H0403 - H0408、H0503 - H0508、H2303、H3003 或 H3303，完整支持 4K 120Hz、VRR 与 Dynamic HDR。"],
+          ["HOWELL HDMI 线支持电视与音响 eARC 吗？", "支持。所有 HOWELL HDMI 8K (HDMI 2.1) 系列均支持 eARC 高清音频回传。"],
+          ["什么时候需要使用光纤 HDMI (AOC) 线材？", "长距离布线超过 10 米至 100 米时建议使用有源光纤 HDMI (AOC) 以防信号衰减，请注意 Source 与 Display 接口方向切勿插反。"],
+          ["如何区分是设备接口问题还是线材故障？", "请尝试更换其他接口或设备测试。若在其他设备正常，则为原设备接口或分辨率设置问题；若均异常，请联系 WhatsApp 客服申请质保。"],
+          ["Instant 与普通快递的每日截单时间是几点？", "营业时间为周一至周五 08:30 - 17:30 WIB 及周六 08:30 - 17:00 WIB（周日及节假日休息）。普通快递 15:30 WIB 截单，Instant 遵循营业结束时间。"]
+        ],
+        ctaTitle: "需要质保协助或兼容性咨询？",
+        ctaDesc: "HOWELL 客服团队将在官方营业时间内为您提供技术排查与质保服务。",
+        btnWa: "通过 WhatsApp 客服申请",
+        btnForm: "填写联系表单"
       }
     }
   };
+
+  function getProductCount() {
+    if (typeof HOWELL_PRODUCTS !== "undefined" && Array.isArray(HOWELL_PRODUCTS) && HOWELL_PRODUCTS.length > 0) {
+      return HOWELL_PRODUCTS.length;
+    }
+    return 137;
+  }
 
   function getSavedLang() {
     try {
@@ -633,6 +757,7 @@
     if (triggers[0]) triggers[0].textContent = t.nav.support;
     if (triggers[1]) triggers[1].textContent = t.nav.partnership;
     setText('.nav-dropdown-menu a[href="/katalog-pdf/"]', t.nav.pdfCenter);
+    setText('.nav-dropdown-menu a[href="/garansi/"]', t.nav.warranty);
     setText('.nav-dropdown-menu a[href="/where-to-buy/"]', t.nav.wtb);
     setText('.nav-dropdown-menu a[href="/where-to-buy/online/"]', t.nav.wtbOnline);
     setText('.nav-dropdown-menu a[href="/kerja-sama/"]', t.nav.b2bTax);
@@ -707,10 +832,17 @@
     setText('#brand-story-section a[href="/produk/"]', t.sections.storyBtnProducts);
     setText('#brand-story-section a[href="/hubungi-kami/"]', t.sections.storyBtnContact);
 
+    const prodCount = getProductCount();
+    const trust2Dynamic =
+      code === "en"
+        ? `${prodCount} cable & connectivity products`
+        : code === "zh"
+          ? `${prodCount} 款专业线缆与连接配件`
+          : `${prodCount} produk kabel & konektivitas`;
     const trustItems = document.querySelectorAll("#trust-section .trust-item");
     const trustPairs = [
       [t.sections.trust1Title, t.sections.trust1Desc],
-      [t.sections.trust2Title, t.sections.trust2Desc],
+      [t.sections.trust2Title, trust2Dynamic],
       [t.sections.trust3Title, t.sections.trust3Desc],
       [t.sections.trust4Title, t.sections.trust4Desc]
     ];
@@ -747,6 +879,7 @@
     setText('#footer-contact a[href="/produk-baru/"]', t.footer.newLink);
     setText('#footer-contact a[href="/produk/"]', t.footer.allLink);
     setText('#footer-contact a[href="/katalog-pdf/"]', t.footer.pdfLink);
+    setText('#footer-contact a[href="/garansi/"]', t.nav.warranty);
     setText('#footer-contact a[href^="https://wa.me/6285771666931"]', t.footer.b2bLink);
     const consultP = document.querySelector("#footer-contact .footer-grid > div:last-child .footer-text");
     if (consultP) consultP.textContent = t.footer.consultDesc;
@@ -761,6 +894,7 @@
     setText('#mobile-nav-list a[href="/"]', t.nav.home);
     setText('#mobile-nav-list a[href="/produk/"]', t.nav.products);
     setText('#mobile-nav-list a[href="/katalog-pdf/"]', t.nav.pdfCenter);
+    setText('#mobile-nav-list a[href="/garansi/"]', t.nav.warranty);
     setText('#mobile-nav-list a[href="/where-to-buy/"]', t.nav.wtb);
     setText('#mobile-nav-list a[href="/kerja-sama/"]', t.nav.partnership);
     setText('#mobile-nav-list a[href="/hubungi-kami/"]', t.nav.contact);
@@ -817,9 +951,10 @@
       setText("#about-bc-cur", t.about.bcCur);
       setText("#about-eyebrow", t.about.eyebrow);
       if (Array.isArray(t.about.facts)) {
+        const dynFactVal = code === "en" ? `${prodCount} Products` : code === "zh" ? `${prodCount} 款产品` : `${prodCount} Produk`;
         t.about.facts.forEach((pair, idx) => {
           setText(`#about-fact-${idx + 1}-k`, pair[0]);
-          setText(`#about-fact-${idx + 1}-v`, pair[1]);
+          setText(`#about-fact-${idx + 1}-v`, idx === 2 ? dynFactVal : pair[1]);
         });
       }
       setText("#about-narrative", t.about.narrative);
@@ -846,9 +981,55 @@
       setText("#misi-item-3", t.about.m3);
       setText("#misi-item-4", t.about.m4);
       setText("#about-cta-title", t.about.ctaTitle);
-      setText("#about-cta-desc", t.about.ctaDesc);
+      const dynAboutCta =
+        code === "en"
+          ? `Explore our ${prodCount} official cable and connectivity products or contact our team for project and B2B needs.`
+          : code === "zh"
+            ? `浏览我们 ${prodCount} 款官方认证线缆与连接配件，或联系我们洽谈工程项目与 B2B 采购。`
+            : `Jelajahi ${prodCount} produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.`;
+      setText("#about-cta-desc", dynAboutCta);
       setText("#about-btn-products", t.about.btnProducts);
       setText("#about-btn-contact", t.about.btnContact);
+    }
+
+    // Warranty & FAQ standalone page (/garansi/)
+    if (t.garansi && document.getElementById("garansi-hero-section")) {
+      setText("#garansi-bc-home", t.garansi.bcHome);
+      setText("#garansi-bc-cur", t.garansi.bcCur);
+      setText("#garansi-eyebrow", t.garansi.eyebrow);
+      setText("#garansi-title", t.garansi.title);
+      setText("#garansi-lead", t.garansi.lead);
+      if (Array.isArray(t.garansi.facts)) {
+        t.garansi.facts.forEach((pair, idx) => {
+          setText(`#garansi-f${idx + 1}-k`, pair[0]);
+          setText(`#garansi-f${idx + 1}-v`, pair[1]);
+        });
+      }
+      setText("#garansi-steps-eyebrow", t.garansi.stepsEyebrow);
+      setText("#garansi-steps-title", t.garansi.stepsTitle);
+      t.garansi.steps.forEach((pair, idx) => {
+        setText(`#wstep-${idx + 1}-title`, pair[0]);
+        setText(`#wstep-${idx + 1}-desc`, pair[1]);
+      });
+      setText("#garansi-terms-eyebrow", t.garansi.termsEyebrow);
+      setText("#garansi-terms-title", t.garansi.termsTitle);
+      t.garansi.terms.forEach((txt, idx) => {
+        setText(`#wterm-${idx + 1}`, txt);
+      });
+      setText("#faq-eyebrow", t.garansi.faqEyebrow);
+      setText("#faq-title", t.garansi.faqTitle);
+      document.querySelectorAll("#faq-section .faq-item").forEach((det, idx) => {
+        const pair = t.garansi.faqs[idx];
+        if (!pair) return;
+        const sum = det.querySelector("summary");
+        const p = det.querySelector("p");
+        if (sum) sum.textContent = pair[0];
+        if (p) p.textContent = pair[1];
+      });
+      setText("#garansi-cta-title", t.garansi.ctaTitle);
+      setText("#garansi-cta-desc", t.garansi.ctaDesc);
+      setText("#garansi-btn-wa", t.garansi.btnWa);
+      setText("#garansi-btn-form", t.garansi.btnForm);
     }
 
     // Floating Bot (if already mounted)
@@ -882,6 +1063,7 @@
     if (initial !== "id") {
       setTimeout(() => applyLanguage(initial), 300);
     }
+    window.addEventListener("howell:cmsupdate", () => applyLanguage(getSavedLang()));
   }
 
   window.howellGetLang = getSavedLang;

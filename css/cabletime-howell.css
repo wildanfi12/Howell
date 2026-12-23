@@ -3890,6 +3890,96 @@ a.contact-meta-value:hover {
   }
 }
 
+/* ── Warranty & FAQ Editorial Page (/garansi/) ──────────────────────────── */
+.warranty-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  border-top: 1px solid #E5E7EB;
+  padding-top: 28px;
+}
+
+.warranty-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.faq-accordion {
+  border-top: 1px solid #E5E7EB;
+}
+
+.faq-item {
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 28px 16px 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--hw-obsidian);
+  position: relative;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 19px;
+  font-weight: 500;
+  color: #6B7280;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+  color: var(--hw-obsidian);
+}
+
+.faq-item summary:hover {
+  color: #000000;
+}
+
+.faq-item p {
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #4B5563;
+}
+
+@media (max-width: 1024px) {
+  .warranty-steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .warranty-content-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .warranty-steps-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .faq-item summary {
+    font-size: 14px;
+    padding: 14px 24px 14px 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;

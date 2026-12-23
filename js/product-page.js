@@ -148,8 +148,9 @@
     const product = matched || products[0];
     if (!product) return;
 
+    const canonicalUrl = `https://howellcable.com/produk/${encodeURIComponent(product.id)}/`;
     const canonicalEl = document.querySelector('link[rel="canonical"]');
-    if (canonicalEl) canonicalEl.href = `https://howellcable.com/produk/${encodeURIComponent(product.id)}/`;
+    if (canonicalEl) canonicalEl.href = canonicalUrl;
 
     state.product = product;
     const lengths = (product.variants && product.variants.lengths) || [];
@@ -166,7 +167,64 @@
     }
     state.gallery = ownImages.map(src => ({ src, isCover: false }));
 
-    document.title = `${product.name} | HOWELL Indonesia`;
+    const pageTitle = `${product.name} | HOWELL Indonesia`;
+    const pageDesc = String(product.summary || product.description || `${product.name} resmi PT Howell Niaga Indonesia bergaransi resmi 12 & 24 bulan.`).slice(0, 180);
+    const rawImg = ownImages[0] || "assets/banners/lan/13.png";
+    const absImg = /^https?:\/\//i.test(rawImg)
+      ? rawImg
+      : `https://howellcable.com/${encodeAssetPath(rawImg).replace(/^\/+/, "")}`;
+
+    document.title = pageTitle;
+
+    const setMetaProp = (attr, key, val) => {
+      let el = document.querySelector(`meta[${attr}="${key}"]`);
+      if (!el) {
+        el = document.createElement("meta");
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute("content", val);
+    };
+    setMetaProp("name", "description", pageDesc);
+    setMetaProp("property", "og:title", pageTitle);
+    setMetaProp("property", "og:description", pageDesc);
+    setMetaProp("property", "og:url", canonicalUrl);
+    setMetaProp("property", "og:image", absImg);
+    setMetaProp("name", "twitter:title", pageTitle);
+    setMetaProp("name", "twitter:description", pageDesc);
+    setMetaProp("name", "twitter:image", absImg);
+
+    const ldData = {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: product.name,
+      sku: product.sku || product.id,
+      image: [absImg],
+      description: String(product.description || product.summary || pageDesc),
+      brand: {
+        "@type": "Brand",
+        name: "HOWELL"
+      },
+      offers: {
+        "@type": "Offer",
+        url: canonicalUrl,
+        priceCurrency: "IDR",
+        price: Math.round(Number(product.price || 0)),
+        availability: "https://schema.org/InStock",
+        seller: {
+          "@type": "Organization",
+          name: "PT Howell Niaga Indonesia"
+        }
+      }
+    };
+    let ldEl = document.getElementById("pdp-product-ldjson");
+    if (!ldEl) {
+      ldEl = document.createElement("script");
+      ldEl.type = "application/ld+json";
+      ldEl.id = "pdp-product-ldjson";
+      document.head.appendChild(ldEl);
+    }
+    ldEl.textContent = JSON.stringify(ldData);
 
     // Breadcrumb
     const bc = document.getElementById("pdp-breadcrumb");
