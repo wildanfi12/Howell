@@ -165,7 +165,7 @@
     for (const img of extraList) {
       if (img && !ownImages.includes(img)) ownImages.push(img);
     }
-    state.gallery = ownImages.map(src => ({ src, isCover: false }));
+    state.gallery = ownImages.map((src, idx) => ({ src, isCover: idx > 0 }));
 
     const pageTitle = `${product.name} | HOWELL Indonesia`;
     const pageDesc = String(product.summary || product.description || `${product.name} resmi PT Howell Niaga Indonesia bergaransi resmi 12 & 24 bulan.`).slice(0, 180);
@@ -256,7 +256,7 @@
         ? state.gallery
             .map(
               (item, i) => `
-          <button type="button" class="pdp-thumb ${i === 0 ? "is-active" : ""}" data-thumb-idx="${i}" aria-label="Lihat gambar ${i + 1}">
+          <button type="button" class="pdp-thumb ${i === 0 ? "is-active" : ""} ${item.isCover ? "is-cover" : ""}" data-thumb-idx="${i}" aria-label="Lihat gambar ${i + 1}">
             <img src="${encodeAssetPath(item.src)}" alt="${escapeHtml(product.name)} tampilan ${i + 1}" width="78" height="78" onerror="this.src='assets/brand/howell-logo.png'">
           </button>`
             )
