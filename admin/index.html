@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="admin.css?v=20261223-prod37">
+  <link rel="stylesheet" href="admin.css?v=20261223-prod38">
 </head>
 <body>
   <!-- Layar Login -->
@@ -337,7 +337,7 @@
           </label>
           <label class="field-inline">
             <span>Zoom (<strong id="crop-zoom-val">100%</strong>)</span>
-            <input type="range" id="crop-zoom" min="100" max="200" step="1" value="100">
+            <input type="range" id="crop-zoom" min="50" max="250" step="1" value="100">
           </label>
           <label class="field-inline">
             <span>Posisi X</span>
@@ -350,6 +350,7 @@
         </div>
       </div>
       <div class="modal-foot">
+        <button type="button" id="crop-reset-btn" class="btn btn-outline">Reset Posisi</button>
         <button type="button" class="btn btn-outline" data-close-crop>Batal</button>
         <button type="button" id="crop-apply-btn" class="btn btn-primary">Terapkan & Upload</button>
       </div>
@@ -442,6 +443,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="admin.js?v=20261223-prod37"></script>
+  <script src="admin.js?v=20261223-prod38"></script>
 </body>
 </html>

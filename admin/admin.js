@@ -198,6 +198,9 @@
         const canvas = $("crop-canvas");
         canvas.width = targetW;
         canvas.height = targetH;
+        if (canvas.parentElement) {
+          canvas.parentElement.style.aspectRatio = `${targetW} / ${targetH}`;
+        }
         $("crop-modal-title").textContent =
           targetW === 1840 && targetH === 576
             ? "Crop Banner 3680×1152 (Rasio Lebar)"
@@ -244,10 +247,10 @@
     const drawW = img.width * scale;
     const drawH = img.height * scale;
 
-    const maxShiftX = Math.abs(drawW - targetW) / 2;
-    const maxShiftY = Math.abs(drawH - targetH) / 2;
-    const x = (targetW - drawW) / 2 + posX * maxShiftX;
-    const y = (targetH - drawH) / 2 + posY * maxShiftY;
+    const shiftX = drawW > targetW ? (drawW - targetW) / 2 : targetW * 0.35;
+    const shiftY = drawH > targetH ? (drawH - targetH) / 2 : targetH * 0.35;
+    const x = (targetW - drawW) / 2 + posX * shiftX;
+    const y = (targetH - drawH) / 2 + posY * shiftY;
 
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = "high";
@@ -890,7 +893,47 @@
     document.querySelectorAll("[data-close-crop]").forEach(el => el.addEventListener("click", closeCropModal));
     ["crop-mode", "crop-zoom", "crop-x", "crop-y"].forEach(id => {
       $(id).addEventListener("input", drawCropCanvas);
+      $(id).addEventListener("change", drawCropCanvas);
     });
+    const resetCropBtn = $("crop-reset-btn");
+    if (resetCropBtn) {
+      resetCropBtn.addEventListener("click", () => {
+        $("crop-zoom").value = "100";
+        $("crop-x").value = "0";
+        $("crop-y").value = "0";
+        drawCropCanvas();
+      });
+    }
+    const cropCanvas = $("crop-canvas");
+    if (cropCanvas) {
+      let dragging = false;
+      let startClientX = 0;
+      let startClientY = 0;
+      let startXVal = 0;
+      let startYVal = 0;
+      cropCanvas.addEventListener("pointerdown", e => {
+        if (!state.crop.img) return;
+        dragging = true;
+        startClientX = e.clientX;
+        startClientY = e.clientY;
+        startXVal = Number($("crop-x").value) || 0;
+        startYVal = Number($("crop-y").value) || 0;
+        cropCanvas.setPointerCapture?.(e.pointerId);
+      });
+      cropCanvas.addEventListener("pointermove", e => {
+        if (!dragging) return;
+        const rect = cropCanvas.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const dxPct = ((e.clientX - startClientX) / rect.width) * 200;
+        const dyPct = ((e.clientY - startClientY) / rect.height) * 200;
+        $("crop-x").value = String(Math.max(-100, Math.min(100, Math.round(startXVal + dxPct))));
+        $("crop-y").value = String(Math.max(-100, Math.min(100, Math.round(startYVal + dyPct))));
+        drawCropCanvas();
+      });
+      const stopDrag = () => { dragging = false; };
+      cropCanvas.addEventListener("pointerup", stopDrag);
+      cropCanvas.addEventListener("pointercancel", stopDrag);
+    }
     $("crop-apply-btn").addEventListener("click", applyCropAndUpload);
 
     // Products
