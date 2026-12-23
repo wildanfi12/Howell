@@ -719,15 +719,69 @@ window.HOWELL_SKU_STOCK = HOWELL_SKU_STOCK;
 
 
 const HOWELL_CATEGORIES = [
-  { id: "patch-cable", name: "Patch Cable & Networking", icon: "network", count: 9, desc: "Cat6/Cat8 Patch Cables, Bulk Rolls, RJ45 Connectors & Keystone Adapters" },
-  { id: "hdmi-video", name: "HDMI Cables", icon: "video", count: 38, desc: "HDMI 4K, 8K Ultra Gold, 16K, Active Optic Fiber HDMI, Micro & Mini HDMI" },
-  { id: "displayport", name: "DisplayPort 8K / 16K", icon: "monitor", count: 10, desc: "DisplayPort 8K 60Hz, DP 16K, Active Fiber Optic DP & Mini DisplayPort" },
-  { id: "dvi-vga", name: "DVI & VGA Cables", icon: "tv", count: 8, desc: "DVI-D Dual Link 24+1, DVI Optic Fiber, HDMI to DVI & Heavy-Duty VGA 3+6" },
-  { id: "audio", name: "Audio Cables", icon: "headphones", count: 11, desc: "3.5mm AUX, 2RCA, Dual 6.35mm, Mono TS Guitar, XLR Microphone & Optical Toslink" },
-  { id: "power-cable", name: "Power & PDU Cables", icon: "plug", count: 3, desc: "AC Power C5, CPU C13, Server PDU C13-C14, Heavy-Duty C19-C20 & CEE 7/7 Schuko" },
-  { id: "adapter", name: "Adapter, Switch & Splitter", icon: "cpu", count: 30, desc: "Multi-port Display Converters, Audio Splitters, Switch & Signal Converters" },
-  { id: "gadget-acc", name: "Gadget Acc", icon: "smartphone", count: 20, desc: "GaN Fast Chargers, Car Chargers, Charging Cables, TWS Earbuds & Earphones" },
-  { id: "computer-acc", name: "Computer Acc", icon: "laptop", count: 8, desc: "Multiport USB-C Hub, Gigabit Ethernet Adapter, USB OTG & Multi-Display Adapter" }
+  {
+    "id": "patch-cable",
+    "name": "Patch Cable & Networking",
+    "icon": "network",
+    "count": 16,
+    "desc": "Cat6/Cat8 Patch Cables, Bulk Rolls, RJ45 Connectors & Keystone Adapters"
+  },
+  {
+    "id": "hdmi-video",
+    "name": "HDMI Cables",
+    "icon": "video",
+    "count": 44,
+    "desc": "HDMI 4K, 8K Ultra Gold, 16K, Active Optic Fiber HDMI, Micro & Mini HDMI"
+  },
+  {
+    "id": "displayport",
+    "name": "DisplayPort 8K / 16K",
+    "icon": "monitor",
+    "count": 12,
+    "desc": "DisplayPort 8K 60Hz, DP 16K, Active Fiber Optic DP & Mini DisplayPort"
+  },
+  {
+    "id": "dvi-vga",
+    "name": "DVI & VGA Cables",
+    "icon": "tv",
+    "count": 8,
+    "desc": "DVI-D Dual Link 24+1, DVI Optic Fiber, HDMI to DVI & Heavy-Duty VGA 3+6"
+  },
+  {
+    "id": "audio",
+    "name": "Audio Cables",
+    "icon": "headphones",
+    "count": 17,
+    "desc": "3.5mm AUX, 2RCA, Dual 6.35mm, Mono TS Guitar, XLR Microphone & Optical Toslink"
+  },
+  {
+    "id": "power-cable",
+    "name": "Power & PDU Cables",
+    "icon": "plug",
+    "count": 3,
+    "desc": "AC Power C5, CPU C13, Server PDU C13-C14, Heavy-Duty C19-C20 & CEE 7/7 Schuko"
+  },
+  {
+    "id": "adapter",
+    "name": "Adapter, Switch & Splitter",
+    "icon": "cpu",
+    "count": 46,
+    "desc": "Multi-port Display Converters, Audio Splitters, Switch & Signal Converters"
+  },
+  {
+    "id": "gadget-acc",
+    "name": "Gadget Acc",
+    "icon": "smartphone",
+    "count": 26,
+    "desc": "GaN Fast Chargers, Car Chargers, Charging Cables, TWS Earbuds & Earphones"
+  },
+  {
+    "id": "computer-acc",
+    "name": "Computer Acc",
+    "icon": "laptop",
+    "count": 13,
+    "desc": "Multiport USB-C Hub, Gigabit Ethernet Adapter, USB OTG & Multi-Display Adapter"
+  }
 ];
 
 const HOWELL_PRODUCTS = [
@@ -768,7 +822,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Built for safer, zero-packet-loss network connectivity across offices, server racks, and home networks.",
-    "image": "assets/products/patch-cable/N6A02 - N6A11.png",
+    "image": "assets/products/patch-cable/N6A02 - N6A11.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat6-utp/n6a02_-_n6a11-01.webp",
       "assets/products/gallery/hw-patch-cat6-utp/n6a02_-_n6a11-02.webp",
@@ -823,7 +877,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Engineered for next-gen 40G infrastructure. Flat ribbon form factor easily slides under doors and carpets.",
-    "image": "assets/products/patch-cable/N8A02 - N8A08.png",
+    "image": "assets/products/patch-cable/N8A02 - N8A08.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-flat-yellow/n8a02_-_n8a08-01.webp",
       "assets/products/gallery/hw-patch-cat8-flat-yellow/n8a02_-_n8a08-02.webp",
@@ -862,7 +916,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-density 3-meter flat Cat8 Ethernet cable optimized for server switches.",
-    "image": "assets/products/patch-cable/N8C04.png",
+    "image": "assets/products/patch-cable/N8C04.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-flat-n8c04/n8c04-01.webp",
       "assets/products/gallery/hw-patch-cat8-flat-n8c04/n8c04-02.webp",
@@ -901,7 +955,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "3-Meter Cat8 flat network cable featuring anti-interference foil shielding.",
-    "image": "assets/products/patch-cable/N8D04.png",
+    "image": "assets/products/patch-cable/N8D04.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-flat-n8d04/n8d04-01.webp",
       "assets/products/gallery/hw-patch-cat8-flat-n8d04/n8d04-02.webp",
@@ -950,7 +1004,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Maximum noise isolation and zero crosstalk thanks to dual-layer SFTP shielding.",
-    "image": "assets/products/patch-cable/N8B03 - N8B08.png",
+    "image": "assets/products/patch-cable/N8B03 - N8B08.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-sftp-black/n8b03_-_n8b08-01.webp",
       "assets/products/gallery/hw-patch-cat8-sftp-black/n8b03_-_n8b08-02.webp",
@@ -991,7 +1045,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "305-meter bulk roll cable packaged in an easy-pull box.",
-    "image": "assets/products/patch-cable/N6101.png",
+    "image": "assets/products/patch-cable/N6101.webp",
     "gallery": [
       "assets/products/gallery/hw-roll-cat6-utp/n6101-01.webp",
       "assets/products/gallery/hw-roll-cat6-utp/n6101-02.webp",
@@ -1029,7 +1083,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Foil shielded bulk network cable preventing electromagnetic interference.",
-    "image": "assets/products/patch-cable/N6201.png",
+    "image": "assets/products/patch-cable/N6201.webp",
     "gallery": [
       "assets/products/gallery/hw-roll-cat6-ftp/n6201-01.webp",
       "assets/products/gallery/hw-roll-cat6-ftp/n6201-02.webp",
@@ -1064,7 +1118,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-grade crimp connectors guaranteeing firm latching.",
-    "image": "assets/products/patch-cable/RC01.png",
+    "image": "assets/products/patch-cable/RC01.webp",
     "gallery": [
       "assets/products/gallery/hw-conn-cat6-utp/rc01-01.webp",
       "assets/products/gallery/hw-conn-cat6-utp/rc01-02.webp",
@@ -1102,7 +1156,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Durable metal shielded RJ45 connector for interference-free terminations.",
-    "image": "assets/products/patch-cable/RC02.png",
+    "image": "assets/products/patch-cable/RC02.webp",
     "gallery": [
       "assets/products/gallery/hw-conn-cat6-ftp/rc02-01.webp",
       "assets/products/gallery/hw-conn-cat6-ftp/rc02-02.webp",
@@ -1155,7 +1209,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Universal HDMI cable for 4K Smart TVs, gaming consoles, and workstations.",
-    "image": "assets/products/hdmi-cable/H0103 - H0110.png",
+    "image": "assets/products/hdmi-cable/H0103 - H0110.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-gold-h0103/h0103_-_h0110-01.webp",
       "assets/products/gallery/hw-hdmi-4k-gold-h0103/h0103_-_h0110-02.webp",
@@ -1208,7 +1262,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Heavy-duty aluminum shell providing maximum connector durability.",
-    "image": "assets/products/hdmi-cable/H0203 - H0210.png",
+    "image": "assets/products/hdmi-cable/H0203 - H0210.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-gold-h0203/h0203_-_h0210-01.webp",
       "assets/products/gallery/hw-hdmi-4k-gold-h0203/h0203_-_h0210-02.webp",
@@ -1261,7 +1315,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Ideal for professional AV distribution and 4K projectors.",
-    "image": "assets/products/hdmi-cable/H0303 - H0310.png",
+    "image": "assets/products/hdmi-cable/H0303 - H0310.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-core-h0303/h0303_-_h0310-01.webp",
       "assets/products/gallery/hw-hdmi-4k-core-h0303/h0303_-_h0310-02.webp",
@@ -1310,7 +1364,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Designed for PS5, Xbox Series X, and OLED 8K displays.",
-    "image": "assets/products/hdmi-cable/H0403 - H0408.png",
+    "image": "assets/products/hdmi-cable/H0403 - H0408.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-gold-h0403/h0403_-_h0408-01.webp",
       "assets/products/gallery/hw-hdmi-8k-gold-h0403/h0403_-_h0408-02.webp",
@@ -1359,7 +1413,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High refresh rate 4K 120Hz / 8K 60Hz gaming connection.",
-    "image": "assets/products/hdmi-cable/H0503 - H0507.png",
+    "image": "assets/products/hdmi-cable/H0503 - H0507.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-core-h0503/h0503_-_h0508-01.webp",
       "assets/products/gallery/hw-hdmi-8k-core-h0503/h0503_-_h0508-02.webp",
@@ -1414,7 +1468,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Commercial auditorium and video wall optical HDMI link.",
-    "image": "assets/products/hdmi-cable/H0601 - H0612.png",
+    "image": "assets/products/hdmi-cable/H0601 - H0612.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-fo-8k-h0601/h0601_-_h0612-01.webp",
       "assets/products/gallery/hw-hdmi-fo-8k-h0601/h0601_-_h0612-02.webp",
@@ -1453,7 +1507,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Lightweight, highly flexible HDMI cord.",
-    "image": "assets/products/hdmi-cable/H0703.png",
+    "image": "assets/products/hdmi-cable/H0703.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-slim-h0703/h0703-01.webp",
       "assets/products/gallery/hw-hdmi-4k-slim-h0703/h0703-02.webp",
@@ -1489,7 +1543,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Ideal for flush wall-mounted displays and tight equipment racks.",
-    "image": "assets/products/hdmi-cable/H0803.png",
+    "image": "assets/products/hdmi-cable/H0803.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-90d-h0803/h0803-01.webp",
       "assets/products/gallery/hw-hdmi-4k-90d-h0803/h0803-02.webp",
@@ -1525,7 +1579,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Durable nylon exterior prevents abrasion and tangling.",
-    "image": "assets/products/hdmi-cable/H0903.png",
+    "image": "assets/products/hdmi-cable/H0903.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-braid-h0903/h0903-01.webp",
       "assets/products/gallery/hw-hdmi-4k-braid-h0903/h0903-02.webp",
@@ -1562,7 +1616,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Slides effortlessly along baseboards and under doors.",
-    "image": "assets/products/hdmi-cable/H1003.png",
+    "image": "assets/products/hdmi-cable/H1003.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-flat-h1003/h1003-01.webp",
       "assets/products/gallery/hw-hdmi-4k-flat-h1003/h1003-02.webp",
@@ -1599,7 +1653,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Engineered for harsh industrial and broadcast environments.",
-    "image": "assets/products/hdmi-cable/H1103.png",
+    "image": "assets/products/hdmi-cable/H1103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-zinc-h1103/h1103-01.webp",
       "assets/products/gallery/hw-hdmi-4k-zinc-h1103/h1103-02.webp",
@@ -1636,7 +1690,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Built tough to withstand heavy foot traffic and bending.",
-    "image": "assets/products/hdmi-cable/H1303.png",
+    "image": "assets/products/hdmi-cable/H1303.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-hd-h1303/h1303-01.webp",
       "assets/products/gallery/hw-hdmi-4k-hd-h1303/h1303-02.webp",
@@ -1673,7 +1727,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Eliminates cable clutter behind media centers.",
-    "image": "assets/products/hdmi-cable/H1401.png",
+    "image": "assets/products/hdmi-cable/H1401.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-short-h1401/h1401-01.webp",
       "assets/products/gallery/hw-hdmi-4k-short-h1401/h1401-02.webp",
@@ -1711,7 +1765,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Sleek metallic aesthetics matching modern laptops and monitors.",
-    "image": "assets/products/hdmi-cable/H1603.png",
+    "image": "assets/products/hdmi-cable/H1603.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-alu-h1603/h1603-01.webp",
       "assets/products/gallery/hw-hdmi-4k-alu-h1603/h1603-02.webp",
@@ -1748,7 +1802,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Corrosion resistant connector for coastal or humid environments.",
-    "image": "assets/products/hdmi-cable/H1703.png",
+    "image": "assets/products/hdmi-cable/H1703.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-goldpins-h1703/h1703-01.webp",
       "assets/products/gallery/hw-hdmi-4k-goldpins-h1703/h1703-02.webp",
@@ -1786,7 +1840,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Vibrant cinematic contrast for 4K OLED and QLED displays.",
-    "image": "assets/products/hdmi-cable/H1803.png",
+    "image": "assets/products/hdmi-cable/H1803.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-hdr-h1803/h1803-01.webp",
       "assets/products/gallery/hw-hdmi-4k-hdr-h1803/h1803-02.webp",
@@ -1824,7 +1878,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Easy to store in laptop sleeves for business trips.",
-    "image": "assets/products/hdmi-cable/H2001.png",
+    "image": "assets/products/hdmi-cable/H2001.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-port-h2001/h2001-01.webp",
       "assets/products/gallery/hw-hdmi-4k-port-h2001/h2001-02.webp",
@@ -1861,7 +1915,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Low jitter digital audio/video transmission for streaming rigs.",
-    "image": "assets/products/hdmi-cable/H2103.png",
+    "image": "assets/products/hdmi-cable/H2103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-studio-h2103/h2103-01.webp",
       "assets/products/gallery/hw-hdmi-4k-studio-h2103/h2103-02.webp",
@@ -1899,7 +1953,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Tear-free gaming experience for PlayStation 5 and RTX 40 series.",
-    "image": "assets/products/hdmi-cable/H2303.png",
+    "image": "assets/products/hdmi-cable/H2303.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-pro-h2303/h2303-01.webp",
       "assets/products/gallery/hw-hdmi-8k-pro-h2303/h2303-02.webp",
@@ -1937,7 +1991,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Premium look and feel with industrial-level bend protection.",
-    "image": "assets/products/hdmi-cable/H2403.png",
+    "image": "assets/products/hdmi-cable/H2403.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-braid-h2403/h2403-01.webp",
       "assets/products/gallery/hw-hdmi-8k-braid-h2403/h2403-02.webp",
@@ -1975,7 +2029,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Unmatched flexibility for compact camera monitors and gimbal rigs.",
-    "image": "assets/products/hdmi-cable/H2503.png",
+    "image": "assets/products/hdmi-cable/H2503.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-slim-h2503/h2503-01.webp",
       "assets/products/gallery/hw-hdmi-8k-slim-h2503/h2503-02.webp",
@@ -2013,7 +2067,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Pristine audio return channel for high-end home theater soundbars.",
-    "image": "assets/products/hdmi-cable/H2603.png",
+    "image": "assets/products/hdmi-cable/H2603.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-earc-h2603/h2603-01.webp",
       "assets/products/gallery/hw-hdmi-8k-earc-h2603/h2603-02.webp",
@@ -2050,7 +2104,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Zero signal dropout in high electromagnetic environments.",
-    "image": "assets/products/hdmi-cable/H2703.png",
+    "image": "assets/products/hdmi-cable/H2703.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-multi-h2703/h2703-01.webp",
       "assets/products/gallery/hw-hdmi-4k-multi-h2703/h2703-02.webp",
@@ -2088,7 +2142,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-end automotive inspired styling for executive desks.",
-    "image": "assets/products/hdmi-cable/H2803.png",
+    "image": "assets/products/hdmi-cable/H2803.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-carbon-h2803/h2803-01.webp",
       "assets/products/gallery/hw-hdmi-4k-carbon-h2803/h2803-02.webp",
@@ -2126,7 +2180,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Smooth, kink-free flexibility for clean desktop setups.",
-    "image": "assets/products/hdmi-cable/H2903.png",
+    "image": "assets/products/hdmi-cable/H2903.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-cotton-h2903/h2903-01.webp",
       "assets/products/gallery/hw-hdmi-4k-cotton-h2903/h2903-02.webp",
@@ -2164,7 +2218,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Ultra responsive gameplay with minimum display lag.",
-    "image": "assets/products/hdmi-cable/H3003.png",
+    "image": "assets/products/hdmi-cable/H3003.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-game-h3003/h3003-01.webp",
       "assets/products/gallery/hw-hdmi-8k-game-h3003/h3003-02.webp",
@@ -2202,7 +2256,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Tough exterior that coils smoothly every single time.",
-    "image": "assets/products/hdmi-cable/H3103.png",
+    "image": "assets/products/hdmi-cable/H3103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-tangle-h3103/h3103-01.webp",
       "assets/products/gallery/hw-hdmi-4k-tangle-h3103/h3103-02.webp",
@@ -2239,7 +2293,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Accurate color rendering for graphic design and video editing.",
-    "image": "assets/products/hdmi-cable/H3203.png",
+    "image": "assets/products/hdmi-cable/H3203.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-pro-h3203/h3203-01.webp",
       "assets/products/gallery/hw-hdmi-4k-pro-h3203/h3203-02.webp",
@@ -2278,7 +2332,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Ready for high-end cinema projectors and master monitors.",
-    "image": "assets/products/hdmi-cable/H3303.png",
+    "image": "assets/products/hdmi-cable/H3303.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-bw-h3303/h3303-01.webp",
       "assets/products/gallery/hw-hdmi-8k-bw-h3303/h3303-02.webp",
@@ -2316,7 +2370,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Flagship audiovisual cable for luxury home theater installations.",
-    "image": "assets/products/hdmi-cable/H3403.png",
+    "image": "assets/products/hdmi-cable/H3403.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-lux-h3403/h3403-01.webp",
       "assets/products/gallery/hw-hdmi-8k-lux-h3403/h3403-02.webp",
@@ -2354,7 +2408,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Safe for in-wall routing inside conference rooms and offices.",
-    "image": "assets/products/hdmi-cable/H3503.png",
+    "image": "assets/products/hdmi-cable/H3503.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-comm-h3503/h3503-01.webp",
       "assets/products/gallery/hw-hdmi-4k-comm-h3503/h3503-02.webp",
@@ -2392,7 +2446,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Direct plug and play connection with no drivers needed.",
-    "image": "assets/products/hdmi-cable/CH0101.png",
+    "image": "assets/products/hdmi-cable/CH0101.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-typec-ch0101/ch0101-01.webp",
       "assets/products/gallery/hw-hdmi-typec-ch0101/ch0101-02.webp",
@@ -2430,7 +2484,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Essential pocket dongle for modern ultrabooks and MacBooks.",
-    "image": "assets/products/hdmi-cable/CH0201.png",
+    "image": "assets/products/hdmi-cable/CH0201.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-typec-ch0201/ch0201-01.webp",
       "assets/products/gallery/hw-hdmi-typec-ch0201/ch0201-02.webp",
@@ -2468,7 +2522,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Seamless mirror and extend modes for dual-screen productivity.",
-    "image": "assets/products/hdmi-cable/CH0301.png",
+    "image": "assets/products/hdmi-cable/CH0301.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-typec-ch0301/ch0301-01.webp",
       "assets/products/gallery/hw-hdmi-typec-ch0301/ch0301-02.webp",
@@ -2506,7 +2560,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Connect GPU DisplayPort output directly to 4K HDMI TV.",
-    "image": "assets/products/hdmi-cable/DH0103.png",
+    "image": "assets/products/hdmi-cable/DH0103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-dp-dh0103/dh0103-01.webp",
       "assets/products/gallery/hw-hdmi-dp-dh0103/dh0103-02.webp",
@@ -2542,7 +2596,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Connect Surface Pro or older MacBooks to external HDMI displays.",
-    "image": "assets/products/hdmi-cable/DH0203.png",
+    "image": "assets/products/hdmi-cable/DH0203.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-minidp-dh0203/dh0203-01.webp",
       "assets/products/gallery/hw-hdmi-minidp-dh0203/dh0203-02.webp",
@@ -2578,7 +2632,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Easily adapts existing HDMI cables to graphics card DP ports.",
-    "image": "assets/products/hdmi-cable/DH0301.png",
+    "image": "assets/products/hdmi-cable/DH0301.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-dp-dh0301/dh0301-01.webp",
       "assets/products/gallery/hw-hdmi-dp-dh0301/dh0301-02.webp",
@@ -2614,7 +2668,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Essential link for camera field monitors and capture devices.",
-    "image": "assets/products/hdmi-cable/MH0301.png",
+    "image": "assets/products/hdmi-cable/MH0301.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-mini-mh0301/mh0301-01.webp",
       "assets/products/gallery/hw-hdmi-mini-mh0301/mh0301-02.webp",
@@ -2651,7 +2705,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Instantly expand your workstation to a dual-screen productivity setup.",
-    "image": "assets/products/hdmi-cable/USB0206.png",
+    "image": "assets/products/hdmi-cable/USB0206.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-usb-usb0206/usb0206-01.webp",
       "assets/products/gallery/hw-hdmi-usb-usb0206/usb0206-02.webp",
@@ -2688,7 +2742,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Pro-audio studio connection for microphones and mixers.",
-    "image": "assets/products/audio-cable/AU0103.png",
+    "image": "assets/products/audio-cable/AU0103.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0103/au0103-01.webp",
       "assets/products/gallery/hw-audio-au0103/au0103-02.webp",
@@ -2724,7 +2778,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Stage-ready audio interconnect cable.",
-    "image": "assets/products/audio-cable/AU0203.png",
+    "image": "assets/products/audio-cable/AU0203.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0203/au0203-01.webp",
       "assets/products/gallery/hw-audio-au0203/au0203-02.webp",
@@ -2759,7 +2813,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Connect smartphones or laptops to amplifiers and audio interfaces.",
-    "image": "assets/products/audio-cable/AU0303.png",
+    "image": "assets/products/audio-cable/AU0303.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0303/au0303-01.webp",
       "assets/products/gallery/hw-audio-au0303/au0303-02.webp",
@@ -2794,7 +2848,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Electric guitar and synthesizer audio cable.",
-    "image": "assets/products/audio-cable/AU0403.png",
+    "image": "assets/products/audio-cable/AU0403.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0403/au0403-01.webp",
       "assets/products/gallery/hw-audio-au0403/au0403-02.webp",
@@ -2830,7 +2884,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Crisp analog audio delivery with low crosstalk.",
-    "image": "assets/products/audio-cable/AU0503.png",
+    "image": "assets/products/audio-cable/AU0503.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0503/au0503-01.webp",
       "assets/products/gallery/hw-audio-au0503/au0503-02.webp",
@@ -2865,7 +2919,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Ideal for car stereos, headphones, and portable Bluetooth speakers.",
-    "image": "assets/products/audio-cable/AU0603.png",
+    "image": "assets/products/audio-cable/AU0603.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0603/au0603-01.webp",
       "assets/products/gallery/hw-audio-au0603/au0603-02.webp",
@@ -2901,7 +2955,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Audiophile grade low-capacitance cable for warm analog sound.",
-    "image": "assets/products/audio-cable/AU0703.png",
+    "image": "assets/products/audio-cable/AU0703.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0703/au0703-01.webp",
       "assets/products/gallery/hw-audio-au0703/au0703-02.webp",
@@ -2937,7 +2991,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Zero ground loop electrical hum thanks to optical isolation.",
-    "image": "assets/products/audio-cable/AU0803.png",
+    "image": "assets/products/audio-cable/AU0803.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0803/au0803-01.webp",
       "assets/products/gallery/hw-audio-au0803/au0803-02.webp",
@@ -2973,7 +3027,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Noise-free signal for condenser microphones and audio consoles.",
-    "image": "assets/products/audio-cable/AU0903.png",
+    "image": "assets/products/audio-cable/AU0903.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0903/au0903-01.webp",
       "assets/products/gallery/hw-audio-au0903/au0903-02.webp",
@@ -3008,7 +3062,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Convenient extra reach without audio fidelity degradation.",
-    "image": "assets/products/audio-cable/AU1003.png",
+    "image": "assets/products/audio-cable/AU1003.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au1003/au1003-01.webp",
       "assets/products/gallery/hw-audio-au1003/au1003-02.webp",
@@ -3047,7 +3101,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compact Y-splitter for flights and shared listening sessions.",
-    "image": "assets/products/audio-cable/AU1103.png",
+    "image": "assets/products/audio-cable/AU1103.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au1103/au1103-01.webp",
       "assets/products/gallery/hw-audio-au1103/au1103-02.webp",
@@ -3087,7 +3141,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Smart chip prevents over-voltage damage to your phone battery.",
-    "image": "assets/products/acc-ponsel/AC01.png",
+    "image": "assets/products/acc-ponsel/AC01.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac01/ac01-01.webp",
       "assets/products/gallery/hw-acc-ac01/ac01-02.webp",
@@ -3123,7 +3177,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compatible with Samsung, Xiaomi, and other Type-C smartphones.",
-    "image": "assets/products/acc-ponsel/AC02.png",
+    "image": "assets/products/acc-ponsel/AC02.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac02/ac02-01.webp",
       "assets/products/gallery/hw-acc-ac02/ac02-02.webp",
@@ -3159,7 +3213,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Built with pure copper wires for efficient charging.",
-    "image": "assets/products/acc-ponsel/AC03.png",
+    "image": "assets/products/acc-ponsel/AC03.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac03/ac03-01.webp",
       "assets/products/gallery/hw-acc-ac03/ac03-02.webp",
@@ -3195,7 +3249,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "The ultimate travel cable for family trips and road trips.",
-    "image": "assets/products/acc-ponsel/AC04.png",
+    "image": "assets/products/acc-ponsel/AC04.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac04/ac04-01.webp",
       "assets/products/gallery/hw-acc-ac04/ac04-02.webp",
@@ -3231,7 +3285,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Charges iPhone from 0 to 50% in approximately 30 minutes.",
-    "image": "assets/products/acc-ponsel/AC05.png",
+    "image": "assets/products/acc-ponsel/AC05.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac05/ac05-01.webp",
       "assets/products/gallery/hw-acc-ac05/ac05-02.webp",
@@ -3276,7 +3330,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Heavy-duty aluminum alloy body with soft blue LED power ring.",
-    "image": "assets/products/acc-ponsel/CC01.png",
+    "image": "assets/products/acc-ponsel/CC01.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-cc01/cc01-01.webp",
       "assets/products/gallery/hw-acc-cc01/cc01-02.webp",
@@ -3311,7 +3365,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Multi-protection circuit against overheating and short-circuits.",
-    "image": "assets/products/acc-ponsel/CC02.png",
+    "image": "assets/products/acc-ponsel/CC02.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-cc02/cc02-01.webp",
       "assets/products/gallery/hw-acc-cc02/cc02-02.webp",
@@ -3345,7 +3399,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-efficiency Gallium Nitride III power delivery wall adapter.",
-    "image": "assets/products/acc-ponsel/HW-C01.png",
+    "image": "assets/products/acc-ponsel/HW-C01.webp",
     "gallery": [
       "assets/products/gallery/hw-charger-gan-65w/hw-c01-01.webp",
       "assets/products/gallery/hw-charger-gan-65w/hw-c01-02.webp",
@@ -3380,7 +3434,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compact fast charger for latest iPhone and Samsung devices.",
-    "image": "assets/products/acc-ponsel/HW-C02A.png",
+    "image": "assets/products/acc-ponsel/HW-C02A.webp",
     "gallery": [
       "assets/products/gallery/hw-charger-pd-30w/hw-c02a-01.webp",
       "assets/products/gallery/hw-charger-pd-30w/hw-c02a-02.webp",
@@ -3416,7 +3470,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Charges MacBook Pro, Dell XPS, and iPads at top speeds.",
-    "image": "assets/products/acc-ponsel/HW-C03.png",
+    "image": "assets/products/acc-ponsel/HW-C03.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-hwc03/hw-c03-01.webp",
       "assets/products/gallery/hw-acc-hwc03/hw-c03-02.webp",
@@ -3450,7 +3504,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Fast charging for iPad Pro, Nintendo Switch, and USB-C phones.",
-    "image": "assets/products/acc-ponsel/HW-C03A.png",
+    "image": "assets/products/acc-ponsel/HW-C03A.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-hwc03a/hw-c03a-01.webp",
       "assets/products/gallery/hw-acc-hwc03a/hw-c03a-02.webp",
@@ -3484,7 +3538,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Strong magnetic alignment with sleek brushed aluminum body.",
-    "image": "assets/products/acc-ponsel/HW-C04.png",
+    "image": "assets/products/acc-ponsel/HW-C04.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-hwc04/hw-c04-01.webp",
       "assets/products/gallery/hw-acc-hwc04/hw-c04-02.webp",
@@ -3522,7 +3576,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Reliable power cable with molded plug stress relief.",
-    "image": "assets/products/cable-power/POW-101 - POW-102.png",
+    "image": "assets/products/cable-power/POW-101 - POW-102.webp",
     "gallery": [
       "assets/products/gallery/hw-power-cpu-c13-15m/pow-101_-_pow-102-01.webp",
       "assets/products/gallery/hw-power-cpu-c13-15m/pow-101_-_pow-102-02.webp",
@@ -3560,7 +3614,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Universal laptop charger power cord.",
-    "image": "assets/products/cable-power/POW-201 - POW-202.png",
+    "image": "assets/products/cable-power/POW-201 - POW-202.webp",
     "gallery": [
       "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-01.webp",
       "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-02.webp",
@@ -3599,7 +3653,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Industrial server rack PDU jumper for data centers and UPS connections.",
-    "image": "assets/products/cable-power/POW-301 - POW-302.png",
+    "image": "assets/products/cable-power/POW-301 - POW-302.webp",
     "gallery": [
       "assets/products/gallery/hw-power-server-c14-c13/pow-301_-_pow-302-01.webp",
       "assets/products/gallery/hw-power-server-c14-c13/pow-301_-_pow-302-02.webp",
@@ -3637,7 +3691,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Studio acoustics and immersive noise isolation TWS.",
-    "image": "assets/products/earphone/HW01.png",
+    "image": "assets/products/earphone/HW01.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw01/hw01-01.webp"
     ]
@@ -3669,7 +3723,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Zero audio lag mobile gaming TWS.",
-    "image": "assets/products/earphone/HW02-B.png",
+    "image": "assets/products/earphone/HW02-B.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw02b/hw02-b-01.webp",
       "assets/products/gallery/hw-tws-hw02b/hw02-b-02.webp",
@@ -3706,7 +3760,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Crisp acoustic soundstage with powerful dynamic bass punch.",
-    "image": "assets/products/earphone/HW02-W.png",
+    "image": "assets/products/earphone/HW02-W.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw02w/hw02-w-01.webp",
       "assets/products/gallery/hw-tws-hw02w/hw02-w-02.webp",
@@ -3744,7 +3798,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Clean voice calls and uncolored audiophile music listening.",
-    "image": "assets/products/earphone/HW03-W & HW03-B.png",
+    "image": "assets/products/earphone/HW03-W & HW03-B.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw03/hw03-w_hw03-b-01.webp",
       "assets/products/gallery/hw-tws-hw03/hw03-w_hw03-b-02.webp",
@@ -3779,7 +3833,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Plug and play digital earphones for Samsung, iPad, and Xiaomi.",
-    "image": "assets/products/earphone/HW04.png",
+    "image": "assets/products/earphone/HW04.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw04/hw04-01.webp",
       "assets/products/gallery/hw-tws-hw04/hw04-02.webp",
@@ -3814,7 +3868,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Direct Lightning earphones with clear call microphone.",
-    "image": "assets/products/earphone/HW05.png",
+    "image": "assets/products/earphone/HW05.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw05/hw05-01.webp",
       "assets/products/gallery/hw-tws-hw05/hw05-02.webp",
@@ -3849,7 +3903,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Secure fit magnetic earbuds that won't fall out during vigorous exercise.",
-    "image": "assets/products/earphone/HW06.png",
+    "image": "assets/products/earphone/HW06.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw06/hw06-01.webp",
       "assets/products/gallery/hw-tws-hw06/hw06-02.webp",
@@ -3884,7 +3938,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Filters out background street and office noise during phone calls.",
-    "image": "assets/products/earphone/HW07.png",
+    "image": "assets/products/earphone/HW07.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw07/hw07-01.webp",
       "assets/products/gallery/hw-tws-hw07/hw07-02.webp",
@@ -3922,7 +3976,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Prevents severe bending and damage to HDMI cables on wall installations.",
-    "image": "assets/products/adapter/ADP001.png",
+    "image": "assets/products/adapter/ADP001.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-001/adp001-01.webp",
       "assets/products/gallery/hw-adp-001/adp001-02.webp",
@@ -3963,7 +4017,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Versatile adapter selection covering HDMI, DVI, VGA, and DisplayPort requirements.",
-    "image": "assets/products/adapter/ADP002 - ADP013.png"
+    "image": "assets/products/adapter/ADP002 - ADP013.webp"
   },
   {
     "id": "hw-adp-002",
@@ -3992,7 +4046,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Sturdy female-to-female barrel connector with gold-plated pins.",
-    "image": "assets/products/adapter/ADP002.png",
+    "image": "assets/products/adapter/ADP002.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-002/adp002-01.webp",
       "assets/products/gallery/hw-adp-002/adp002-02.webp",
@@ -4032,7 +4086,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Essential adapter for tablets, camcorders, and graphics cards.",
-    "image": "assets/products/adapter/ADP003.png",
+    "image": "assets/products/adapter/ADP003.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-003/adp003-01.webp",
       "assets/products/gallery/hw-adp-003/adp003-02.webp",
@@ -4073,7 +4127,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compatible with action cameras, Raspberry Pi 4, and ultrabooks.",
-    "image": "assets/products/adapter/ADP004.png",
+    "image": "assets/products/adapter/ADP004.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-004/adp004-01.webp",
       "assets/products/gallery/hw-adp-004/adp004-02.webp",
@@ -4114,7 +4168,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Thumb screws secure firm connection to computer graphics ports.",
-    "image": "assets/products/adapter/ADP005.png",
+    "image": "assets/products/adapter/ADP005.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-005/adp005-01.webp",
       "assets/products/gallery/hw-adp-005/adp005-02.webp",
@@ -4160,7 +4214,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Gold-plated pins ensure clean digital signal transmission.",
-    "image": "assets/products/adapter/ADP006.png",
+    "image": "assets/products/adapter/ADP006.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-006/adp006-01.webp",
       "assets/products/gallery/hw-adp-006/adp006-02.webp",
@@ -4206,7 +4260,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Molded housing with secure finger thumb screws.",
-    "image": "assets/products/adapter/ADP007.png",
+    "image": "assets/products/adapter/ADP007.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-007/adp007-01.webp",
       "assets/products/gallery/hw-adp-007/adp007-02.webp",
@@ -4242,7 +4296,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Converts DVI-I port on PC to standard 15-pin VGA monitor.",
-    "image": "assets/products/adapter/ADP008.png",
+    "image": "assets/products/adapter/ADP008.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-008/adp008-01.webp",
       "assets/products/gallery/hw-adp-008/adp008-02.webp",
@@ -4281,7 +4335,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Latch button prevents accidental disconnection from GPU port.",
-    "image": "assets/products/adapter/ADP009.png",
+    "image": "assets/products/adapter/ADP009.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-009/adp009-01.webp",
       "assets/products/gallery/hw-adp-009/adp009-02.webp",
@@ -4323,7 +4377,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compact dongle for connecting MacBooks to meeting room displays.",
-    "image": "assets/products/adapter/ADP010.png",
+    "image": "assets/products/adapter/ADP010.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-010/adp010-01.webp",
       "assets/products/gallery/hw-adp-010/adp010-02.webp",
@@ -4365,7 +4419,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Active digital conversion delivers crisp 1080P analog video.",
-    "image": "assets/products/adapter/ADP011.png",
+    "image": "assets/products/adapter/ADP011.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-011/adp011-01.webp",
       "assets/products/gallery/hw-adp-011/adp011-02.webp",
@@ -4409,7 +4463,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Reliable classroom and office presentation companion.",
-    "image": "assets/products/adapter/ADP012.png",
+    "image": "assets/products/adapter/ADP012.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-012/adp012-01.webp",
       "assets/products/gallery/hw-adp-012/adp012-02.webp",
@@ -4453,7 +4507,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Direct digital video connection with locking DP latch.",
-    "image": "assets/products/adapter/ADP013.png",
+    "image": "assets/products/adapter/ADP013.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-013/adp013-01.webp",
       "assets/products/gallery/hw-adp-013/adp013-02.webp",
@@ -4493,7 +4547,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compact metal casing resistant to scratches and overheating.",
-    "image": "assets/products/adapter/ADP014.png",
+    "image": "assets/products/adapter/ADP014.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-014/adp014-01.webp",
       "assets/products/gallery/hw-adp-014/adp014-02.webp",
@@ -4533,7 +4587,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Instant OTG support for tablets and smartphones.",
-    "image": "assets/products/adapter/ADP015.png",
+    "image": "assets/products/adapter/ADP015.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-015/adp015-01.webp",
       "assets/products/gallery/hw-adp-015/adp015-02.webp",
@@ -4573,7 +4627,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compact plug converter with 56kÎ© pull-up safety resistor.",
-    "image": "assets/products/adapter/ADP016.png",
+    "image": "assets/products/adapter/ADP016.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-016/adp016-01.webp",
       "assets/products/gallery/hw-adp-016/adp016-02.webp",
@@ -4612,7 +4666,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Keep one Type-C charger for all your devices.",
-    "image": "assets/products/adapter/ADP017.png",
+    "image": "assets/products/adapter/ADP017.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-017/adp017-01.webp",
       "assets/products/gallery/hw-adp-017/adp017-02.webp",
@@ -4654,7 +4708,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Ideal for tight wall mounts and behind PC cases.",
-    "image": "assets/products/adapter/ADP018.png",
+    "image": "assets/products/adapter/ADP018.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-018/adp018-01.webp",
       "assets/products/gallery/hw-adp-018/adp018-02.webp",
@@ -4695,7 +4749,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-speed USB extension coupler with gold-plated pins.",
-    "image": "assets/products/adapter/ADP019.png",
+    "image": "assets/products/adapter/ADP019.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-019/adp019-01.webp",
       "assets/products/gallery/hw-adp-019/adp019-02.webp",
@@ -4734,7 +4788,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Solid brass construction with knurled grip pattern.",
-    "image": "assets/products/adapter/ADP020.png",
+    "image": "assets/products/adapter/ADP020.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-020/adp020-01.webp",
       "assets/products/gallery/hw-adp-020/adp020-02.webp",
@@ -4774,7 +4828,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Audiophile grade connection for electric instruments and mixers.",
-    "image": "assets/products/adapter/ADP021.png",
+    "image": "assets/products/adapter/ADP021.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-021/adp021-01.webp",
       "assets/products/gallery/hw-adp-021/adp021-02.webp",
@@ -4814,7 +4868,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Connect mobile devices to vintage stereo receivers.",
-    "image": "assets/products/adapter/ADP022.png",
+    "image": "assets/products/adapter/ADP022.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-022/adp022-01.webp",
       "assets/products/gallery/hw-adp-022/adp022-02.webp",
@@ -4857,7 +4911,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Simple audio routing for soundcards and powered speakers.",
-    "image": "assets/products/adapter/ADP023.png",
+    "image": "assets/products/adapter/ADP023.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-023/adp023-01.webp",
       "assets/products/gallery/hw-adp-023/adp023-02.webp",
@@ -4900,7 +4954,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compact barrel joiner for subwoofer or composite video cables.",
-    "image": "assets/products/adapter/ADP024.png",
+    "image": "assets/products/adapter/ADP024.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-024/adp024-01.webp",
       "assets/products/gallery/hw-adp-024/adp024-02.webp",
@@ -4941,7 +4995,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Lossless S/PDIF digital fiber optic conversion.",
-    "image": "assets/products/adapter/ADP025.png",
+    "image": "assets/products/adapter/ADP025.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-025/adp025-01.webp",
       "assets/products/gallery/hw-adp-025/adp025-02.webp",
@@ -4982,7 +5036,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Precision alignment sleeve protects the fiber optic lens.",
-    "image": "assets/products/adapter/ADP026.png",
+    "image": "assets/products/adapter/ADP026.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-026/adp026-01.webp",
       "assets/products/gallery/hw-adp-026/adp026-02.webp",
@@ -5022,7 +5076,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Prevents bending fatigue on headphone wires plugged into phones.",
-    "image": "assets/products/adapter/ADP027.png",
+    "image": "assets/products/adapter/ADP027.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-027/adp027-01.webp",
       "assets/products/gallery/hw-adp-027/adp027-02.webp",
@@ -5061,7 +5115,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Compatible with iPad, Samsung Galaxy, and Pixel devices.",
-    "image": "assets/products/adapter/ADP028.png",
+    "image": "assets/products/adapter/ADP028.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-028/adp028-01.webp",
       "assets/products/gallery/hw-adp-028/adp028-02.webp",
@@ -5099,7 +5153,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High fidelity audio conversion with inline volume control support.",
-    "image": "assets/products/adapter/ADP029.png",
+    "image": "assets/products/adapter/ADP029.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-029/adp029-01.webp",
       "assets/products/gallery/hw-adp-029/adp029-02.webp",
@@ -5139,7 +5193,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Gold-plated 8P8C contacts ensure reliable network handoff.",
-    "image": "assets/products/adapter/ADP030.png",
+    "image": "assets/products/adapter/ADP030.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-030/adp030-01.webp",
       "assets/products/gallery/hw-adp-030/adp030-02.webp",
@@ -5178,7 +5232,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Convenient hardware network splitter.",
-    "image": "assets/products/adapter/ADP031.png",
+    "image": "assets/products/adapter/ADP031.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-031/adp031-01.webp",
       "assets/products/gallery/hw-adp-031/adp031-02.webp",
@@ -5218,7 +5272,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-speed wired network connection for ultrabooks without LAN ports.",
-    "image": "assets/products/adapter/ADP032.png",
+    "image": "assets/products/adapter/ADP032.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-032/adp032-01.webp",
       "assets/products/gallery/hw-adp-032/adp032-02.webp",
@@ -5258,7 +5312,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Low latency gaming and video conference network connectivity.",
-    "image": "assets/products/adapter/ADP033.png",
+    "image": "assets/products/adapter/ADP033.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-033/adp033-01.webp",
       "assets/products/gallery/hw-adp-033/adp033-02.webp",
@@ -5297,7 +5351,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Breathes new life into older PCs by connecting them to modern HDMI TVs.",
-    "image": "assets/products/adapter/ADP035.png",
+    "image": "assets/products/adapter/ADP035.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-035/adp035-01.webp",
       "assets/products/gallery/hw-adp-035/adp035-02.webp",
@@ -5338,7 +5392,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Essential meeting room dongle for business presentations.",
-    "image": "assets/products/adapter/ADP037.png",
+    "image": "assets/products/adapter/ADP037.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-037/adp037-01.webp",
       "assets/products/gallery/hw-adp-037/adp037-02.webp",
@@ -5376,7 +5430,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "One USB-C port unlocks complete workstation connectivity.",
-    "image": "assets/products/adapter/ADP038.png",
+    "image": "assets/products/adapter/ADP038.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-038/adp038-01.webp",
       "assets/products/gallery/hw-adp-038/adp038-02.webp",
@@ -5415,7 +5469,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "G-Sync and FreeSync gaming monitor link.",
-    "image": "assets/products/dp-cable/DP0203.png",
+    "image": "assets/products/dp-cable/DP0203.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-8k-dp0203/dp0203-01.webp",
       "assets/products/gallery/hw-dp-8k-dp0203/dp0203-02.webp",
@@ -5452,7 +5506,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Professional workstation and multi-monitor optical DP link.",
-    "image": "assets/products/dp-cable/DP0303.png",
+    "image": "assets/products/dp-cable/DP0303.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-fo-8k-dp0303/dp0303-01.webp",
       "assets/products/gallery/hw-dp-fo-8k-dp0303/dp0303-02.webp",
@@ -5490,7 +5544,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Extreme bandwidth for VR headsets and high-end visual design monitors.",
-    "image": "assets/products/dp-cable/DP0403.png",
+    "image": "assets/products/dp-cable/DP0403.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-16k-dp0403/dp0403-01.webp",
       "assets/products/gallery/hw-dp-16k-dp0403/dp0403-02.webp",
@@ -5528,7 +5582,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Abrasion resistant braided jacket protects against pet chews and friction.",
-    "image": "assets/products/dp-cable/DP0503.png",
+    "image": "assets/products/dp-cable/DP0503.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-braid-dp0503/dp0503-01.webp",
       "assets/products/gallery/hw-dp-braid-dp0503/dp0503-02.webp",
@@ -5566,7 +5620,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Flawless gaming connection from Surface or ThinkPad to gaming screen.",
-    "image": "assets/products/dp-cable/DP0703.png",
+    "image": "assets/products/dp-cable/DP0703.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-minidp-dp0703/dp0703-01.webp",
       "assets/products/gallery/hw-dp-minidp-dp0703/dp0703-02.webp",
@@ -5604,7 +5658,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Smooth 4K 60Hz output without needing separate adapters.",
-    "image": "assets/products/dp-cable/DP0803.png",
+    "image": "assets/products/dp-cable/DP0803.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-hdmi-dp0803/dp0803-01.webp",
       "assets/products/gallery/hw-dp-hdmi-dp0803/dp0803-02.webp",
@@ -5643,7 +5697,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Direct PC to DVI monitor interconnect.",
-    "image": "assets/products/dp-cable/DP0903.png",
+    "image": "assets/products/dp-cable/DP0903.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-dvi-dp0903/dp0903-01.webp",
       "assets/products/gallery/hw-dp-dvi-dp0903/dp0903-02.webp",
@@ -5681,7 +5735,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Zero latency and electromagnetic immunity across 15 meters.",
-    "image": "assets/products/dp-cable/DP1006.png",
+    "image": "assets/products/dp-cable/DP1006.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-optic-dp1006/dp1006-01.webp",
       "assets/products/gallery/hw-dp-optic-dp1006/dp1006-02.webp",
@@ -5719,7 +5773,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Simple plug-and-play direct connection.",
-    "image": "assets/products/dp-cable/DP1203.png",
+    "image": "assets/products/dp-cable/DP1203.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-minihdmi-dp1203/dp1203-01.webp",
       "assets/products/gallery/hw-dp-minihdmi-dp1203/dp1203-02.webp",
@@ -5755,7 +5809,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Smooth frame pacing for competitive esports tournament play.",
-    "image": "assets/products/dp-cable/DP1303.png",
+    "image": "assets/products/dp-cable/DP1303.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-240hz-dp1303/dp1303-01.webp",
       "assets/products/gallery/hw-dp-240hz-dp1303/dp1303-02.webp",
@@ -5792,7 +5846,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Zero signal degradation optical DVI extension link.",
-    "image": "assets/products/dvi-cable/DVI0103.png",
+    "image": "assets/products/dvi-cable/DVI0103.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-fo-20m/dvi0103-01.webp",
       "assets/products/gallery/hw-dvi-fo-20m/dvi0103-02.webp",
@@ -5828,7 +5882,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Stable DVI monitor connection for desktop PCs.",
-    "image": "assets/products/dvi-cable/DVI0203.png",
+    "image": "assets/products/dvi-cable/DVI0203.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-dual-link-2m/dvi0203-01.webp",
       "assets/products/gallery/hw-dvi-dual-link-2m/dvi0203-02.webp",
@@ -5865,7 +5919,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Tough exterior protects against desk pinch points.",
-    "image": "assets/products/dvi-cable/DVI0403.png",
+    "image": "assets/products/dvi-cable/DVI0403.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-braid-dvi0403/dvi0403-01.webp",
       "assets/products/gallery/hw-dvi-braid-dvi0403/dvi0403-02.webp",
@@ -5902,7 +5956,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Direct cable eliminating the need for bulky adapter blocks.",
-    "image": "assets/products/dvi-cable/DVI0503.png",
+    "image": "assets/products/dvi-cable/DVI0503.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-vga-dvi0503/dvi0503-01.webp",
       "assets/products/gallery/hw-dvi-vga-dvi0503/dvi0503-02.webp",
@@ -5939,7 +5993,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Clean cable management for office workstations.",
-    "image": "assets/products/dvi-cable/DVI0601.png",
+    "image": "assets/products/dvi-cable/DVI0601.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-hd-dvi0601/dvi0601-01.webp",
       "assets/products/gallery/hw-dvi-hd-dvi0601/dvi0601-02.webp",
@@ -5976,7 +6030,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Connect Raspberry Pi, PlayStation, or PC to DVI monitors.",
-    "image": "assets/products/dvi-cable/HD0102.png",
+    "image": "assets/products/dvi-cable/HD0102.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-hdmi-hd0102/hd0102-01.webp",
       "assets/products/gallery/hw-dvi-hdmi-hd0102/hd0102-02.webp",
@@ -6015,7 +6069,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "High-durability gold connectors for frequent plugging and unplugging.",
-    "image": "assets/products/dvi-cable/HD0203.png",
+    "image": "assets/products/dvi-cable/HD0203.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-hdmi-hd0203/hd0203-01.webp",
       "assets/products/gallery/hw-dvi-hdmi-hd0203/hd0203-02.webp",
@@ -6054,7 +6108,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12-Month Warranty"
     },
     "description": "Anti-ghosting coaxial wiring delivers ghost-free video on projectors and monitors.",
-    "image": "assets/products/vga-cable/VGA0106.png",
+    "image": "assets/products/vga-cable/VGA0106.webp",
     "gallery": [
       "assets/products/gallery/hw-vga-vga0106/vga0106-01.webp",
       "assets/products/gallery/hw-vga-vga0106/vga0106-02.webp",
@@ -6062,6 +6116,1833 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-vga-vga0106/vga0106-04.webp",
       "assets/products/gallery/hw-vga-vga0106/vga0106-05.webp",
       "assets/products/gallery/hw-vga-vga0106/vga0106-06.webp"
+    ]
+  },
+  {
+    "id": "hw-new-cea001",
+    "price": 121000,
+    "name": "HOWELL Adapter Type C to Ethernet 100Mbps (ABS) (CEA001)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Type-C Ethernet",
+    "sku": "CEA001",
+    "tagline": "Type-C Ethernet | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter Type C to Ethernet 100Mbps (ABS) (CEA001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CEA001",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter Type C to Ethernet 100Mbps (ABS) (CEA001) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/cea001.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-cea001/cea001-02.webp",
+      "assets/products/gallery/hw-new-cea001/cea001-03.webp",
+      "assets/products/gallery/hw-new-cea001/cea001-04.webp",
+      "assets/products/gallery/hw-new-cea001/cea001-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-cea002",
+    "price": 199700,
+    "name": "HOWELL Adapter Type C to Ethernet Gigabit (ABS) (CEA002)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Gigabit Ethernet",
+    "sku": "CEA002",
+    "tagline": "Gigabit Ethernet | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter Type C to Ethernet Gigabit (ABS) (CEA002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CEA002",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter Type C to Ethernet Gigabit (ABS) (CEA002) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/cea002.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-cea002/cea002-02.webp",
+      "assets/products/gallery/hw-new-cea002/cea002-03.webp",
+      "assets/products/gallery/hw-new-cea002/cea002-04.webp",
+      "assets/products/gallery/hw-new-cea002/cea002-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-cea003",
+    "price": 233550,
+    "name": "HOWELL Adapter Type C to Ethernet Gigabit Aluminum (CEA003)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Gigabit Alum",
+    "sku": "CEA003",
+    "tagline": "Gigabit Alum | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter Type C to Ethernet Gigabit Aluminum (CEA003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CEA003",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter Type C to Ethernet Gigabit Aluminum (CEA003) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/cea003.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-cea003/cea003-02.webp",
+      "assets/products/gallery/hw-new-cea003/cea003-03.webp",
+      "assets/products/gallery/hw-new-cea003/cea003-04.webp",
+      "assets/products/gallery/hw-new-cea003/cea003-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-cea004",
+    "price": 348650,
+    "name": "HOWELL Adapter Type C / USB 3.0 to Ethernet Gigabit + Hub 3PORT + PD Aluminum (CEA004)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "LAN + HUB + PD",
+    "sku": "CEA004",
+    "tagline": "LAN + HUB + PD | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter Type C / USB 3.0 to Ethernet Gigabit + Hub 3PORT + PD Aluminum (CEA004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CEA004",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter Type C / USB 3.0 to Ethernet Gigabit + Hub 3PORT + PD Aluminum (CEA004) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/cea004.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-cea004/cea004-02.webp",
+      "assets/products/gallery/hw-new-cea004/cea004-03.webp",
+      "assets/products/gallery/hw-new-cea004/cea004-04.webp",
+      "assets/products/gallery/hw-new-cea004/cea004-05.webp",
+      "assets/products/gallery/hw-new-cea004/cea004-06.webp",
+      "assets/products/gallery/hw-new-cea004/cea004-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-uea001",
+    "price": 116800,
+    "name": "HOWELL Adapter USB 2.0 to Ethernet 100Mbps (ABS) (UEA001)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Ethernet",
+    "sku": "UEA001",
+    "tagline": "USB Ethernet | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter USB 2.0 to Ethernet 100Mbps (ABS) (UEA001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "UEA001",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter USB 2.0 to Ethernet 100Mbps (ABS) (UEA001) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/uea001.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-uea001/uea001-02.webp",
+      "assets/products/gallery/hw-new-uea001/uea001-03.webp",
+      "assets/products/gallery/hw-new-uea001/uea001-04.webp",
+      "assets/products/gallery/hw-new-uea001/uea001-05.webp",
+      "assets/products/gallery/hw-new-uea001/uea001-06.webp",
+      "assets/products/gallery/hw-new-uea001/uea001-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-uea002",
+    "price": 194650,
+    "name": "HOWELL Adapter USB 3.0 to Ethernet Gigabit (ABS) (UEA002)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB 3.0 Gigabit",
+    "sku": "UEA002",
+    "tagline": "USB 3.0 Gigabit | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter USB 3.0 to Ethernet Gigabit (ABS) (UEA002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "UEA002",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter USB 3.0 to Ethernet Gigabit (ABS) (UEA002) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/uea002.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-uea002/uea002-02.webp",
+      "assets/products/gallery/hw-new-uea002/uea002-03.webp",
+      "assets/products/gallery/hw-new-uea002/uea002-04.webp",
+      "assets/products/gallery/hw-new-uea002/uea002-05.webp",
+      "assets/products/gallery/hw-new-uea002/uea002-06.webp"
+    ]
+  },
+  {
+    "id": "hw-new-uea003",
+    "price": 230200,
+    "name": "HOWELL Adapter USB 3.0 to Ethernet 100Mbps Aluminum (UEA003)",
+    "category": "patch-cable",
+    "categoryName": "Patch Cable & Networking",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB 3.0 Alum",
+    "sku": "UEA003",
+    "tagline": "USB 3.0 Alum | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Adapter USB 3.0 to Ethernet 100Mbps Aluminum (UEA003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "UEA003",
+      "Spesifikasi": "15CM",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Adapter USB 3.0 to Ethernet 100Mbps Aluminum (UEA003) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/uea003.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-uea003/uea003-02.webp",
+      "assets/products/gallery/hw-new-uea003/uea003-03.webp",
+      "assets/products/gallery/hw-new-uea003/uea003-04.webp",
+      "assets/products/gallery/hw-new-uea003/uea003-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ch0403",
+    "price": 163350,
+    "name": "HOWELL Kabel Type C to HDMI 4K 30HZ (CH0403)",
+    "category": "hdmi-video",
+    "categoryName": "HDMI Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Type-C to HDMI 4K",
+    "sku": "CH0403",
+    "tagline": "Type-C to HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to HDMI 4K 30HZ (CH0403) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "2M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CH0403",
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Type C to HDMI 4K 30HZ (CH0403) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ch0403.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ch0403/ch0403-02.webp",
+      "assets/products/gallery/hw-new-ch0403/ch0403-03.webp",
+      "assets/products/gallery/hw-new-ch0403/ch0403-04.webp",
+      "assets/products/gallery/hw-new-ch0403/ch0403-05.webp",
+      "assets/products/gallery/hw-new-ch0403/ch0403-06.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ch0503",
+    "price": 204800,
+    "name": "HOWELL Kabel Type C to HDMI 60HZ (CH0503)",
+    "category": "hdmi-video",
+    "categoryName": "HDMI Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Type-C to HDMI 60Hz",
+    "sku": "CH0503",
+    "tagline": "Type-C to HDMI 60Hz | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to HDMI 60HZ (CH0503) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "2M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CH0503",
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Type C to HDMI 60HZ (CH0503) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ch0503.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ch0503/ch0503-02.webp",
+      "assets/products/gallery/hw-new-ch0503/ch0503-03.webp",
+      "assets/products/gallery/hw-new-ch0503/ch0503-04.webp",
+      "assets/products/gallery/hw-new-ch0503/ch0503-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ch0603",
+    "price": 269100,
+    "name": "HOWELL Kabel Type C (right Angle) to HDMI 4K 60HZ (CH0603)",
+    "category": "hdmi-video",
+    "categoryName": "HDMI Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Right Angle 4K",
+    "sku": "CH0603",
+    "tagline": "Right Angle 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Type C (right Angle) to HDMI 4K 60HZ (CH0603) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "2M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CH0603",
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Type C (right Angle) to HDMI 4K 60HZ (CH0603) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ch0603.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ch0603/ch0603-02.webp",
+      "assets/products/gallery/hw-new-ch0603/ch0603-03.webp",
+      "assets/products/gallery/hw-new-ch0603/ch0603-04.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ch0703",
+    "price": 431550,
+    "name": "HOWELL Kabel Type C to HDMI 8K 60HZ (CH0703)",
+    "category": "hdmi-video",
+    "categoryName": "HDMI Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Type-C to HDMI 8K",
+    "sku": "CH0703",
+    "tagline": "Type-C to HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to HDMI 8K 60HZ (CH0703) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "2M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CH0703",
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Type C to HDMI 8K 60HZ (CH0703) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ch0703.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ch0703/ch0703-02.webp",
+      "assets/products/gallery/hw-new-ch0703/ch0703-03.webp",
+      "assets/products/gallery/hw-new-ch0703/ch0703-04.webp",
+      "assets/products/gallery/hw-new-ch0703/ch0703-05.webp",
+      "assets/products/gallery/hw-new-ch0703/ch0703-06.webp"
+    ]
+  },
+  {
+    "id": "hw-new-dh0401",
+    "price": 67700,
+    "name": "HOWELL Kabel HDMI - Micro HDMI 4K (DH0401)",
+    "category": "hdmi-video",
+    "categoryName": "HDMI Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Micro HDMI 4K",
+    "sku": "DH0401",
+    "tagline": "Micro HDMI 4K | 1M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel HDMI - Micro HDMI 4K (DH0401) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "DH0401",
+      "Spesifikasi": "1M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel HDMI - Micro HDMI 4K (DH0401) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/dh0401.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-dh0401/dh0401-02.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-03.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-04.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-05.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-06.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-07.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-08.webp",
+      "assets/products/gallery/hw-new-dh0401/dh0401-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-mh0101",
+    "price": 67700,
+    "name": "HOWELL Kabel HDMI - Mini HDMI 4K (MH0101)",
+    "category": "hdmi-video",
+    "categoryName": "HDMI Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Mini HDMI 4K",
+    "sku": "MH0101",
+    "tagline": "Mini HDMI 4K | 1M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel HDMI - Mini HDMI 4K (MH0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "MH0101",
+      "Spesifikasi": "1M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel HDMI - Mini HDMI 4K (MH0101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/mh0101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-mh0101/mh0101-02.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-03.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-04.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-05.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-06.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-07.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-08.webp",
+      "assets/products/gallery/hw-new-mh0101/mh0101-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-cdp013",
+    "price": 209850,
+    "name": "HOWELL Kabel Type C to Displayport 8K 60HZ (CDP013)",
+    "category": "displayport",
+    "categoryName": "DisplayPort 8K / 16K",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Type-C to DP 8K",
+    "sku": "CDP013",
+    "tagline": "Type-C to DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to Displayport 8K 60HZ (CDP013) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "2M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "CDP013",
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Type C to Displayport 8K 60HZ (CDP013) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/cdp013.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-cdp013/cdp013-02.webp",
+      "assets/products/gallery/hw-new-cdp013/cdp013-03.webp",
+      "assets/products/gallery/hw-new-cdp013/cdp013-04.webp",
+      "assets/products/gallery/hw-new-cdp013/cdp013-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-dp0103",
+    "price": 1210000,
+    "name": "HOWELL Kabel FO DP - DP 8K 60HZ (DP0103)",
+    "category": "displayport",
+    "categoryName": "DisplayPort 8K / 16K",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Fiber Optic 8K",
+    "sku": "DP0103",
+    "tagline": "Fiber Optic 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel FO DP - DP 8K 60HZ (DP0103) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "20M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "DP0103",
+      "Spesifikasi": "20M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel FO DP - DP 8K 60HZ (DP0103) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/dp0103.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-dp0103/dp0103-02.webp",
+      "assets/products/gallery/hw-new-dp0103/dp0103-03.webp",
+      "assets/products/gallery/hw-new-dp0103/dp0103-04.webp",
+      "assets/products/gallery/hw-new-dp0103/dp0103-05.webp",
+      "assets/products/gallery/hw-new-dp0103/dp0103-06.webp",
+      "assets/products/gallery/hw-new-dp0103/dp0103-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-au1201-au1207",
+    "price": 49950,
+    "name": "HOWELL Kabel Audio AUX 3.5mm - 3.5mm (AU1201 - AU1207)",
+    "category": "audio",
+    "categoryName": "Audio Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "AUX 3.5mm",
+    "sku": "AU1201 - AU1207",
+    "tagline": "AUX 3.5mm | 1M / 10M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Audio AUX 3.5mm - 3.5mm (AU1201 - AU1207) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M",
+        "10M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "AU1201 - AU1207",
+      "Spesifikasi": "1M / 10M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Audio AUX 3.5mm - 3.5mm (AU1201 - AU1207) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/au1201-au1207.webp",
+    "lengthSkuMap": {
+      "1M": "AU1201",
+      "10M": "AU1207"
+    },
+    "gallery": [
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-02.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-03.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-04.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-05.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-06.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-07.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-08.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-09.webp",
+      "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-10.webp"
+    ]
+  },
+  {
+    "id": "hw-new-au1301",
+    "price": 80400,
+    "name": "HOWELL Kabel Audio 6.35mm - 6.35mm MONO (AU1301)",
+    "category": "audio",
+    "categoryName": "Audio Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "6.35mm Mono",
+    "sku": "AU1301",
+    "tagline": "6.35mm Mono | 1M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel Audio 6.35mm - 6.35mm MONO (AU1301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "AU1301",
+      "Spesifikasi": "1M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Audio 6.35mm - 6.35mm MONO (AU1301) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/au1301.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-au1301/au1301-02.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-03.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-04.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-05.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-06.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-07.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-08.webp",
+      "assets/products/gallery/hw-new-au1301/au1301-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-mic001",
+    "price": 448500,
+    "name": "HOWELL USB Condenser Microphone (MIC001)",
+    "category": "audio",
+    "categoryName": "Audio Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Condenser Mic",
+    "sku": "MIC001",
+    "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "MIC001",
+      "Spesifikasi": "Standard",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL USB Condenser Microphone (MIC001) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/mic001.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-mic001/mic001-02.webp",
+      "assets/products/gallery/hw-new-mic001/mic001-03.webp",
+      "assets/products/gallery/hw-new-mic001/mic001-04.webp",
+      "assets/products/gallery/hw-new-mic001/mic001-05.webp",
+      "assets/products/gallery/hw-new-mic001/mic001-06.webp",
+      "assets/products/gallery/hw-new-mic001/mic001-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-mic002",
+    "price": 639700,
+    "name": "HOWELL USB Condenser Microphone (MIC002)",
+    "category": "audio",
+    "categoryName": "Audio Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Condenser Mic",
+    "sku": "MIC002",
+    "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "MIC002",
+      "Spesifikasi": "Standard",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL USB Condenser Microphone (MIC002) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/mic002.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-mic002/mic002-02.webp",
+      "assets/products/gallery/hw-new-mic002/mic002-03.webp",
+      "assets/products/gallery/hw-new-mic002/mic002-04.webp",
+      "assets/products/gallery/hw-new-mic002/mic002-05.webp",
+      "assets/products/gallery/hw-new-mic002/mic002-06.webp",
+      "assets/products/gallery/hw-new-mic002/mic002-07.webp",
+      "assets/products/gallery/hw-new-mic002/mic002-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-mic003",
+    "price": 912200,
+    "name": "HOWELL USB Condenser Microphone (MIC003)",
+    "category": "audio",
+    "categoryName": "Audio Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Condenser Mic",
+    "sku": "MIC003",
+    "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "MIC003",
+      "Spesifikasi": "Standard",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL USB Condenser Microphone (MIC003) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/mic003.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-mic003/mic003-02.webp",
+      "assets/products/gallery/hw-new-mic003/mic003-03.webp",
+      "assets/products/gallery/hw-new-mic003/mic003-04.webp",
+      "assets/products/gallery/hw-new-mic003/mic003-05.webp",
+      "assets/products/gallery/hw-new-mic003/mic003-06.webp",
+      "assets/products/gallery/hw-new-mic003/mic003-07.webp",
+      "assets/products/gallery/hw-new-mic003/mic003-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-mic004",
+    "price": 319850,
+    "name": "HOWELL USB Condenser Microphone (MIC004)",
+    "category": "audio",
+    "categoryName": "Audio Cables",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Condenser Mic",
+    "sku": "MIC004",
+    "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "MIC004",
+      "Spesifikasi": "Standard",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL USB Condenser Microphone (MIC004) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/mic004.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-mic004/mic004-02.webp",
+      "assets/products/gallery/hw-new-mic004/mic004-03.webp",
+      "assets/products/gallery/hw-new-mic004/mic004-04.webp",
+      "assets/products/gallery/hw-new-mic004/mic004-05.webp",
+      "assets/products/gallery/hw-new-mic004/mic004-06.webp",
+      "assets/products/gallery/hw-new-mic004/mic004-07.webp",
+      "assets/products/gallery/hw-new-mic004/mic004-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hp0101",
+    "price": 69400,
+    "name": "HOWELL Wall Plate 1hole HDMI 90d (HP0101)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Wall Plate HDMI",
+    "sku": "HP0101",
+    "tagline": "Wall Plate HDMI | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Wall Plate 1hole HDMI 90d (HP0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HP0101",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Wall Plate 1hole HDMI 90d (HP0101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hp0101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hp0101/hp0101-02.webp",
+      "assets/products/gallery/hw-new-hp0101/hp0101-03.webp",
+      "assets/products/gallery/hw-new-hp0101/hp0101-04.webp",
+      "assets/products/gallery/hw-new-hp0101/hp0101-05.webp",
+      "assets/products/gallery/hw-new-hp0101/hp0101-06.webp",
+      "assets/products/gallery/hw-new-hp0101/hp0101-07.webp",
+      "assets/products/gallery/hw-new-hp0101/hp0101-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hne001",
+    "price": 597400,
+    "name": "HOWELL HDMI Extender Up to 65M Full HD (HNE001)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI Extender 65M",
+    "sku": "HNE001",
+    "tagline": "HDMI Extender 65M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Extender Up to 65M Full HD (HNE001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HNE001",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Extender Up to 65M Full HD (HNE001) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hne001.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hne001/hne001-02.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-03.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-04.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-05.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-06.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-07.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-08.webp",
+      "assets/products/gallery/hw-new-hne001/hne001-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hs1401",
+    "price": 265700,
+    "name": "HOWELL HDMI Splitter 4K 1X4 (HS1401)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI Splitter 1x4",
+    "sku": "HS1401",
+    "tagline": "HDMI Splitter 1x4 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Splitter 4K 1X4 (HS1401) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HS1401",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Splitter 4K 1X4 (HS1401) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hs1401.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hs1401/hs1401-02.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-03.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-04.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-05.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-06.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-07.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-08.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-09.webp",
+      "assets/products/gallery/hw-new-hs1401/hs1401-10.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hs1801",
+    "price": 668500,
+    "name": "HOWELL HDMI Splitter 4K 1X8 (HS1801)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI Splitter 1x8",
+    "sku": "HS1801",
+    "tagline": "HDMI Splitter 1x8 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Splitter 4K 1X8 (HS1801) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HS1801",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Splitter 4K 1X8 (HS1801) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hs1801.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hs1801/hs1801-02.webp",
+      "assets/products/gallery/hw-new-hs1801/hs1801-03.webp",
+      "assets/products/gallery/hw-new-hs1801/hs1801-04.webp",
+      "assets/products/gallery/hw-new-hs1801/hs1801-05.webp",
+      "assets/products/gallery/hw-new-hs1801/hs1801-06.webp",
+      "assets/products/gallery/hw-new-hs1801/hs1801-07.webp",
+      "assets/products/gallery/hw-new-hs1801/hs1801-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hs3101",
+    "price": 221700,
+    "name": "HOWELL HDMI Switch 4K 3X1 with Remote (HS3101)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI Switch 3x1",
+    "sku": "HS3101",
+    "tagline": "HDMI Switch 3x1 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Switch 4K 3X1 with Remote (HS3101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HS3101",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Switch 4K 3X1 with Remote (HS3101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hs3101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hs3101/hs3101-02.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-03.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-04.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-05.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-06.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-07.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-08.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-09.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-10.webp",
+      "assets/products/gallery/hw-new-hs3101/hs3101-11.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hs4101",
+    "price": 258950,
+    "name": "HOWELL HDMI Switch 4K 4X1 with Remote (HS4101)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI Switch 4x1",
+    "sku": "HS4101",
+    "tagline": "HDMI Switch 4x1 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Switch 4K 4X1 with Remote (HS4101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HS4101",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Switch 4K 4X1 with Remote (HS4101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hs4101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hs4101/hs4101-02.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-03.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-04.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-05.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-06.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-07.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-08.webp",
+      "assets/products/gallery/hw-new-hs4101/hs4101-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hs5101",
+    "price": 301250,
+    "name": "HOWELL HDMI Switch 4K 5X1 with Remote (HS5101)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI Switch 5x1",
+    "sku": "HS5101",
+    "tagline": "HDMI Switch 5x1 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Switch 4K 5X1 with Remote (HS5101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HS5101",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Switch 4K 5X1 with Remote (HS5101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hs5101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hs5101/hs5101-02.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-03.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-04.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-05.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-06.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-07.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-08.webp",
+      "assets/products/gallery/hw-new-hs5101/hs5101-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hsab01",
+    "price": 191250,
+    "name": "HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB01)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "8K Bi-Direction",
+    "sku": "HSAB01",
+    "tagline": "8K Bi-Direction | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB01) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HSAB01",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB01) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hsab01.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hsab01/hsab01-02.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-03.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-04.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-05.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-06.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-07.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-08.webp",
+      "assets/products/gallery/hw-new-hsab01/hsab01-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hsab02",
+    "price": 213250,
+    "name": "HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB02)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "8K Bi-Direction",
+    "sku": "HSAB02",
+    "tagline": "8K Bi-Direction | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB02) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HSAB02",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB02) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hsab02.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hsab02/hsab02-02.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-03.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-04.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-05.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-06.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-07.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-08.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-09.webp",
+      "assets/products/gallery/hw-new-hsab02/hsab02-10.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vc0101",
+    "price": 181100,
+    "name": "HOWELL HDMI Video Capture Card (VC0101)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Video Capture",
+    "sku": "VC0101",
+    "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Video Capture Card (VC0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VC0101",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Video Capture Card (VC0101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vc0101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vc0101/vc0101-02.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-03.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-04.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-05.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-06.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-07.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-08.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-09.webp",
+      "assets/products/gallery/hw-new-vc0101/vc0101-10.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vc0201",
+    "price": 458650,
+    "name": "HOWELL HDMI Video Capture Card (VC0201)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Video Capture",
+    "sku": "VC0201",
+    "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Video Capture Card (VC0201) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VC0201",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Video Capture Card (VC0201) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vc0201.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vc0201/vc0201-02.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-03.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-04.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-05.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-06.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-07.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-08.webp",
+      "assets/products/gallery/hw-new-vc0201/vc0201-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vc0302",
+    "price": 0,
+    "name": "HOWELL HDMI Video Capture & EDID Series (VC0302)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Video Capture",
+    "sku": "VC0302",
+    "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL HDMI Video Capture & EDID Series (VC0302) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VC0302",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL HDMI Video Capture & EDID Series (VC0302) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vc0302.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vc0302/vc0302-02.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-03.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-04.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-05.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-06.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-07.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-08.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-09.webp",
+      "assets/products/gallery/hw-new-vc0302/vc0302-10.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vd0101",
+    "price": 41500,
+    "name": "HOWELL 4K DP EDID Virtual Display LED (VD0101)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "DP EDID Emulator",
+    "sku": "VD0101",
+    "tagline": "DP EDID Emulator | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL 4K DP EDID Virtual Display LED (VD0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VD0101",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL 4K DP EDID Virtual Display LED (VD0101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vd0101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vd0101/vd0101-02.webp",
+      "assets/products/gallery/hw-new-vd0101/vd0101-03.webp",
+      "assets/products/gallery/hw-new-vd0101/vd0101-04.webp",
+      "assets/products/gallery/hw-new-vd0101/vd0101-05.webp",
+      "assets/products/gallery/hw-new-vd0101/vd0101-06.webp",
+      "assets/products/gallery/hw-new-vd0101/vd0101-07.webp",
+      "assets/products/gallery/hw-new-vd0101/vd0101-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vd0201",
+    "price": 34700,
+    "name": "HOWELL 4K HDMI EDID Virtual Display (VD0201)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI EDID 4K",
+    "sku": "VD0201",
+    "tagline": "HDMI EDID 4K | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL 4K HDMI EDID Virtual Display (VD0201) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VD0201",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL 4K HDMI EDID Virtual Display (VD0201) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vd0201.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vd0201/vd0201-02.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-03.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-04.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-05.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-06.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-07.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-08.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-09.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-10.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-11.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-12.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-13.webp",
+      "assets/products/gallery/hw-new-vd0201/vd0201-14.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vd0202",
+    "price": 36400,
+    "name": "HOWELL 4K HDMI EDID Virtual Display LED (VD0202)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI EDID LED",
+    "sku": "VD0202",
+    "tagline": "HDMI EDID LED | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL 4K HDMI EDID Virtual Display LED (VD0202) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VD0202",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL 4K HDMI EDID Virtual Display LED (VD0202) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vd0202.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vd0202/vd0202-02.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-03.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-04.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-05.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-06.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-07.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-08.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-09.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-10.webp",
+      "assets/products/gallery/hw-new-vd0202/vd0202-11.webp"
+    ]
+  },
+  {
+    "id": "hw-new-vd0301",
+    "price": 53350,
+    "name": "HOWELL 4K HDMI EDID Virtual Display Passthrough (VD0301)",
+    "category": "adapter",
+    "categoryName": "Adapter, Switch & Splitter",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "HDMI EDID Pass",
+    "sku": "VD0301",
+    "tagline": "HDMI EDID Pass | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL 4K HDMI EDID Virtual Display Passthrough (VD0301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "VD0301",
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL 4K HDMI EDID Virtual Display Passthrough (VD0301) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/vd0301.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-vd0301/vd0301-02.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-03.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-04.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-05.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-06.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-07.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-08.webp",
+      "assets/products/gallery/hw-new-vd0301/vd0301-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ac0601",
+    "price": 4250,
+    "name": "HOWELL Kabel USB 2.0 Am - Micro 5pin (PNY) (AC0601)",
+    "category": "gadget-acc",
+    "categoryName": "Gadget Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Micro USB 30CM",
+    "sku": "AC0601",
+    "tagline": "Micro USB 30CM | 30CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Micro 5pin (PNY) (AC0601) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "30CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "AC0601",
+      "Spesifikasi": "30CM",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel USB 2.0 Am - Micro 5pin (PNY) (AC0601) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ac0601.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ac0601/ac0601-02.webp",
+      "assets/products/gallery/hw-new-ac0601/ac0601-03.webp",
+      "assets/products/gallery/hw-new-ac0601/ac0601-04.webp",
+      "assets/products/gallery/hw-new-ac0601/ac0601-05.webp"
+    ]
+  },
+  {
+    "id": "hw-new-u5p101",
+    "price": 30500,
+    "name": "HOWELL Kabel USB 2.0 Am - Micro 5pin (U5P101)",
+    "category": "gadget-acc",
+    "categoryName": "Gadget Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Micro 5Pin",
+    "sku": "U5P101",
+    "tagline": "USB Micro 5Pin | 1M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Micro 5pin (U5P101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "U5P101",
+      "Spesifikasi": "1M",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel USB 2.0 Am - Micro 5pin (U5P101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/u5p101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-u5p101/u5p101-02.webp",
+      "assets/products/gallery/hw-new-u5p101/u5p101-03.webp",
+      "assets/products/gallery/hw-new-u5p101/u5p101-04.webp",
+      "assets/products/gallery/hw-new-u5p101/u5p101-05.webp",
+      "assets/products/gallery/hw-new-u5p101/u5p101-06.webp",
+      "assets/products/gallery/hw-new-u5p101/u5p101-07.webp",
+      "assets/products/gallery/hw-new-u5p101/u5p101-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ubm102",
+    "price": 33850,
+    "name": "HOWELL Kabel USB 2.0 Am - Bm (printer) (UBM102)",
+    "category": "gadget-acc",
+    "categoryName": "Gadget Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Printer Cable",
+    "sku": "UBM102",
+    "tagline": "USB Printer Cable | 1.5M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Bm (printer) (UBM102) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1.5M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "UBM102",
+      "Spesifikasi": "1.5M",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel USB 2.0 Am - Bm (printer) (UBM102) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ubm102.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ubm102/ubm102-02.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-03.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-04.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-05.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-06.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-07.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-08.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-09.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-10.webp",
+      "assets/products/gallery/hw-new-ubm102/ubm102-11.webp"
+    ]
+  },
+  {
+    "id": "hw-new-umf101",
+    "price": 30500,
+    "name": "HOWELL Kabel USB 2.0 Am - Af (UMF101)",
+    "category": "gadget-acc",
+    "categoryName": "Gadget Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Extension",
+    "sku": "UMF101",
+    "tagline": "USB Extension | 1M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Af (UMF101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "UMF101",
+      "Spesifikasi": "1M",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel USB 2.0 Am - Af (UMF101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/umf101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-umf101/umf101-02.webp",
+      "assets/products/gallery/hw-new-umf101/umf101-03.webp",
+      "assets/products/gallery/hw-new-umf101/umf101-04.webp",
+      "assets/products/gallery/hw-new-umf101/umf101-05.webp",
+      "assets/products/gallery/hw-new-umf101/umf101-06.webp",
+      "assets/products/gallery/hw-new-umf101/umf101-07.webp",
+      "assets/products/gallery/hw-new-umf101/umf101-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-umi101",
+    "price": 30500,
+    "name": "HOWELL Kabel USB 2.0 Am - Mini 5pin (UMI101)",
+    "category": "gadget-acc",
+    "categoryName": "Gadget Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "USB Mini 5Pin",
+    "sku": "UMI101",
+    "tagline": "USB Mini 5Pin | 1M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Mini 5pin (UMI101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "1M"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "UMI101",
+      "Spesifikasi": "1M",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel USB 2.0 Am - Mini 5pin (UMI101) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/umi101.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-umi101/umi101-02.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-03.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-04.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-05.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-06.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-07.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-08.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-09.webp",
+      "assets/products/gallery/hw-new-umi101/umi101-10.webp"
+    ]
+  },
+  {
+    "id": "hw-new-ws2001",
+    "price": 216650,
+    "name": "HOWELL Wall Charging Socket 20W PD 1c1u (WS2001)",
+    "category": "gadget-acc",
+    "categoryName": "Gadget Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Wall Socket PD 20W",
+    "sku": "WS2001",
+    "tagline": "Wall Socket PD 20W | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Wall Charging Socket 20W PD 1c1u (WS2001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "WS2001",
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Wall Charging Socket 20W PD 1c1u (WS2001) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/ws2001.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-ws2001/ws2001-02.webp",
+      "assets/products/gallery/hw-new-ws2001/ws2001-03.webp",
+      "assets/products/gallery/hw-new-ws2001/ws2001-04.webp",
+      "assets/products/gallery/hw-new-ws2001/ws2001-05.webp",
+      "assets/products/gallery/hw-new-ws2001/ws2001-06.webp",
+      "assets/products/gallery/hw-new-ws2001/ws2001-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-hub801",
+    "price": 412950,
+    "name": "HOWELL Docking Adapter Type C 8IN1 (HUB801)",
+    "category": "computer-acc",
+    "categoryName": "Computer Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Docking 8-in-1",
+    "sku": "HUB801",
+    "tagline": "Docking 8-in-1 | 15CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Docking Adapter Type C 8IN1 (HUB801) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "15CM"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "HUB801",
+      "Spesifikasi": "15CM",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Docking Adapter Type C 8IN1 (HUB801) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/hub801.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-hub801/hub801-02.webp",
+      "assets/products/gallery/hw-new-hub801/hub801-03.webp",
+      "assets/products/gallery/hw-new-hub801/hub801-04.webp",
+      "assets/products/gallery/hw-new-hub801/hub801-05.webp",
+      "assets/products/gallery/hw-new-hub801/hub801-06.webp",
+      "assets/products/gallery/hw-new-hub801/hub801-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-dk1301",
+    "price": 2442000,
+    "name": "HOWELL Docking Adapter Type C 13IN1 (DK1301)",
+    "category": "computer-acc",
+    "categoryName": "Computer Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Docking 13-in-1",
+    "sku": "DK1301",
+    "tagline": "Docking 13-in-1 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Docking Adapter Type C 13IN1 (DK1301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "DK1301",
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Docking Adapter Type C 13IN1 (DK1301) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/dk1301.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-dk1301/dk1301-02.webp",
+      "assets/products/gallery/hw-new-dk1301/dk1301-03.webp",
+      "assets/products/gallery/hw-new-dk1301/dk1301-04.webp",
+      "assets/products/gallery/hw-new-dk1301/dk1301-05.webp",
+      "assets/products/gallery/hw-new-dk1301/dk1301-06.webp",
+      "assets/products/gallery/hw-new-dk1301/dk1301-07.webp",
+      "assets/products/gallery/hw-new-dk1301/dk1301-08.webp"
+    ]
+  },
+  {
+    "id": "hw-new-dk1501",
+    "price": 3394800,
+    "name": "HOWELL Docking Adapter Type C 15IN1 (DK1501)",
+    "category": "computer-acc",
+    "categoryName": "Computer Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Docking 15-in-1",
+    "sku": "DK1501",
+    "tagline": "Docking 15-in-1 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Docking Adapter Type C 15IN1 (DK1501) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "DK1501",
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Docking Adapter Type C 15IN1 (DK1501) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/dk1501.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-dk1501/dk1501-02.webp",
+      "assets/products/gallery/hw-new-dk1501/dk1501-03.webp",
+      "assets/products/gallery/hw-new-dk1501/dk1501-04.webp",
+      "assets/products/gallery/hw-new-dk1501/dk1501-05.webp",
+      "assets/products/gallery/hw-new-dk1501/dk1501-06.webp",
+      "assets/products/gallery/hw-new-dk1501/dk1501-07.webp"
+    ]
+  },
+  {
+    "id": "hw-new-lcp004",
+    "price": 438350,
+    "name": "HOWELL Laptop Stand Aluminum Alloy (LCP004)",
+    "category": "computer-acc",
+    "categoryName": "Computer Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Laptop Stand",
+    "sku": "LCP004",
+    "tagline": "Laptop Stand | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Laptop Stand Aluminum Alloy (LCP004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "LCP004",
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Laptop Stand Aluminum Alloy (LCP004) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/lcp004.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-lcp004/lcp004-02.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-03.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-04.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-05.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-06.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-07.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-08.webp",
+      "assets/products/gallery/hw-new-lcp004/lcp004-09.webp"
+    ]
+  },
+  {
+    "id": "hw-new-lcp005",
+    "price": 661700,
+    "name": "HOWELL Laptop Stand Aluminum Alloy with Fans (LCP005)",
+    "category": "computer-acc",
+    "categoryName": "Computer Acc",
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "badge": "Stand + Cooling Fan",
+    "sku": "LCP005",
+    "tagline": "Stand + Cooling Fan | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL HOWELL Laptop Stand Aluminum Alloy with Fans (LCP005) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "variants": {
+      "lengths": [
+        "Standard"
+      ],
+      "colors": [
+        "Standard"
+      ]
+    },
+    "specs": {
+      "SKU Code": "LCP005",
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Laptop Stand Aluminum Alloy with Fans (LCP005) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
+    "image": "assets/products/new/lcp005.webp",
+    "gallery": [
+      "assets/products/gallery/hw-new-lcp005/lcp005-02.webp",
+      "assets/products/gallery/hw-new-lcp005/lcp005-03.webp",
+      "assets/products/gallery/hw-new-lcp005/lcp005-04.webp",
+      "assets/products/gallery/hw-new-lcp005/lcp005-05.webp",
+      "assets/products/gallery/hw-new-lcp005/lcp005-06.webp",
+      "assets/products/gallery/hw-new-lcp005/lcp005-07.webp"
     ]
   }
 ];
