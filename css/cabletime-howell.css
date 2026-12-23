@@ -748,13 +748,14 @@ input:disabled {
   position: relative;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   padding: 15px 12px;
   border: 0;
   border-right: 1px solid rgba(255, 255, 255, 0.08);
   background: transparent;
   color: #9CA3AF;
-  text-align: left;
+  text-align: center;
   font-size: 13px;
   font-weight: 600;
   transition: color 0.15s ease, background-color 0.15s ease;
@@ -782,14 +783,6 @@ input:disabled {
 }
 .hero-ed-tab.is-active::before {
   background: var(--hw-yellow);
-}
-
-.hero-ed-tab-num {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  color: var(--hw-yellow);
-  flex-shrink: 0;
 }
 
 .hero-ed-tab-label {

@@ -384,9 +384,8 @@
       if (tabsWrap) {
         tabsWrap.innerHTML = data.heroBanners
           .map((b, i) => {
-            const num = String(i + 1).padStart(2, "0");
             const label = escapeHtml(b.tabLabel || `Slide ${i + 1}`);
-            return `<button type="button" class="hero-ed-tab${i === 0 ? " is-active" : ""}" role="tab" aria-selected="${i === 0}" data-ed-tab="${i}"><span class="hero-ed-tab-num">${num}</span><span class="hero-ed-tab-label">${label}</span></button>`;
+            return `<button type="button" class="hero-ed-tab${i === 0 ? " is-active" : ""}" role="tab" aria-selected="${i === 0}" data-ed-tab="${i}"><span class="hero-ed-tab-label">${label}</span></button>`;
           })
           .join("");
       }
