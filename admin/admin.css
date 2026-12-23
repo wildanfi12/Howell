@@ -575,6 +575,10 @@ html, body {
   position: relative;
 }
 
+.banners-editor-list .banner-preview {
+  aspect-ratio: 3680 / 1152;
+}
+
 .banner-preview img {
   width: 100%;
   height: 100%;

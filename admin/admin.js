@@ -35,7 +35,7 @@
 
   const TAB_META = {
     overview: ["Ringkasan", "Perubahan langsung aktif di website dan Bot AI."],
-    banners: ["Banner Website (1920×1080)", "Edit dan crop banner hero serta banner penawaran B2B."],
+    banners: ["Banner Website (3680×1152)", "Edit dan crop banner hero (rasio 3680×1152) serta banner penawaran B2B."],
     products: ["Kelola Produk", "Tambah, edit, hapus produk beserta foto (auto-sync ke Bot AI)."],
     showcase: ["Hero & Produk Baru", "Atur produk unggulan dan baris Produk Baru di halaman depan."],
     bot: ["Bot AI & Akun Admin", "Perbarui pengetahuan Bot AI serta keamanan akun admin."]
@@ -198,7 +198,10 @@
         const canvas = $("crop-canvas");
         canvas.width = targetW;
         canvas.height = targetH;
-        $("crop-modal-title").textContent = `Crop Banner ${targetW}×${targetH} (16:9)`;
+        $("crop-modal-title").textContent =
+          targetW === 1840 && targetH === 576
+            ? "Crop Banner 3680×1152 (Rasio Lebar)"
+            : `Crop Banner ${targetW}×${targetH} (16:9)`;
         $("crop-mode").value = "cover";
         $("crop-zoom").value = "100";
         $("crop-zoom-val").textContent = "100%";
@@ -299,12 +302,12 @@
               <input type="text" data-hero-field="alt" value="${escapeHtml(b.alt || "")}" maxlength="200">
             </label>
             <label class="field">
-              <span>URL Gambar (1920×1080)</span>
+              <span>URL Gambar (3680×1152)</span>
               <input type="text" data-hero-field="image" value="${escapeHtml(b.image || "")}">
             </label>
             <div class="banner-actions-bar">
               <label class="btn btn-primary btn-sm upload-label">
-                Upload & Crop 1920×1080
+                Upload & Crop 3680×1152
                 <input type="file" data-hero-upload="${i}" accept="image/png,image/jpeg,image/webp" hidden>
               </label>
               <button type="button" class="btn btn-outline btn-sm" data-hero-move="up" data-idx="${i}" ${i === 0 ? "disabled" : ""}>Naik</button>
@@ -860,7 +863,7 @@
       if (!input || !input.files?.[0]) return;
       const idx = Number(input.getAttribute("data-hero-upload"));
       syncBannerInputsToState();
-      openCropModal(input.files[0], 1920, 1080, `hero-${idx + 1}`, url => {
+      openCropModal(input.files[0], 1840, 576, `hero-${idx + 1}`, url => {
         if (state.siteConfig.heroBanners[idx]) {
           state.siteConfig.heroBanners[idx].image = url;
           renderBannersEditor();
