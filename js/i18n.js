@@ -761,7 +761,7 @@
     setText('.nav-dropdown-menu a[href="/where-to-buy/"]', t.nav.wtb);
     setText('.nav-dropdown-menu a[href="/where-to-buy/online/"]', t.nav.wtbOnline);
     setText('.nav-dropdown-menu a[href="/kerja-sama/"]', t.nav.b2bTax);
-    setText('.nav-dropdown-menu a[href^="https://wa.me/6285771666931"]', t.nav.waB2b);
+    setText('.nav-dropdown-menu a[href^="https://wa.me/6281188031976"]', t.nav.waB2b);
     setText('.nav-dropdown-menu a[href="/hubungi-kami/"]', t.nav.reseller);
     setText('.main-nav-links > li > a[href="/hubungi-kami/"]', t.nav.contact);
     setText('.main-nav-links > li > a[href="/tentang-kami/"]', t.nav.about);
@@ -880,7 +880,7 @@
     setText('#footer-contact a[href="/produk/"]', t.footer.allLink);
     setText('#footer-contact a[href="/katalog-pdf/"]', t.footer.pdfLink);
     setText('#footer-contact a[href="/garansi/"]', t.nav.warranty);
-    setText('#footer-contact a[href^="https://wa.me/6285771666931"]', t.footer.b2bLink);
+    setText('#footer-contact a[href^="https://wa.me/6281188031976"]', t.footer.b2bLink);
     const consultP = document.querySelector("#footer-contact .footer-grid > div:last-child .footer-text");
     if (consultP) consultP.textContent = t.footer.consultDesc;
     setPlaceholder("#footer-wa-input", t.footer.consultPh);

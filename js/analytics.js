@@ -79,7 +79,7 @@
             const mp = /shopee/i.test(href) ? "shopee" : /tokopedia/i.test(href) ? "tokopedia" : "tiktok";
             track("marketplace_click", { marketplace: mp, link_url: href });
           } else if (/wa\.me\//i.test(href)) {
-            const isB2b = href.includes("6285771666931");
+            const isB2b = /B2B/i.test(href) || /B2B/i.test(a.textContent || "");
             track("whatsapp_click", { channel: isB2b ? "b2b" : "cs", page_path: location.pathname });
           } else if (href.includes("/katalog-pdf/")) {
             track("catalog_pdf_click", { page_path: location.pathname });

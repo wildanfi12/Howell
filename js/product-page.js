@@ -7,7 +7,7 @@
   "use strict";
 
   const WA_CS_NUMBER = "6281188031976";
-  const WA_B2B_NUMBER = "6285771666931";
+  const WA_B2B_NUMBER = "6281188031976";
   const STORAGE_KEY = "howell_v2_inquiry";
 
   let state = {

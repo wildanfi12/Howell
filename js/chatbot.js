@@ -16,7 +16,7 @@
     botName: "HOWELL Assistant",
     botSubtitle: "Tanya produk, SKU & spesifikasi",
     waCsNumber: "6281188031976",
-    waB2bNumber: "6285771666931",
+    waB2bNumber: "6281188031976",
     maxHistory: 30
   };
 

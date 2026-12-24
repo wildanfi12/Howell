@@ -6129,7 +6129,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Type-C Ethernet",
     "sku": "CEA001",
     "tagline": "Type-C Ethernet | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter Type C to Ethernet 100Mbps (ABS) (CEA001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter Type C to Ethernet 100Mbps (ABS) (CEA001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6164,7 +6164,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Gigabit Ethernet",
     "sku": "CEA002",
     "tagline": "Gigabit Ethernet | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter Type C to Ethernet Gigabit (ABS) (CEA002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter Type C to Ethernet Gigabit (ABS) (CEA002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6199,7 +6199,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Gigabit Alum",
     "sku": "CEA003",
     "tagline": "Gigabit Alum | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter Type C to Ethernet Gigabit Aluminum (CEA003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter Type C to Ethernet Gigabit Aluminum (CEA003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6234,7 +6234,7 @@ const HOWELL_PRODUCTS = [
     "badge": "LAN + HUB + PD",
     "sku": "CEA004",
     "tagline": "LAN + HUB + PD | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter Type C / USB 3.0 to Ethernet Gigabit + Hub 3PORT + PD Aluminum (CEA004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter Type C / USB 3.0 to Ethernet Gigabit + Hub 3PORT + PD Aluminum (CEA004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6271,7 +6271,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Ethernet",
     "sku": "UEA001",
     "tagline": "USB Ethernet | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter USB 2.0 to Ethernet 100Mbps (ABS) (UEA001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter USB 2.0 to Ethernet 100Mbps (ABS) (UEA001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6308,7 +6308,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB 3.0 Gigabit",
     "sku": "UEA002",
     "tagline": "USB 3.0 Gigabit | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter USB 3.0 to Ethernet Gigabit (ABS) (UEA002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 to Ethernet Gigabit (ABS) (UEA002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6344,7 +6344,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB 3.0 Alum",
     "sku": "UEA003",
     "tagline": "USB 3.0 Alum | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Adapter USB 3.0 to Ethernet 100Mbps Aluminum (UEA003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 to Ethernet 100Mbps Aluminum (UEA003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -6379,7 +6379,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Type-C to HDMI 4K",
     "sku": "CH0403",
     "tagline": "Type-C to HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to HDMI 4K 30HZ (CH0403) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Type C to HDMI 4K 30HZ (CH0403) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "2M"
@@ -6415,7 +6415,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Type-C to HDMI 60Hz",
     "sku": "CH0503",
     "tagline": "Type-C to HDMI 60Hz | 2M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to HDMI 60HZ (CH0503) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Type C to HDMI 60HZ (CH0503) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "2M"
@@ -6450,7 +6450,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Right Angle 4K",
     "sku": "CH0603",
     "tagline": "Right Angle 4K | 2M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Type C (right Angle) to HDMI 4K 60HZ (CH0603) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Type C (right Angle) to HDMI 4K 60HZ (CH0603) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "2M"
@@ -6484,7 +6484,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Type-C to HDMI 8K",
     "sku": "CH0703",
     "tagline": "Type-C to HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to HDMI 8K 60HZ (CH0703) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Type C to HDMI 8K 60HZ (CH0703) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "2M"
@@ -6520,7 +6520,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Micro HDMI 4K",
     "sku": "DH0401",
     "tagline": "Micro HDMI 4K | 1M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel HDMI - Micro HDMI 4K (DH0401) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel HDMI - Micro HDMI 4K (DH0401) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M"
@@ -6559,7 +6559,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Mini HDMI 4K",
     "sku": "MH0101",
     "tagline": "Mini HDMI 4K | 1M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel HDMI - Mini HDMI 4K (MH0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel HDMI - Mini HDMI 4K (MH0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M"
@@ -6598,7 +6598,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Type-C to DP 8K",
     "sku": "CDP013",
     "tagline": "Type-C to DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Type C to Displayport 8K 60HZ (CDP013) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Type C to Displayport 8K 60HZ (CDP013) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "2M"
@@ -6633,7 +6633,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Fiber Optic 8K",
     "sku": "DP0103",
     "tagline": "Fiber Optic 8K | 20M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel FO DP - DP 8K 60HZ (DP0103) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel FO DP - DP 8K 60HZ (DP0103) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "20M"
@@ -6670,7 +6670,7 @@ const HOWELL_PRODUCTS = [
     "badge": "AUX 3.5mm",
     "sku": "AU1201 - AU1207",
     "tagline": "AUX 3.5mm | 1M / 10M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Audio AUX 3.5mm - 3.5mm (AU1201 - AU1207) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Audio AUX 3.5mm - 3.5mm (AU1201 - AU1207) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M",
@@ -6715,7 +6715,7 @@ const HOWELL_PRODUCTS = [
     "badge": "6.35mm Mono",
     "sku": "AU1301",
     "tagline": "6.35mm Mono | 1M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel Audio 6.35mm - 6.35mm MONO (AU1301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel Audio 6.35mm - 6.35mm MONO (AU1301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M"
@@ -6754,7 +6754,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Condenser Mic",
     "sku": "MIC001",
     "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL USB Condenser Microphone (MIC001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -6791,7 +6791,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Condenser Mic",
     "sku": "MIC002",
     "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL USB Condenser Microphone (MIC002) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -6829,7 +6829,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Condenser Mic",
     "sku": "MIC003",
     "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL USB Condenser Microphone (MIC003) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -6867,7 +6867,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Condenser Mic",
     "sku": "MIC004",
     "tagline": "USB Condenser Mic | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL USB Condenser Microphone (MIC004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL USB Condenser Microphone (MIC004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -6905,7 +6905,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Wall Plate HDMI",
     "sku": "HP0101",
     "tagline": "Wall Plate HDMI | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Wall Plate 1hole HDMI 90d (HP0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Wall Plate 1hole HDMI 90d (HP0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -6943,7 +6943,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI Extender 65M",
     "sku": "HNE001",
     "tagline": "HDMI Extender 65M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Extender Up to 65M Full HD (HNE001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Extender Up to 65M Full HD (HNE001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -6982,7 +6982,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI Splitter 1x4",
     "sku": "HS1401",
     "tagline": "HDMI Splitter 1x4 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Splitter 4K 1X4 (HS1401) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Splitter 4K 1X4 (HS1401) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7022,7 +7022,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI Splitter 1x8",
     "sku": "HS1801",
     "tagline": "HDMI Splitter 1x8 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Splitter 4K 1X8 (HS1801) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Splitter 4K 1X8 (HS1801) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7060,7 +7060,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI Switch 3x1",
     "sku": "HS3101",
     "tagline": "HDMI Switch 3x1 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Switch 4K 3X1 with Remote (HS3101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Switch 4K 3X1 with Remote (HS3101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7101,7 +7101,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI Switch 4x1",
     "sku": "HS4101",
     "tagline": "HDMI Switch 4x1 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Switch 4K 4X1 with Remote (HS4101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Switch 4K 4X1 with Remote (HS4101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7140,7 +7140,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI Switch 5x1",
     "sku": "HS5101",
     "tagline": "HDMI Switch 5x1 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Switch 4K 5X1 with Remote (HS5101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Switch 4K 5X1 with Remote (HS5101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7179,7 +7179,7 @@ const HOWELL_PRODUCTS = [
     "badge": "8K Bi-Direction",
     "sku": "HSAB01",
     "tagline": "8K Bi-Direction | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB01) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB01) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7218,7 +7218,7 @@ const HOWELL_PRODUCTS = [
     "badge": "8K Bi-Direction",
     "sku": "HSAB02",
     "tagline": "8K Bi-Direction | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB02) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Bi Direction Switcher 8K 2X1 / 1X2 (HSAB02) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7258,7 +7258,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Video Capture",
     "sku": "VC0101",
     "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Video Capture Card (VC0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Video Capture Card (VC0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7298,7 +7298,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Video Capture",
     "sku": "VC0201",
     "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Video Capture Card (VC0201) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Video Capture Card (VC0201) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7337,7 +7337,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Video Capture",
     "sku": "VC0302",
     "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL HDMI Video Capture & EDID Series (VC0302) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL HDMI Video Capture & EDID Series (VC0302) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7377,7 +7377,7 @@ const HOWELL_PRODUCTS = [
     "badge": "DP EDID Emulator",
     "sku": "VD0101",
     "tagline": "DP EDID Emulator | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL 4K DP EDID Virtual Display LED (VD0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL 4K DP EDID Virtual Display LED (VD0101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7415,7 +7415,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI EDID 4K",
     "sku": "VD0201",
     "tagline": "HDMI EDID 4K | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL 4K HDMI EDID Virtual Display (VD0201) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL 4K HDMI EDID Virtual Display (VD0201) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7459,7 +7459,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI EDID LED",
     "sku": "VD0202",
     "tagline": "HDMI EDID LED | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL 4K HDMI EDID Virtual Display LED (VD0202) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL 4K HDMI EDID Virtual Display LED (VD0202) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7500,7 +7500,7 @@ const HOWELL_PRODUCTS = [
     "badge": "HDMI EDID Pass",
     "sku": "VD0301",
     "tagline": "HDMI EDID Pass | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL 4K HDMI EDID Virtual Display Passthrough (VD0301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL 4K HDMI EDID Virtual Display Passthrough (VD0301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7539,7 +7539,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Micro USB 30CM",
     "sku": "AC0601",
     "tagline": "Micro USB 30CM | 30CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Micro 5pin (PNY) (AC0601) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel USB 2.0 Am - Micro 5pin (PNY) (AC0601) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "30CM"
@@ -7574,7 +7574,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Micro 5Pin",
     "sku": "U5P101",
     "tagline": "USB Micro 5Pin | 1M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Micro 5pin (U5P101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel USB 2.0 Am - Micro 5pin (U5P101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M"
@@ -7612,7 +7612,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Printer Cable",
     "sku": "UBM102",
     "tagline": "USB Printer Cable | 1.5M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Bm (printer) (UBM102) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel USB 2.0 Am - Bm (printer) (UBM102) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1.5M"
@@ -7653,7 +7653,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Extension",
     "sku": "UMF101",
     "tagline": "USB Extension | 1M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Af (UMF101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel USB 2.0 Am - Af (UMF101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M"
@@ -7691,7 +7691,7 @@ const HOWELL_PRODUCTS = [
     "badge": "USB Mini 5Pin",
     "sku": "UMI101",
     "tagline": "USB Mini 5Pin | 1M | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Kabel USB 2.0 Am - Mini 5pin (UMI101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Kabel USB 2.0 Am - Mini 5pin (UMI101) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "1M"
@@ -7731,7 +7731,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Wall Socket PD 20W",
     "sku": "WS2001",
     "tagline": "Wall Socket PD 20W | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Wall Charging Socket 20W PD 1c1u (WS2001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Wall Charging Socket 20W PD 1c1u (WS2001) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7768,7 +7768,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Docking 8-in-1",
     "sku": "HUB801",
     "tagline": "Docking 8-in-1 | 15CM | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Docking Adapter Type C 8IN1 (HUB801) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Docking Adapter Type C 8IN1 (HUB801) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "15CM"
@@ -7805,7 +7805,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Docking 13-in-1",
     "sku": "DK1301",
     "tagline": "Docking 13-in-1 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Docking Adapter Type C 13IN1 (DK1301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Docking Adapter Type C 13IN1 (DK1301) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7843,7 +7843,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Docking 15-in-1",
     "sku": "DK1501",
     "tagline": "Docking 15-in-1 | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Docking Adapter Type C 15IN1 (DK1501) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Docking Adapter Type C 15IN1 (DK1501) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7880,7 +7880,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Laptop Stand",
     "sku": "LCP004",
     "tagline": "Laptop Stand | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Laptop Stand Aluminum Alloy (LCP004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Laptop Stand Aluminum Alloy (LCP004) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
@@ -7919,7 +7919,7 @@ const HOWELL_PRODUCTS = [
     "badge": "Stand + Cooling Fan",
     "sku": "LCP005",
     "tagline": "Stand + Cooling Fan | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HOWELL Laptop Stand Aluminum Alloy with Fans (LCP005) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
+    "summary": "Produk resmi HOWELL Laptop Stand Aluminum Alloy with Fans (LCP005) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
     "variants": {
       "lengths": [
         "Standard"
