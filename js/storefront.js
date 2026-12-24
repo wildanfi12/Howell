@@ -80,8 +80,7 @@
       const catId = SLUG_TO_CATEGORY[slug];
       if (catId) {
         state.activeCategory = catId;
-        state.visibleCount = getPageSize();
-        state.hasExpanded = false;
+        state.currentPage = 1;
         renderCatalog();
         if (smooth !== null) {
           setTimeout(() => scrollToSection("#catalog-section"), smooth ? 0 : 120);
@@ -93,8 +92,7 @@
       const selector = SECTION_ROUTES[norm];
       if (norm === "/produk/" && state.activeCategory !== "all") {
         state.activeCategory = "all";
-        state.visibleCount = getPageSize();
-        state.hasExpanded = false;
+        state.currentPage = 1;
         renderCatalog();
       }
       if (!selector) {
@@ -137,8 +135,8 @@
     activeCategory: "all",
     searchQuery: "",
     sortBy: "relevance",
-    visibleCount: getPageSize(),
-    hasExpanded: false,
+    currentPage: 1,
+    pageSize: getPageSize(),
     stageIndex: 0,
     stagePaused: false,
     inquiry: loadInquiry()
@@ -705,43 +703,57 @@
       return;
     }
 
-    const slice = filtered.slice(0, state.visibleCount);
+    const pageSize = getPageSize();
+    state.pageSize = pageSize;
+    const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    if (state.currentPage > totalPages) state.currentPage = totalPages;
+    if (state.currentPage < 1) state.currentPage = 1;
+
+    const startIdx = (state.currentPage - 1) * pageSize;
+    const slice = filtered.slice(startIdx, startIdx + pageSize);
     grid.innerHTML = slice.map(p => createProductCardHtml(p)).join("");
 
     if (moreWrap) {
-      const remaining = filtered.length - slice.length;
-      if (remaining > 0) {
-        moreWrap.innerHTML = `
-          <button type="button" class="btn-outline-pill" id="btn-load-more">${escapeHtml(d && d.ui ? d.ui.loadMore(remaining) : `Lihat Lebih Banyak (${remaining} tersisa)`)}</button>
-          <button type="button" class="btn-dark-pill" id="btn-show-all">${escapeHtml(d && d.ui ? d.ui.showAll(filtered.length) : `Tampilkan Semua (${filtered.length})`)}</button>`;
-        document.getElementById("btn-load-more").addEventListener("click", () => {
-          state.visibleCount += getPageSize();
-          state.hasExpanded = true;
-          renderCatalog();
-        });
-        document.getElementById("btn-show-all").addEventListener("click", () => {
-          state.visibleCount = filtered.length;
-          state.hasExpanded = true;
-          renderCatalog();
-        });
-      } else if (filtered.length > getPageSize()) {
-        moreWrap.innerHTML = `<button type="button" class="btn-outline-pill" id="btn-collapse">${escapeHtml((d && d.ui && d.ui.collapse) || "Ringkas Kembali")}</button>`;
-        document.getElementById("btn-collapse").addEventListener("click", () => {
-          state.visibleCount = getPageSize();
-          state.hasExpanded = false;
-          renderCatalog();
-          scrollToSection("#catalog-section");
-        });
-      } else {
+      if (totalPages <= 1) {
         moreWrap.innerHTML = "";
+      } else {
+        const windowSize = 5;
+        let startPage = Math.max(1, state.currentPage - Math.floor(windowSize / 2));
+        let endPage = startPage + windowSize - 1;
+        if (endPage > totalPages) {
+          endPage = totalPages;
+          startPage = Math.max(1, endPage - windowSize + 1);
+        }
+
+        const btns = [];
+        if (state.currentPage > 1) {
+          btns.push(`<button type="button" class="catalog-page-btn" data-page="${state.currentPage - 1}" aria-label="Halaman sebelumnya">&laquo;</button>`);
+        }
+        for (let p = startPage; p <= endPage; p++) {
+          const active = p === state.currentPage;
+          btns.push(`<button type="button" class="catalog-page-btn${active ? " is-active" : ""}" data-page="${p}"${active ? ' aria-current="page"' : ""} aria-label="Halaman ${p}">${p}</button>`);
+        }
+        if (state.currentPage < totalPages) {
+          btns.push(`<button type="button" class="catalog-page-btn" data-page="${state.currentPage + 1}" aria-label="Halaman berikutnya">&raquo;</button>`);
+        }
+
+        moreWrap.innerHTML = `<nav class="catalog-pagination-list" aria-label="Navigasi halaman produk">${btns.join("")}</nav>`;
+        moreWrap.querySelectorAll(".catalog-page-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const next = Number(btn.getAttribute("data-page"));
+            if (!next || next === state.currentPage) return;
+            state.currentPage = next;
+            renderCatalog();
+            scrollToSection("#catalog-section");
+          });
+        });
       }
     }
   }
 
   function applyCategoryFilter(catId, shouldScroll, skipHistory) {
     state.activeCategory = catId || "all";
-    state.visibleCount = getPageSize();
-    state.hasExpanded = false;
+    state.currentPage = 1;
     closeDropdown();
     closeMobileDrawer();
     renderCatalog();
@@ -753,8 +765,7 @@
     state.activeCategory = "all";
     state.searchQuery = "";
     state.sortBy = "relevance";
-    state.visibleCount = getPageSize();
-    state.hasExpanded = false;
+    state.currentPage = 1;
     const headInput = document.getElementById("header-search-input");
     const mobInput = document.getElementById("mobile-search-input");
     const sortSelect = document.getElementById("catalog-sort-select");
@@ -1062,8 +1073,7 @@
     let searchTimer = null;
     const syncSearch = val => {
       state.searchQuery = val;
-      state.visibleCount = getPageSize();
-      state.hasExpanded = false;
+      state.currentPage = 1;
       if (headInput && document.activeElement !== headInput) headInput.value = val;
       if (mobInput && document.activeElement !== mobInput) mobInput.value = val;
       clearTimeout(searchTimer);
@@ -1077,8 +1087,7 @@
       headForm.addEventListener("submit", e => {
         e.preventDefault();
         state.searchQuery = headInput ? headInput.value : "";
-        state.visibleCount = getPageSize();
-        state.hasExpanded = false;
+        state.currentPage = 1;
         renderCatalog();
         scrollToSection("#catalog-section");
       });
@@ -1088,8 +1097,7 @@
       mobForm.addEventListener("submit", e => {
         e.preventDefault();
         state.searchQuery = mobInput ? mobInput.value : "";
-        state.visibleCount = getPageSize();
-        state.hasExpanded = false;
+        state.currentPage = 1;
         renderCatalog();
         scrollToSection("#catalog-section");
       });
@@ -1255,12 +1263,10 @@
     window.addEventListener("resize", () => {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
-        if (!state.hasExpanded) {
-          const nextSize = getPageSize();
-          if (state.visibleCount !== nextSize) {
-            state.visibleCount = nextSize;
-            renderCatalog();
-          }
+        const nextSize = getPageSize();
+        if (nextSize !== state.pageSize) {
+          state.pageSize = nextSize;
+          renderCatalog();
         }
       }, 200);
     }, { passive: true });

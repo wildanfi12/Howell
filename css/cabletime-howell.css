@@ -1248,7 +1248,56 @@ input:disabled {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 26px;
+  margin-top: 28px;
+}
+
+.catalog-pagination-list {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.catalog-page-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--hw-border);
+  background: var(--hw-bg-white);
+  color: var(--hw-ink);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.catalog-page-btn:hover {
+  border-color: var(--hw-obsidian);
+  color: var(--hw-obsidian);
+}
+
+.catalog-page-btn.is-active {
+  border-color: var(--hw-obsidian);
+  border-width: 1.5px;
+  font-weight: 800;
+  color: var(--hw-obsidian);
+  background: var(--hw-bg-white);
+}
+
+@media (max-width: 680px) {
+  .catalog-pagination-list {
+    gap: 8px;
+  }
+  .catalog-page-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 13px;
+  }
 }
 
 .catalog-empty {
