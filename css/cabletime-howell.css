@@ -3049,8 +3049,8 @@ input:disabled {
 
 .brand-story-media-grid--single {
   grid-template-columns: minmax(0, 1fr);
-  max-width: 1080px;
-  margin: 0 auto;
+  max-width: none;
+  width: 100%;
 }
 
 .brand-story-video-frame {
