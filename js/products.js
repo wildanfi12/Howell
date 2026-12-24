@@ -6192,7 +6192,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12 & 24 Bulan Resmi"
     },
     "description": "HOWELL Adapter Type C to Ethernet 100Mbps (ABS) (CEA001) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
-    "image": "assets/products/new/cea001.webp",
+    "image": "assets/products/new/cea001-main.webp",
     "gallery": [
       "assets/products/gallery/hw-new-cea001/cea001-02.webp",
       "assets/products/gallery/hw-new-cea001/cea001-03.webp",
@@ -6227,7 +6227,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12 & 24 Bulan Resmi"
     },
     "description": "HOWELL Adapter Type C to Ethernet Gigabit (ABS) (CEA002) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
-    "image": "assets/products/new/cea002.webp",
+    "image": "assets/products/new/cea002-main.webp",
     "gallery": [
       "assets/products/gallery/hw-new-cea002/cea002-02.webp",
       "assets/products/gallery/hw-new-cea002/cea002-03.webp",
@@ -7562,7 +7562,7 @@ const HOWELL_PRODUCTS = [
       "Warranty": "12 & 24 Bulan Resmi"
     },
     "description": "HOWELL Kabel USB 2.0 Am - Micro 5pin (PNY) (AC0601) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
-    "image": "assets/products/new/ac0601.webp",
+    "image": "assets/products/new/ac0601-main.webp",
     "gallery": [
       "assets/products/gallery/hw-new-ac0601/ac0601-02.webp",
       "assets/products/gallery/hw-new-ac0601/ac0601-03.webp",
