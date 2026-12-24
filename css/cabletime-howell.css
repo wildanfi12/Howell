@@ -22,7 +22,7 @@
   --hw-border-light: #EEF0F3;
   --hw-radius-card: 8px;
   --hw-radius-img: 0px;
-  --hw-radius-pill: 6px;
+  --hw-radius-pill: 999px;
   --hw-max-width: 100%;
   --hw-shadow-card: none;
   --hw-shadow-hover: 0 10px 24px rgba(17, 19, 24, 0.08);
@@ -294,7 +294,7 @@ input:disabled {
   align-items: center;
   background: #F4F5F7;
   border: 1.5px solid #D8DCE3;
-  border-radius: 8px;
+  border-radius: 999px;
   overflow: hidden;
   transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -310,7 +310,7 @@ input:disabled {
   height: 100%;
   border: 0;
   background: transparent;
-  padding: 0 14px 0 16px;
+  padding: 0 14px 0 18px;
   font-size: 13px;
   font-weight: 500;
   color: var(--hw-ink);
@@ -322,7 +322,7 @@ input:disabled {
 
 .header-search-submit {
   height: 100%;
-  padding: 0 18px;
+  padding: 0 20px;
   border: 0;
   background: var(--hw-yellow);
   color: var(--hw-obsidian);
@@ -369,10 +369,10 @@ input:disabled {
 
 .header-action-link--inquiry {
   height: 42px;
-  border-radius: 8px;
+  border-radius: 999px;
   background: var(--hw-obsidian);
   color: #FFFFFF;
-  padding: 0 16px 0 12px;
+  padding: 0 16px 0 14px;
 }
 .header-action-link--inquiry:hover {
   background: #232733;
@@ -416,7 +416,7 @@ input:disabled {
   height: 42px;
   padding: 3px;
   gap: 2px;
-  border-radius: 8px;
+  border-radius: 999px;
   background: #F4F5F7;
   border: 1px solid var(--hw-border);
   flex-shrink: 0;
@@ -428,7 +428,7 @@ input:disabled {
   gap: 4px;
   padding: 4px;
   margin: 4px 12px 12px;
-  border-radius: 6px;
+  border-radius: 999px;
   background: #F4F5F7;
   border: 1px solid var(--hw-border);
 }
@@ -442,9 +442,9 @@ input:disabled {
   align-items: center;
   justify-content: center;
   height: 100%;
-  padding: 0 9px;
+  padding: 0 11px;
   border: 0;
-  border-radius: 6px;
+  border-radius: 999px;
   background: transparent;
   color: var(--hw-text-muted);
   font-family: inherit;
@@ -705,7 +705,7 @@ input:disabled {
   z-index: 8;
   width: 42px;
   height: 42px;
-  border-radius: 6px;
+  border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.24);
   background: rgba(11, 12, 14, 0.55);
   color: #FFFFFF;
@@ -1577,8 +1577,8 @@ input:disabled {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
-  border-radius: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
   border: 1px solid var(--hw-border);
   background: var(--hw-bg-white);
   font-size: 12px;
@@ -2241,8 +2241,8 @@ input:disabled {
 .pdp-variant-btn {
   min-width: 64px;
   height: 40px;
-  padding: 0 14px;
-  border-radius: 6px;
+  padding: 0 16px;
+  border-radius: 999px;
   border: 1.5px solid var(--hw-border);
   background: var(--hw-bg-white);
   color: var(--hw-ink);
@@ -3559,9 +3559,9 @@ a.contact-meta-value:hover {
 .contact-field select,
 .contact-field textarea {
   width: 100%;
-  padding: 11px 13px;
+  padding: 11px 18px;
   border: 1px solid var(--hw-border);
-  border-radius: 6px;
+  border-radius: 999px;
   background: #FFFFFF;
   color: var(--hw-ink);
   font-family: inherit;
@@ -3580,6 +3580,8 @@ a.contact-meta-value:hover {
 .contact-field textarea {
   resize: vertical;
   min-height: 108px;
+  border-radius: 16px;
+  padding: 12px 16px;
 }
 
 .contact-submit-btn {
@@ -3626,9 +3628,9 @@ a.contact-meta-value:hover {
   align-items: center;
   gap: 8px;
   height: 48px;
-  padding: 0 18px;
+  padding: 0 20px;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 8px;
+  border-radius: 999px;
   background: var(--hw-obsidian);
   color: #FFFFFF;
   font-family: inherit;
@@ -3821,8 +3823,8 @@ a.contact-meta-value:hover {
 .hw-bot-action-link {
   display: inline-flex;
   align-items: center;
-  padding: 6px 11px;
-  border-radius: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
   background: var(--hw-yellow);
   color: var(--hw-obsidian);
   font-size: 12px;
@@ -3836,9 +3838,9 @@ a.contact-meta-value:hover {
 .hw-bot-inline-link {
   display: inline-flex;
   align-items: center;
-  padding: 1px 8px;
+  padding: 1px 9px;
   margin: 1px 2px;
-  border-radius: 5px;
+  border-radius: 999px;
   background: var(--hw-yellow);
   color: var(--hw-obsidian);
   font-size: 12px;
@@ -3866,8 +3868,8 @@ a.contact-meta-value:hover {
 }
 .hw-bot-chip {
   flex-shrink: 0;
-  padding: 5px 10px;
-  border-radius: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
   border: 1px solid var(--hw-border);
   background: #FFFFFF;
   color: var(--hw-ink);
@@ -3893,9 +3895,9 @@ a.contact-meta-value:hover {
   flex: 1;
   min-width: 0;
   height: 38px;
-  padding: 0 11px;
+  padding: 0 14px;
   border: 1px solid var(--hw-border);
-  border-radius: 6px;
+  border-radius: 999px;
   font-family: inherit;
   font-size: 13px;
   color: var(--hw-ink);
@@ -3906,9 +3908,9 @@ a.contact-meta-value:hover {
 }
 .hw-bot-send {
   height: 38px;
-  padding: 0 14px;
+  padding: 0 16px;
   border: 0;
-  border-radius: 6px;
+  border-radius: 999px;
   background: var(--hw-yellow);
   color: var(--hw-obsidian);
   font-family: inherit;
