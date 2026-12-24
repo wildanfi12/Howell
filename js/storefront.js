@@ -415,13 +415,13 @@
       if (videoGrid) {
         const valid = data.brandVideos
           .map(v => {
-            const embed = (v && v.embedUrl && /^https:\/\/(iframe\.mediadelivery\.net|www\.youtube(?:-nocookie)?\.com|drive\.google\.com)\//i.test(v.embedUrl))
+            const rawEmbed = (v && v.embedUrl && /^https:\/\/(iframe\.mediadelivery\.net|www\.youtube(?:-nocookie)?\.com|drive\.google\.com)\//i.test(v.embedUrl))
               ? v.embedUrl
               : parseVideoEmbed(v && v.url);
-            if (!embed) return null;
+            if (!rawEmbed) return null;
             return {
               title: v.title || "Video Brand HOWELL",
-              embedUrl: embed,
+              embedUrl: enforceMutedEmbed(rawEmbed),
               orientation: v.orientation === "portrait" ? "portrait" : "landscape"
             };
           })
@@ -441,6 +441,23 @@
             .join("");
         }
       }
+    }
+  }
+
+  function enforceMutedEmbed(url) {
+    try {
+      const u = new URL(url);
+      if (/mediadelivery\.net$/i.test(u.hostname)) {
+        u.searchParams.set("muted", "true");
+        u.searchParams.set("autoplay", "true");
+        u.searchParams.set("loop", "true");
+      } else if (/youtube(?:-nocookie)?\.com$/i.test(u.hostname)) {
+        u.searchParams.set("mute", "1");
+        u.searchParams.set("autoplay", "1");
+      }
+      return u.toString();
+    } catch {
+      return url;
     }
   }
 

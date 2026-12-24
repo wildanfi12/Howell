@@ -445,6 +445,22 @@
     return null;
   }
 
+  function toAdminPreviewUrl(embedUrl) {
+    try {
+      const u = new URL(embedUrl);
+      if (/mediadelivery\.net$/i.test(u.hostname)) {
+        u.searchParams.set("autoplay", "false");
+        u.searchParams.set("muted", "true");
+      } else if (/youtube(?:-nocookie)?\.com$/i.test(u.hostname)) {
+        u.searchParams.set("autoplay", "0");
+        u.searchParams.set("mute", "1");
+      }
+      return u.toString();
+    } catch {
+      return embedUrl;
+    }
+  }
+
   function renderVideosEditor() {
     const wrap = $("videos-editor-list");
     if (!wrap) return;
@@ -461,7 +477,7 @@
           ? `<span class="video-provider-badge">${escapeHtml(parsed.providerLabel)}</span>`
           : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
         const previewInner = parsed
-          ? `<iframe src="${escapeHtml(parsed.embedUrl)}" title="${escapeHtml(v.title || `Video ${i + 1}`)}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
+          ? `<iframe src="${escapeHtml(toAdminPreviewUrl(parsed.embedUrl))}" title="${escapeHtml(v.title || `Video ${i + 1}`)}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
           : `<div class="video-preview-empty">Tempel link valid dari Bunny Stream, YouTube, atau Google Drive untuk melihat preview.</div>`;
         return `
           <div class="video-row" data-video-idx="${i}">
@@ -1042,7 +1058,7 @@
         if (previewWrap) {
           previewWrap.classList.toggle("video-preview--portrait", !!isPortrait);
           previewWrap.innerHTML = parsed
-            ? `<iframe src="${escapeHtml(parsed.embedUrl)}" title="${escapeHtml((titleInp && titleInp.value) || "Preview Video")}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
+            ? `<iframe src="${escapeHtml(toAdminPreviewUrl(parsed.embedUrl))}" title="${escapeHtml((titleInp && titleInp.value) || "Preview Video")}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
             : `<div class="video-preview-empty">Tempel link valid dari Bunny Stream, YouTube, atau Google Drive untuk melihat preview.</div>`;
         }
         if (badgeWrap) {
