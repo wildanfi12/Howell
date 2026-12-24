@@ -765,7 +765,7 @@ const HOWELL_CATEGORIES = [
     "id": "adapter",
     "name": "Adapter, Switch & Splitter",
     "icon": "cpu",
-    "count": 45,
+    "count": 44,
     "desc": "Multi-port Display Converters, Audio Splitters, Switch & Signal Converters"
   },
   {
@@ -7371,46 +7371,6 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-new-vc0201/vc0201-07.webp",
       "assets/products/gallery/hw-new-vc0201/vc0201-08.webp",
       "assets/products/gallery/hw-new-vc0201/vc0201-09.webp"
-    ]
-  },
-  {
-    "id": "hw-new-vc0302",
-    "price": 0,
-    "name": "HOWELL HDMI Video Capture & EDID Series (VC0302)",
-    "category": "adapter",
-    "categoryName": "Adapter, Switch & Splitter",
-    "rating": 4.9,
-    "reviewsCount": 24,
-    "badge": "Video Capture",
-    "sku": "VC0302",
-    "tagline": "Video Capture | Garansi Resmi 12 & 24 Bulan",
-    "summary": "Produk resmi HOWELL HDMI Video Capture & EDID Series (VC0302) untuk kebutuhan konektivitas dan produktivitas harian maupun profesional.",
-    "variants": {
-      "lengths": [
-        "Standard"
-      ],
-      "colors": [
-        "Standard"
-      ]
-    },
-    "specs": {
-      "SKU Code": "VC0302",
-      "Spesifikasi": "Standard",
-      "Kategori": "Adapter, Switch & Splitter",
-      "Warranty": "12 & 24 Bulan Resmi"
-    },
-    "description": "HOWELL HDMI Video Capture & EDID Series (VC0302) merupakan lini resmi PT Howell Niaga Indonesia dengan kualitas material standar profesional dan dukungan garansi resmi.",
-    "image": "assets/products/new/vc0302.webp",
-    "gallery": [
-      "assets/products/gallery/hw-new-vc0302/vc0302-02.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-03.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-04.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-05.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-06.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-07.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-08.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-09.webp",
-      "assets/products/gallery/hw-new-vc0302/vc0302-10.webp"
     ]
   },
   {
