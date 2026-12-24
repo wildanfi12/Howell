@@ -765,7 +765,7 @@ const HOWELL_CATEGORIES = [
     "id": "adapter",
     "name": "Adapter, Switch & Splitter",
     "icon": "cpu",
-    "count": 46,
+    "count": 45,
     "desc": "Multi-port Display Converters, Audio Splitters, Switch & Signal Converters"
   },
   {
@@ -2715,9 +2715,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Computer Acc",
     "rating": 4.8,
     "reviewsCount": 145,
-    "badge": "USB0206",
+    "badge": "USB 3.2 Optic",
     "sku": "USB0206",
-    "tagline": "USB0206 | 30M | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB 3.2 Optic | 30M | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB 3.2 AM - AF (optic) (USB0206) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -3192,9 +3192,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 230,
-    "badge": "AC02",
+    "badge": "USB-A to C 2A",
     "sku": "AC02",
-    "tagline": "AC02 | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB-A to C 2A | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB Type A to C 2A (1PACK = 2PCS) (AC02) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -3228,9 +3228,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Gadget Acc",
     "rating": 4.8,
     "reviewsCount": 180,
-    "badge": "AC03",
+    "badge": "USB-A to C 3A",
     "sku": "AC03",
-    "tagline": "AC03 | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB-A to C 3A | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB Type A to C 3A Black (1.2 Meter) (AC03) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -3264,9 +3264,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 310,
-    "badge": "AC04",
+    "badge": "USB-A to C 3A",
     "sku": "AC04",
-    "tagline": "AC04 | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB-A to C 3A | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB Type A to C 3A Green (1.2 Meter) (AC04) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -3300,9 +3300,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 275,
-    "badge": "AC05",
+    "badge": "USB 3.2 A to C",
     "sku": "AC05",
-    "tagline": "AC05 | 30CM, 90CM, 1M, 1.8M, 3M | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB 3.2 A to C | 30CM, 90CM, 1M, 1.8M, 3M | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB 3.2 AM - CM (AC05) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -3356,9 +3356,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 195,
-    "badge": "CC01",
+    "badge": "USB-C to C 3A",
     "sku": "CC01",
-    "tagline": "CC01 | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB-C to C 3A | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB Type C to C 3A Black (1.2 Meter) (CC01) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -3391,9 +3391,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 180,
-    "badge": "CC02",
+    "badge": "USB-C to C 3A",
     "sku": "CC02",
-    "tagline": "CC02 | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "USB-C to C 3A | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel USB Type C to C 3A Green (1.2 Meter) (CC02) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -4054,34 +4054,6 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-adp-001/adp001-10.webp",
       "assets/products/gallery/hw-adp-001/adp001-11.webp"
     ]
-  },
-  {
-    "id": "hw-adp-series",
-    "price": 35000,
-    "name": "HOWELL High-Precision Display & Audio Adapter Series (ADP002 - ADP013)",
-    "category": "adapter",
-    "categoryName": "Adapter, Switch & Splitter",
-    "rating": 5,
-    "reviewsCount": 180,
-    "badge": "Adapter Series",
-    "sku": "ADP002 - ADP013",
-    "tagline": "Complete Adapter Series | Display & Audio | Gold Plated",
-    "summary": "Professional grade display and interconnect adapters from ADP002 through ADP013.",
-    "variants": {
-      "lengths": [
-        "Universal"
-      ],
-      "colors": [
-        "Gold / Black"
-      ]
-    },
-    "specs": {
-      "SKU Series": "ADP002 to ADP013",
-      "Material": "High Impact PVC + Gold Pins",
-      "Warranty": "12-Month Warranty"
-    },
-    "description": "Versatile adapter selection covering HDMI, DVI, VGA, and DisplayPort requirements.",
-    "image": "assets/products/adapter/ADP002 - ADP013.webp"
   },
   {
     "id": "hw-adp-002",
@@ -5284,9 +5256,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 160,
-    "badge": "ADP031",
+    "badge": "RJ45 Splitter",
     "sku": "ADP031",
-    "tagline": "ADP031 | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "RJ45 Splitter | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Splitter RJ45 1X2 (ADP031) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
@@ -5827,9 +5799,9 @@ const HOWELL_PRODUCTS = [
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.8,
     "reviewsCount": 135,
-    "badge": "DP1203",
+    "badge": "Mini DP 4K",
     "sku": "DP1203",
-    "tagline": "DP1203 | 2M | Garansi Resmi 12 & 24 Bulan",
+    "tagline": "Mini DP 4K | 2M | Garansi Resmi 12 & 24 Bulan",
     "summary": "Produk resmi HOWELL Kabel Mini DP - Mini DP 4K (DP1203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [

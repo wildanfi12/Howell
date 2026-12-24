@@ -114,14 +114,14 @@
     { id: "hw-patch-cat8-flat-yellow", tag: "LAN Cat 8" },
     { id: "hw-dp-16k-dp0403", tag: "DisplayPort" },
     { id: "hw-dvi-fo-20m", tag: "DVI Fiber Optic" }, // 1 produk slow moving (high-value optic B2B)
-    { id: "hw-charger-gan-65w", tag: "Charger GaN 65W" }
+    { id: "hw-acc-hwc04", tag: "Charger PD 65W" }
   ];
 
   // Produk Baru / New Arrival
   const NEW_PRODUCT_IDS = [
     "hw-dp-16k-dp0403",
     "hw-hdmi-8k-pro-h2303",
-    "hw-charger-gan-65w",
+    "hw-acc-hwc04",
     "hw-adp-038"
   ];
 
@@ -130,7 +130,7 @@
     "hw-hdmi-8k-gold-h0403",
     "hw-patch-cat8-flat-yellow",
     "hw-dp-16k-dp0403",
-    "hw-charger-gan-65w"
+    "hw-acc-hwc04"
   ];
 
   const state = {
