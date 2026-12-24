@@ -2993,6 +2993,10 @@ input:disabled {
   align-items: start;
 }
 
+.brand-story-media-grid[hidden] {
+  display: none;
+}
+
 .brand-story-media-grid--single {
   grid-template-columns: minmax(0, 1fr);
   max-width: 1080px;

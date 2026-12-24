@@ -411,7 +411,7 @@
     }
 
     if (Array.isArray(data.brandVideos)) {
-      const videoGrid = document.getElementById("brand-story-media-grid");
+      const videoGrid = document.getElementById("brand-story-media-grid") || document.querySelector("#brand-story-section .brand-story-media-grid");
       if (videoGrid) {
         const valid = data.brandVideos
           .map(v => {
@@ -445,23 +445,27 @@
   }
 
   function parseVideoEmbed(rawUrl) {
-    const s = String(rawUrl || "").trim();
+    let s = String(rawUrl || "").trim();
     if (!s) return "";
-    const bunny = s.match(/^https?:\/\/(?:player|iframe)\.mediadelivery\.net\/(?:play|embed)\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i);
+    const iframeSrc = s.match(/<iframe[^>]*\bsrc=["']([^"']+)["']/i);
+    if (iframeSrc) s = iframeSrc[1].trim();
+    const bunny =
+      s.match(/^https?:\/\/(?:player|iframe)\.mediadelivery\.net\/(?:play|embed)\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i) ||
+      s.match(/^https?:\/\/video\.bunnycdn\.com\/play\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i);
     if (bunny) {
       return `https://iframe.mediadelivery.net/embed/${bunny[1]}/${bunny[2]}?autoplay=true&loop=true&muted=true&preload=true&responsive=true`;
     }
     const ytMatch =
       s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/watch\?(?:[^#]*&)?v=([a-zA-Z0-9_-]{6,20})/i) ||
       s.match(/^https?:\/\/youtu\.be\/([a-zA-Z0-9_-]{6,20})/i) ||
-      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/shorts\/([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/(?:shorts|live)\/([a-zA-Z0-9_-]{6,20})/i) ||
       s.match(/^https?:\/\/(?:www\.|m\.)?youtube(?:-nocookie)?\.com\/embed\/([a-zA-Z0-9_-]{6,20})/i);
     if (ytMatch) {
       const id = ytMatch[1];
       return `https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&rel=0&playsinline=1`;
     }
     const gdMatch =
-      s.match(/^https?:\/\/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]{10,})/i) ||
+      s.match(/^https?:\/\/drive\.google\.com\/(?:u\/\d+\/)?file\/d\/([a-zA-Z0-9_-]{10,})/i) ||
       s.match(/^https?:\/\/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([a-zA-Z0-9_-]{10,})/i);
     if (gdMatch) {
       return `https://drive.google.com/file/d/${gdMatch[1]}/preview`;

@@ -401,36 +401,44 @@
 
   // ── Brand Videos Editor (Bunny Stream / YouTube / Google Drive) ───────────
   function parseVideoUrl(rawUrl) {
-    const s = String(rawUrl || "").trim();
+    let s = String(rawUrl || "").trim();
     if (!s) return null;
-    const bunny = s.match(/^https?:\/\/(?:player|iframe)\.mediadelivery\.net\/(?:play|embed)\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i);
+    const iframeSrc = s.match(/<iframe[^>]*\bsrc=["']([^"']+)["']/i);
+    if (iframeSrc) s = iframeSrc[1].trim();
+
+    const bunny =
+      s.match(/^https?:\/\/(?:player|iframe)\.mediadelivery\.net\/(?:play|embed)\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i) ||
+      s.match(/^https?:\/\/video\.bunnycdn\.com\/play\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i);
     if (bunny) {
       return {
         provider: "bunny",
         providerLabel: "Bunny Stream",
+        url: s,
         embedUrl: `https://iframe.mediadelivery.net/embed/${bunny[1]}/${bunny[2]}?autoplay=true&loop=true&muted=true&preload=true&responsive=true`
       };
     }
     const ytMatch =
       s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/watch\?(?:[^#]*&)?v=([a-zA-Z0-9_-]{6,20})/i) ||
       s.match(/^https?:\/\/youtu\.be\/([a-zA-Z0-9_-]{6,20})/i) ||
-      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/shorts\/([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/(?:shorts|live)\/([a-zA-Z0-9_-]{6,20})/i) ||
       s.match(/^https?:\/\/(?:www\.|m\.)?youtube(?:-nocookie)?\.com\/embed\/([a-zA-Z0-9_-]{6,20})/i);
     if (ytMatch) {
       const id = ytMatch[1];
       return {
         provider: "youtube",
         providerLabel: "YouTube",
+        url: s,
         embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&rel=0&playsinline=1`
       };
     }
     const gdMatch =
-      s.match(/^https?:\/\/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]{10,})/i) ||
+      s.match(/^https?:\/\/drive\.google\.com\/(?:u\/\d+\/)?file\/d\/([a-zA-Z0-9_-]{10,})/i) ||
       s.match(/^https?:\/\/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([a-zA-Z0-9_-]{10,})/i);
     if (gdMatch) {
       return {
         provider: "gdrive",
         providerLabel: "Google Drive",
+        url: s,
         embedUrl: `https://drive.google.com/file/d/${gdMatch[1]}/preview`
       };
     }
@@ -504,18 +512,27 @@
 
   async function saveVideos() {
     syncVideosToState();
+    const filled = (state.siteConfig.brandVideos || []).filter(v => String(v && v.url || "").trim() !== "");
+    for (let i = 0; i < filled.length; i++) {
+      const parsed = parseVideoUrl(filled[i].url);
+      if (!parsed) {
+        showToast(`Video #${i + 1}: link URL belum valid. Gunakan link Bunny Stream, YouTube, atau Google Drive.`, true);
+        return;
+      }
+      filled[i].url = parsed.url || filled[i].url;
+    }
     const btn = $("save-videos-btn");
     if (btn) btn.disabled = true;
     try {
       const res = await apiFetch("/admin/videos", {
         method: "PUT",
-        body: { brandVideos: state.siteConfig.brandVideos || [] }
+        body: { brandVideos: filled }
       });
       state.siteConfig = res.siteConfig || state.siteConfig;
       state.siteConfig.brandVideos = res.brandVideos || [];
       try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
       renderVideosEditor();
-      showToast("Daftar video berhasil disimpan & langsung live!");
+      showToast(`${state.siteConfig.brandVideos.length} video berhasil disimpan & langsung live di website!`);
     } catch (err) {
       showToast(err.message || "Gagal menyimpan daftar video.", true);
     } finally {
@@ -1034,6 +1051,29 @@
             : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
         }
       };
+
+      let previewDebounce = null;
+      const updateVideoBadgeOnly = row => {
+        const urlInp = row.querySelector('[data-video-field="url"]');
+        const badgeWrap = row.querySelector("[data-video-badge]");
+        const parsed = parseVideoUrl(urlInp ? urlInp.value : "");
+        if (badgeWrap) {
+          badgeWrap.innerHTML = parsed
+            ? `<span class="video-provider-badge">${escapeHtml(parsed.providerLabel)}</span>`
+            : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
+        }
+      };
+
+      videosListEl.addEventListener("input", e => {
+        const row = e.target.closest("[data-video-idx]");
+        if (!row) return;
+        syncVideosToState();
+        if (e.target.matches('[data-video-field="url"]')) {
+          updateVideoBadgeOnly(row);
+          clearTimeout(previewDebounce);
+          previewDebounce = setTimeout(() => refreshVideoRowPreview(row), 350);
+        }
+      });
 
       videosListEl.addEventListener("change", e => {
         const row = e.target.closest("[data-video-idx]");
