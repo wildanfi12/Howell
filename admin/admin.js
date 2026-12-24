@@ -18,6 +18,7 @@
       offerBanners: [],
       heroShowcaseSlots: [],
       newProductIds: [],
+      brandVideos: [],
       updatedAt: ""
     },
     categories: [],
@@ -36,6 +37,7 @@
   const TAB_META = {
     overview: ["Ringkasan", "Perubahan langsung aktif di website dan Bot AI."],
     banners: ["Banner Website (3680×1152)", "Edit dan crop banner hero (rasio 3680×1152) serta banner penawaran B2B."],
+    videos: ["Video Brand", "Tambahkan atau ganti video website dari link Bunny Stream, YouTube, atau Google Drive."],
     products: ["Kelola Produk", "Tambah, edit, hapus produk beserta foto (auto-sync ke Bot AI)."],
     showcase: ["Hero & Produk Baru", "Atur produk unggulan dan baris Produk Baru di halaman depan."],
     bot: ["Bot AI & Akun Admin", "Perbarui pengetahuan Bot AI serta keamanan akun admin."]
@@ -153,6 +155,7 @@
 
     renderOverview();
     renderBannersEditor();
+    renderVideosEditor();
     renderCategoryOptions();
     renderProductsTable();
     renderShowcaseEditor();
@@ -393,6 +396,130 @@
       showToast(err.message || "Gagal menyimpan banner.", true);
     } finally {
       btns.forEach(b => { if (b) b.disabled = false; });
+    }
+  }
+
+  // ── Brand Videos Editor (Bunny Stream / YouTube / Google Drive) ───────────
+  function parseVideoUrl(rawUrl) {
+    const s = String(rawUrl || "").trim();
+    if (!s) return null;
+    const bunny = s.match(/^https?:\/\/(?:player|iframe)\.mediadelivery\.net\/(?:play|embed)\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i);
+    if (bunny) {
+      return {
+        provider: "bunny",
+        providerLabel: "Bunny Stream",
+        embedUrl: `https://iframe.mediadelivery.net/embed/${bunny[1]}/${bunny[2]}?autoplay=true&loop=true&muted=true&preload=true&responsive=true`
+      };
+    }
+    const ytMatch =
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/watch\?(?:[^#]*&)?v=([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/youtu\.be\/([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/shorts\/([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube(?:-nocookie)?\.com\/embed\/([a-zA-Z0-9_-]{6,20})/i);
+    if (ytMatch) {
+      const id = ytMatch[1];
+      return {
+        provider: "youtube",
+        providerLabel: "YouTube",
+        embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&rel=0&playsinline=1`
+      };
+    }
+    const gdMatch =
+      s.match(/^https?:\/\/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]{10,})/i) ||
+      s.match(/^https?:\/\/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([a-zA-Z0-9_-]{10,})/i);
+    if (gdMatch) {
+      return {
+        provider: "gdrive",
+        providerLabel: "Google Drive",
+        embedUrl: `https://drive.google.com/file/d/${gdMatch[1]}/preview`
+      };
+    }
+    return null;
+  }
+
+  function renderVideosEditor() {
+    const wrap = $("videos-editor-list");
+    if (!wrap) return;
+    const list = Array.isArray(state.siteConfig.brandVideos) ? state.siteConfig.brandVideos : [];
+    if (list.length === 0) {
+      wrap.innerHTML = `<div class="video-row" style="grid-template-columns:1fr;text-align:center;color:#5b6374;">Belum ada video. Klik <strong>+ Tambah Video</strong> untuk menambahkan link Bunny Stream, YouTube, atau Google Drive.</div>`;
+      return;
+    }
+    wrap.innerHTML = list
+      .map((v, i) => {
+        const parsed = parseVideoUrl(v.url);
+        const isPortrait = v.orientation === "portrait";
+        const badgeHtml = parsed
+          ? `<span class="video-provider-badge">${escapeHtml(parsed.providerLabel)}</span>`
+          : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
+        const previewInner = parsed
+          ? `<iframe src="${escapeHtml(parsed.embedUrl)}" title="${escapeHtml(v.title || `Video ${i + 1}`)}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
+          : `<div class="video-preview-empty">Tempel link valid dari Bunny Stream, YouTube, atau Google Drive untuk melihat preview.</div>`;
+        return `
+          <div class="video-row" data-video-idx="${i}">
+            <div class="video-preview${isPortrait ? " video-preview--portrait" : ""}" data-video-preview>${previewInner}</div>
+            <div class="banner-controls">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                <strong>Video #${i + 1}</strong>
+                <span data-video-badge>${badgeHtml}</span>
+              </div>
+              <div class="grid-2">
+                <label class="field">
+                  <span>Judul Video</span>
+                  <input type="text" data-video-field="title" value="${escapeHtml(v.title || "")}" maxlength="140" placeholder="Video Profil Brand HOWELL">
+                </label>
+                <label class="field">
+                  <span>Orientasi Frame</span>
+                  <select data-video-field="orientation">
+                    <option value="landscape" ${!isPortrait ? "selected" : ""}>Landscape (16:9)</option>
+                    <option value="portrait" ${isPortrait ? "selected" : ""}>Portrait (9:16)</option>
+                  </select>
+                </label>
+              </div>
+              <label class="field">
+                <span>Link URL Video (Bunny Stream / YouTube / Google Drive)</span>
+                <input type="url" data-video-field="url" value="${escapeHtml(v.url || "")}" placeholder="https://player.mediadelivery.net/play/... atau https://youtu.be/... atau https://drive.google.com/file/d/...">
+              </label>
+              <div class="banner-actions-bar">
+                <button type="button" class="btn btn-outline btn-sm" data-video-move="up" data-idx="${i}" ${i === 0 ? "disabled" : ""}>Naik</button>
+                <button type="button" class="btn btn-outline btn-sm" data-video-move="down" data-idx="${i}" ${i === list.length - 1 ? "disabled" : ""}>Turun</button>
+                <button type="button" class="btn btn-danger btn-sm" data-video-delete="${i}">Hapus</button>
+              </div>
+            </div>
+          </div>`;
+      })
+      .join("");
+  }
+
+  function syncVideosToState() {
+    document.querySelectorAll("[data-video-idx]").forEach(row => {
+      const idx = Number(row.getAttribute("data-video-idx"));
+      const item = state.siteConfig.brandVideos[idx];
+      if (!item) return;
+      row.querySelectorAll("[data-video-field]").forEach(inp => {
+        item[inp.getAttribute("data-video-field")] = inp.value.trim();
+      });
+    });
+  }
+
+  async function saveVideos() {
+    syncVideosToState();
+    const btn = $("save-videos-btn");
+    if (btn) btn.disabled = true;
+    try {
+      const res = await apiFetch("/admin/videos", {
+        method: "PUT",
+        body: { brandVideos: state.siteConfig.brandVideos || [] }
+      });
+      state.siteConfig = res.siteConfig || state.siteConfig;
+      state.siteConfig.brandVideos = res.brandVideos || [];
+      try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+      renderVideosEditor();
+      showToast("Daftar video berhasil disimpan & langsung live!");
+    } catch (err) {
+      showToast(err.message || "Gagal menyimpan daftar video.", true);
+    } finally {
+      if (btn) btn.disabled = false;
     }
   }
 
@@ -838,6 +965,85 @@
     });
     $("save-banners-btn").addEventListener("click", saveBanners);
     $("save-banners-btn-2").addEventListener("click", saveBanners);
+
+    // Brand Videos
+    const addVideoBtn = $("add-video-btn");
+    if (addVideoBtn) {
+      addVideoBtn.addEventListener("click", () => {
+        syncVideosToState();
+        if (!Array.isArray(state.siteConfig.brandVideos)) state.siteConfig.brandVideos = [];
+        if (state.siteConfig.brandVideos.length >= 6) {
+          showToast("Maksimal 6 video yang dapat ditampilkan.", true);
+          return;
+        }
+        state.siteConfig.brandVideos.push({
+          id: `brand-video-${Date.now()}`,
+          title: `Video Brand HOWELL ${state.siteConfig.brandVideos.length + 1}`,
+          url: "",
+          embedUrl: "",
+          provider: "",
+          orientation: "landscape"
+        });
+        renderVideosEditor();
+      });
+    }
+    const saveVideosBtn = $("save-videos-btn");
+    if (saveVideosBtn) saveVideosBtn.addEventListener("click", saveVideos);
+
+    const videosListEl = $("videos-editor-list");
+    if (videosListEl) {
+      videosListEl.addEventListener("click", e => {
+        const del = e.target.closest("[data-video-delete]");
+        if (del) {
+          syncVideosToState();
+          state.siteConfig.brandVideos.splice(Number(del.getAttribute("data-video-delete")), 1);
+          renderVideosEditor();
+          return;
+        }
+        const mv = e.target.closest("[data-video-move]");
+        if (mv) {
+          syncVideosToState();
+          const i = Number(mv.getAttribute("data-idx"));
+          const dir = mv.getAttribute("data-video-move") === "up" ? -1 : 1;
+          const arr = state.siteConfig.brandVideos;
+          const j = i + dir;
+          if (j >= 0 && j < arr.length) {
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+            renderVideosEditor();
+          }
+        }
+      });
+
+      const refreshVideoRowPreview = row => {
+        const urlInp = row.querySelector('[data-video-field="url"]');
+        const oriSel = row.querySelector('[data-video-field="orientation"]');
+        const titleInp = row.querySelector('[data-video-field="title"]');
+        const badgeWrap = row.querySelector("[data-video-badge]");
+        const previewWrap = row.querySelector("[data-video-preview]");
+        const parsed = parseVideoUrl(urlInp ? urlInp.value : "");
+        const isPortrait = oriSel && oriSel.value === "portrait";
+        if (previewWrap) {
+          previewWrap.classList.toggle("video-preview--portrait", !!isPortrait);
+          previewWrap.innerHTML = parsed
+            ? `<iframe src="${escapeHtml(parsed.embedUrl)}" title="${escapeHtml((titleInp && titleInp.value) || "Preview Video")}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
+            : `<div class="video-preview-empty">Tempel link valid dari Bunny Stream, YouTube, atau Google Drive untuk melihat preview.</div>`;
+        }
+        if (badgeWrap) {
+          badgeWrap.innerHTML = parsed
+            ? `<span class="video-provider-badge">${escapeHtml(parsed.providerLabel)}</span>`
+            : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
+        }
+      };
+
+      videosListEl.addEventListener("change", e => {
+        const row = e.target.closest("[data-video-idx]");
+        if (!row) return;
+        if (e.target.matches('[data-video-field="url"], [data-video-field="orientation"]')) {
+          syncVideosToState();
+          refreshVideoRowPreview(row);
+        }
+      });
+    }
 
     $("hero-banners-list").addEventListener("click", e => {
       const del = e.target.closest("[data-hero-delete]");

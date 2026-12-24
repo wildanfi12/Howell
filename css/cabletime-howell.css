@@ -2988,9 +2988,15 @@ input:disabled {
 
 .brand-story-media-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.7778fr) minmax(0, 0.5625fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
-  align-items: stretch;
+  align-items: start;
+}
+
+.brand-story-media-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 1080px;
+  margin: 0 auto;
 }
 
 .brand-story-video-frame {
@@ -3009,6 +3015,8 @@ input:disabled {
 
 .brand-story-video-frame--portrait {
   aspect-ratio: 9 / 16;
+  max-width: 360px;
+  margin: 0 auto;
 }
 
 .brand-story-video-frame iframe {

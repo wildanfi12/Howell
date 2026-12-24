@@ -409,6 +409,64 @@
         if (descEl && b.desc) descEl.textContent = b.desc;
       });
     }
+
+    if (Array.isArray(data.brandVideos)) {
+      const videoGrid = document.getElementById("brand-story-media-grid");
+      if (videoGrid) {
+        const valid = data.brandVideos
+          .map(v => {
+            const embed = (v && v.embedUrl && /^https:\/\/(iframe\.mediadelivery\.net|www\.youtube(?:-nocookie)?\.com|drive\.google\.com)\//i.test(v.embedUrl))
+              ? v.embedUrl
+              : parseVideoEmbed(v && v.url);
+            if (!embed) return null;
+            return {
+              title: v.title || "Video Brand HOWELL",
+              embedUrl: embed,
+              orientation: v.orientation === "portrait" ? "portrait" : "landscape"
+            };
+          })
+          .filter(Boolean);
+
+        if (valid.length === 0) {
+          videoGrid.hidden = true;
+          videoGrid.innerHTML = "";
+        } else {
+          videoGrid.hidden = false;
+          videoGrid.classList.toggle("brand-story-media-grid--single", valid.length === 1);
+          videoGrid.innerHTML = valid
+            .map(v => {
+              const cls = v.orientation === "portrait" ? "brand-story-video-frame--portrait" : "brand-story-video-frame--landscape";
+              return `<div class="brand-story-video-frame ${cls}"><iframe src="${escapeHtml(v.embedUrl)}" title="${escapeHtml(v.title)}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div>`;
+            })
+            .join("");
+        }
+      }
+    }
+  }
+
+  function parseVideoEmbed(rawUrl) {
+    const s = String(rawUrl || "").trim();
+    if (!s) return "";
+    const bunny = s.match(/^https?:\/\/(?:player|iframe)\.mediadelivery\.net\/(?:play|embed)\/([a-zA-Z0-9_-]+)\/([a-zA-Z0-9_-]+)/i);
+    if (bunny) {
+      return `https://iframe.mediadelivery.net/embed/${bunny[1]}/${bunny[2]}?autoplay=true&loop=true&muted=true&preload=true&responsive=true`;
+    }
+    const ytMatch =
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/watch\?(?:[^#]*&)?v=([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/youtu\.be\/([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube\.com\/shorts\/([a-zA-Z0-9_-]{6,20})/i) ||
+      s.match(/^https?:\/\/(?:www\.|m\.)?youtube(?:-nocookie)?\.com\/embed\/([a-zA-Z0-9_-]{6,20})/i);
+    if (ytMatch) {
+      const id = ytMatch[1];
+      return `https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&rel=0&playsinline=1`;
+    }
+    const gdMatch =
+      s.match(/^https?:\/\/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]{10,})/i) ||
+      s.match(/^https?:\/\/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([a-zA-Z0-9_-]{10,})/i);
+    if (gdMatch) {
+      return `https://drive.google.com/file/d/${gdMatch[1]}/preview`;
+    }
+    return "";
   }
 
   function initEditorialHero() {

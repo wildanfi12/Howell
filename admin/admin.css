@@ -579,6 +579,84 @@ html, body {
   aspect-ratio: 3680 / 1152;
 }
 
+/* ── Video Brand Editor ──────────────────────────────────────────────────── */
+.videos-editor-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.video-row {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 18px;
+  border: 1px solid var(--hw-border);
+  border-radius: 12px;
+  padding: 14px;
+  background: #fafbfc;
+  align-items: start;
+}
+
+.video-preview {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--hw-obsidian);
+  border: 1px solid var(--hw-border);
+  position: relative;
+}
+
+.video-preview--portrait {
+  aspect-ratio: 9 / 16;
+  max-width: 190px;
+  margin: 0 auto;
+}
+
+.video-preview iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.video-preview-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 14px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.video-provider-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  background: var(--hw-obsidian);
+  color: var(--hw-yellow);
+  width: fit-content;
+}
+
+.video-provider-badge.is-invalid {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+@media (max-width: 1024px) {
+  .video-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 .banner-preview img {
   width: 100%;
   height: 100%;
