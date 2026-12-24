@@ -787,16 +787,16 @@ const HOWELL_CATEGORIES = [
 const HOWELL_PRODUCTS = [
   {
     "id": "hw-patch-cat6-utp",
-    "price": 26368,
-    "name": "HOWELL Cat6 UTP Networking Patch Cable",
+    "price": 24900,
+    "name": "HOWELL Kabel UTP CAT6 (N6A02 - N6A11)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 4.9,
     "reviewsCount": 284,
-    "badge": "CAT6 Gigabit",
+    "badge": "Cat6 Gigabit",
     "sku": "N6A02 - N6A11",
-    "tagline": "1000Mbps | 250MHz | 26AWG CCA | Gold Plated RJ45",
-    "summary": "High-performance Cat6 UTP network patch cable delivering up to 1000Mbps Gigabit bandwidth.",
+    "tagline": "Cat6 Gigabit | 1M, 1.5M, 2M, 3M, 5M, 10M, 15M, 20M, 25M, 30M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel UTP CAT6 (N6A02 - N6A11) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1M",
@@ -815,13 +815,12 @@ const HOWELL_PRODUCTS = [
       ]
     },
     "specs": {
-      "SKU Series": "N6A02 to N6A11",
-      "Conductor": "CCA 26AWG Solid Core",
-      "OD": "5.8mm",
-      "Bandwidth": "1000Mbps / 250MHz",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "N6A02 - N6A11",
+      "Spesifikasi": "1M, 1.5M, 2M, 3M, 5M, 10M, 15M, 20M, 25M, 30M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Built for safer, zero-packet-loss network connectivity across offices, server racks, and home networks.",
+    "description": "HOWELL Kabel UTP CAT6 (N6A02 - N6A11) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N6A02 - N6A11.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat6-utp/n6a02_-_n6a11-01.webp",
@@ -833,20 +832,32 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-patch-cat6-utp/n6a02_-_n6a11-07.webp",
       "assets/products/gallery/hw-patch-cat6-utp/n6a02_-_n6a11-08.webp",
       "assets/products/gallery/hw-patch-cat6-utp/n6a02_-_n6a11-09.webp"
-    ]
+    ],
+    "lengthSkuMap": {
+      "1M": "N6A02",
+      "1.5M": "N6A03",
+      "2M": "N6A04",
+      "3M": "N6A05",
+      "5M": "N6A06",
+      "10M": "N6A07",
+      "15M": "N6A08",
+      "20M": "N6A09",
+      "25M": "N6A10",
+      "30M": "N6A11"
+    }
   },
   {
     "id": "hw-patch-cat8-flat-yellow",
-    "price": 86602,
-    "name": "HOWELL Flat FTP Cat8 High-Speed Cable (Yellow)",
+    "price": 93100,
+    "name": "HOWELL Kabel Flat FTP CAT8 (N8A02 - N8A08)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 5,
     "reviewsCount": 195,
-    "badge": "CAT8 40Gbps",
+    "badge": "Cat8 40Gbps",
     "sku": "N8A02 - N8A08",
-    "tagline": "40Gbps | 2GHz (2000MHz) | Pure Copper 30AWG | Flat Ribbon",
-    "summary": "Ultra-fast Cat8 FTP flat network cable supporting up to 40Gbps and 2GHz bandwidth frequency.",
+    "tagline": "Cat8 40Gbps | 1M, 1.5M, 2M, 3M, 5M, 10M, 15M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Flat FTP CAT8 (N8A02 - N8A08) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1M",
@@ -871,12 +882,12 @@ const HOWELL_PRODUCTS = [
       "15M": "N8A08"
     },
     "specs": {
-      "SKU Series": "N8A02 to N8A08",
-      "Conductor": "Pure Copper 30AWG",
-      "Speed": "40 Gbps / 2GHz",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "N8A02 - N8A08",
+      "Spesifikasi": "1M, 1.5M, 2M, 3M, 5M, 10M, 15M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Engineered for next-gen 40G infrastructure. Flat ribbon form factor easily slides under doors and carpets.",
+    "description": "HOWELL Kabel Flat FTP CAT8 (N8A02 - N8A08) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N8A02 - N8A08.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-flat-yellow/n8a02_-_n8a08-01.webp",
@@ -891,16 +902,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-patch-cat8-flat-n8c04",
-    "price": 123969,
-    "name": "HOWELL Flat FTP Cat8 Cable 3M (N8C04)",
+    "price": 135400,
+    "name": "HOWELL Kabel Flat FTP CAT8 (N8C04)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 4.9,
     "reviewsCount": 88,
-    "badge": "CAT8 3M Flat",
+    "badge": "Cat8 40Gbps",
     "sku": "N8C04",
-    "tagline": "3 Meters | 40Gbps | 2GHz | Flat Ribbon | Pure Copper",
-    "summary": "Specialized 3-meter Cat8 FTP flat network cable with 30AWG pure copper core.",
+    "tagline": "Cat8 40Gbps | 3M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Flat FTP CAT8 (N8C04) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "3M"
@@ -911,11 +922,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "N8C04",
-      "Conductor": "Pure Copper 30AWG",
-      "Speed": "40 Gbps / 2GHz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "3M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-density 3-meter flat Cat8 Ethernet cable optimized for server switches.",
+    "description": "HOWELL Kabel Flat FTP CAT8 (N8C04) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N8C04.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-flat-n8c04/n8c04-01.webp",
@@ -930,16 +941,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-patch-cat8-flat-n8d04",
-    "price": 123969,
-    "name": "HOWELL Flat FTP Cat8 Cable 3M (N8D04)",
+    "price": 135400,
+    "name": "HOWELL Kabel Flat FTP CAT8 (N8D04)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 4.9,
     "reviewsCount": 76,
-    "badge": "CAT8 3M Flat",
+    "badge": "Cat8 40Gbps",
     "sku": "N8D04",
-    "tagline": "3 Meters | 40Gbps | 2GHz Bandwidth | Ultra-Durable",
-    "summary": "Professional 3M Cat8 FTP flat Ethernet patch cable engineered with 30AWG copper conductors.",
+    "tagline": "Cat8 40Gbps | 3M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Flat FTP CAT8 (N8D04) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "3M"
@@ -950,11 +961,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "N8D04",
-      "Conductor": "Pure Copper 30AWG",
-      "Speed": "40 Gbps / 2GHz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "3M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "3-Meter Cat8 flat network cable featuring anti-interference foil shielding.",
+    "description": "HOWELL Kabel Flat FTP CAT8 (N8D04) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N8D04.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-flat-n8d04/n8d04-01.webp",
@@ -968,16 +979,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-patch-cat8-sftp-black",
-    "price": 110517,
-    "name": "HOWELL Heavy-Duty SFTP Cat8 Patch Cable (Black)",
+    "price": 93100,
+    "name": "HOWELL Kabel SFTP CAT8 (N8B03 - N8B08)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 5,
     "reviewsCount": 162,
-    "badge": "SFTP Shielded",
+    "badge": "Cat8 40Gbps",
     "sku": "N8B03 - N8B08",
-    "tagline": "40Gbps | 2GHz | SFTP Double Shielded | 6.0mm OD",
-    "summary": "Heavy-duty Cat8 SFTP double-shielded network cable supporting 40Gbps transmission speeds.",
+    "tagline": "Cat8 40Gbps | 1.5M, 2M, 3M, 5M, 10M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel SFTP CAT8 (N8B03 - N8B08) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M",
@@ -998,12 +1009,12 @@ const HOWELL_PRODUCTS = [
       "10M": "N8B08"
     },
     "specs": {
-      "SKU Series": "N8B03 to N8B08",
-      "Shielding": "SFTP Double Foil+Braid",
-      "Speed": "40 Gbps / 2GHz",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "N8B03 - N8B08",
+      "Spesifikasi": "1.5M, 2M, 3M, 5M, 10M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Maximum noise isolation and zero crosstalk thanks to dual-layer SFTP shielding.",
+    "description": "HOWELL Kabel SFTP CAT8 (N8B03 - N8B08) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N8B03 - N8B08.webp",
     "gallery": [
       "assets/products/gallery/hw-patch-cat8-sftp-black/n8b03_-_n8b08-01.webp",
@@ -1020,19 +1031,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-roll-cat6-utp",
-    "price": 1091867,
-    "name": "HOWELL Bulk Roll Cable UTP Cat6 (305M - Blue)",
+    "price": 1049250,
+    "name": "HOWELL Kabel Roll UTP CAT6 (305M) (N6101)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 4.9,
     "reviewsCount": 114,
-    "badge": "305M Roll",
+    "badge": "Cat6 Gigabit",
     "sku": "N6101",
-    "tagline": "305M Roll | 1000Mbps | 250MHz | 22AWG CCA | Blue",
-    "summary": "305-meter bulk pull box of Cat6 UTP network cable for interior infrastructure cabling.",
+    "tagline": "Cat6 Gigabit | 305M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Roll UTP CAT6 (305M) (N6101) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "305 Meters"
+        "305M"
       ],
       "colors": [
         "Industrial Blue"
@@ -1040,11 +1051,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "N6101",
-      "Conductor": "CCA 22AWG",
-      "Length": "305 Meters Pull Box",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "305M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "305-meter bulk roll cable packaged in an easy-pull box.",
+    "description": "HOWELL Kabel Roll UTP CAT6 (305M) (N6101) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N6101.webp",
     "gallery": [
       "assets/products/gallery/hw-roll-cat6-utp/n6101-01.webp",
@@ -1058,19 +1069,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-roll-cat6-ftp",
-    "price": 1405738,
-    "name": "HOWELL Bulk Roll Cable FTP Cat6 Shielded (305M - Black)",
+    "price": 1289550,
+    "name": "HOWELL Kabel Roll FTP CAT6 (305M) (N6201)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 5,
     "reviewsCount": 96,
-    "badge": "305M FTP Roll",
+    "badge": "Cat6 Gigabit",
     "sku": "N6201",
-    "tagline": "305M Roll | Shielded FTP | 1000Mbps | 250MHz | Black",
-    "summary": "305-meter bulk pull box of FTP shielded Cat6 cable designed for high-EMI installations.",
+    "tagline": "Cat6 Gigabit | 305M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Roll FTP CAT6 (305M) (N6201) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "305 Meters"
+        "305M"
       ],
       "colors": [
         "Black"
@@ -1078,11 +1089,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "N6201",
-      "Shielding": "FTP Foil Shielded",
-      "Conductor": "Solid CCA 23AWG",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "305M",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Foil shielded bulk network cable preventing electromagnetic interference.",
+    "description": "HOWELL Kabel Roll FTP CAT6 (305M) (N6201) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/N6201.webp",
     "gallery": [
       "assets/products/gallery/hw-roll-cat6-ftp/n6201-01.webp",
@@ -1094,16 +1105,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-conn-cat6-utp",
-    "price": 64270,
-    "name": "HOWELL RJ45 Cat6 UTP Modular Plug (50pcs)",
+    "price": 93100,
+    "name": "HOWELL Connector RJ45 CAT6 UTP (pack 50PCS) (RC01)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 4.8,
     "reviewsCount": 205,
-    "badge": "50pcs Pack",
+    "badge": "Cat6 Gigabit",
     "sku": "RC01",
-    "tagline": "50 Pack | Gold Plated Contacts | Transparent Crystal Shell",
-    "summary": "Pack of 50 high-precision RJ45 modular plug connectors for Cat6 UTP cabling.",
+    "tagline": "Cat6 Gigabit | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Connector RJ45 CAT6 UTP (pack 50PCS) (RC01) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "50 Pack"
@@ -1114,10 +1125,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "RC01",
-      "Material": "3-Prong Gold-Plated Pins",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-grade crimp connectors guaranteeing firm latching.",
+    "description": "HOWELL Connector RJ45 CAT6 UTP (pack 50PCS) (RC01) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/RC01.webp",
     "gallery": [
       "assets/products/gallery/hw-conn-cat6-utp/rc01-01.webp",
@@ -1132,16 +1144,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-conn-cat6-ftp",
-    "price": 116495,
-    "name": "HOWELL RJ45 Cat6 FTP Metal Shielded Plug (50pcs)",
+    "price": 138800,
+    "name": "HOWELL Connector RJ45 CAT6 FTP (pack 50PCS) (RC02)",
     "category": "patch-cable",
     "categoryName": "Patch Cable & Networking",
     "rating": 4.9,
     "reviewsCount": 178,
-    "badge": "Metal Shielded",
+    "badge": "Cat6 Gigabit",
     "sku": "RC02",
-    "tagline": "50 Pack | Metal Casing | Gold Plated Pins | Grounding Tab",
-    "summary": "Pack of 50 STP/FTP metal shielded RJ45 modular connectors with metal casing.",
+    "tagline": "Cat6 Gigabit | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Connector RJ45 CAT6 FTP (pack 50PCS) (RC02) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "50 Pack"
@@ -1152,10 +1164,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "RC02",
-      "Shielding": "Full Nickel Metal Casing",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Patch Cable & Networking",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Durable metal shielded RJ45 connector for interference-free terminations.",
+    "description": "HOWELL Connector RJ45 CAT6 FTP (pack 50PCS) (RC02) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/patch-cable/RC02.webp",
     "gallery": [
       "assets/products/gallery/hw-conn-cat6-ftp/rc02-01.webp",
@@ -1170,16 +1183,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-gold-h0103",
-    "price": 38923,
-    "name": "HOWELL HDMI 4K Premium Cable (H0103 - H0110)",
+    "price": 39100,
+    "name": "HOWELL Kabel HDMI - HDMI 4K (H0103 - H0110)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 540,
-    "badge": "HDMI 4K 18Gbps",
+    "badge": "HDMI 4K",
     "sku": "H0103 - H0110",
-    "tagline": "18 Gbps | 4K 60Hz | HDR 3D | Gold Plated Plugs",
-    "summary": "HDMI 2.0 high-speed cable supporting 4K 60Hz, HDR, 3D video, and Audio Return Channel (ARC).",
+    "tagline": "HDMI 4K | 1.5M, 2M, 3M, 5M, 10M, 15M, 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K (H0103 - H0110) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M",
@@ -1204,11 +1217,12 @@ const HOWELL_PRODUCTS = [
       "20M": "H0110"
     },
     "specs": {
-      "SKU Series": "H0103 to H0110",
-      "Resolution": "4K 60Hz / 18Gbps",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "H0103 - H0110",
+      "Spesifikasi": "1.5M, 2M, 3M, 5M, 10M, 15M, 20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Universal HDMI cable for 4K Smart TVs, gaming consoles, and workstations.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K (H0103 - H0110) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0103 - H0110.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-gold-h0103/h0103_-_h0110-01.webp",
@@ -1223,16 +1237,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-gold-h0203",
-    "price": 49087,
-    "name": "HOWELL HDMI 4K Gold Premium Shell (H0203 - H0210)",
+    "price": 62650,
+    "name": "HOWELL Kabel HDMI - HDMI 4K Premium Gold (H0203 - H0210)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 420,
-    "badge": "HDMI 4K Premium",
+    "badge": "HDMI 4K",
     "sku": "H0203 - H0210",
-    "tagline": "18 Gbps | Gold Metal Head | 4K 60Hz HDR",
-    "summary": "Premium aluminum gold casing HDMI 2.0 cable for high-end home theaters.",
+    "tagline": "HDMI 4K | 1.5M, 2M, 3M, 5M, 10M, 15M, 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K Premium Gold (H0203 - H0210) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M",
@@ -1257,11 +1271,12 @@ const HOWELL_PRODUCTS = [
       "20M": "H0210"
     },
     "specs": {
-      "SKU Series": "H0203 to H0210",
-      "Resolution": "4K 60Hz / 18Gbps",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "H0203 - H0210",
+      "Spesifikasi": "1.5M, 2M, 3M, 5M, 10M, 15M, 20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Heavy-duty aluminum shell providing maximum connector durability.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K Premium Gold (H0203 - H0210) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0203 - H0210.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-gold-h0203/h0203_-_h0210-01.webp",
@@ -1276,16 +1291,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-core-h0303",
-    "price": 45498,
-    "name": "HOWELL HDMI 4K Pure Copper Core (H0303 - H0310)",
+    "price": 85500,
+    "name": "HOWELL Kabel HDMI - HDMI 4K Premium Core (H0303 - H0310)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 310,
-    "badge": "Pure Copper Core",
+    "badge": "HDMI 4K",
     "sku": "H0303 - H0310",
-    "tagline": "18 Gbps | 30AWG/28AWG Pure Copper | 4K 60Hz",
-    "summary": "High-grade pure copper conductor HDMI cable for zero distortion 4K signal delivery.",
+    "tagline": "HDMI 4K | 1.5M, 2M, 3M, 5M, 10M, 15M, 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K Premium Core (H0303 - H0310) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M",
@@ -1310,11 +1325,12 @@ const HOWELL_PRODUCTS = [
       "20M": "H0310"
     },
     "specs": {
-      "SKU Series": "H0303 to H0310",
-      "Conductor": "Pure Copper Core",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "H0303 - H0310",
+      "Spesifikasi": "1.5M, 2M, 3M, 5M, 10M, 15M, 20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Ideal for professional AV distribution and 4K projectors.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K Premium Core (H0303 - H0310) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0303 - H0310.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-core-h0303/h0303_-_h0310-01.webp",
@@ -1329,16 +1345,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-gold-h0403",
-    "price": 74643,
-    "name": "HOWELL HDMI 8K 60Hz Ultra Gold (H0403 - H0408)",
+    "price": 114250,
+    "name": "HOWELL Kabel HDMI - HDMI 8K Ultra Gold (H0403 - H0408)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 380,
-    "badge": "HDMI 8K 48Gbps",
+    "badge": "HDMI 8K",
     "sku": "H0403 - H0408",
-    "tagline": "48 Gbps Bandwidth | 8K 60Hz / 4K 120Hz | Dynamic HDR | eARC",
-    "summary": "HDMI 2.1 ultra-high-speed certified cable delivering 48Gbps throughput for 8K 60Hz and 4K 120Hz console gaming.",
+    "tagline": "HDMI 8K | 1.5M, 2M, 3M, 5M, 10M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K Ultra Gold (H0403 - H0408) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M",
@@ -1359,11 +1375,12 @@ const HOWELL_PRODUCTS = [
       "10M": "H0408"
     },
     "specs": {
-      "SKU Series": "H0403 to H0408",
-      "Speed": "48 Gbps / 8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "H0403 - H0408",
+      "Spesifikasi": "1.5M, 2M, 3M, 5M, 10M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Designed for PS5, Xbox Series X, and OLED 8K displays.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K Ultra Gold (H0403 - H0408) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0403 - H0408.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-gold-h0403/h0403_-_h0408-01.webp",
@@ -1378,16 +1395,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-core-h0503",
-    "price": 94074,
-    "name": "HOWELL HDMI 8K 60Hz Ultra Core (H0503 - H0508)",
+    "price": 126950,
+    "name": "HOWELL Kabel HDMI - HDMI 8K Ultra Core (H0503 - H0508)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 290,
-    "badge": "8K 48Gbps Core",
+    "badge": "HDMI 8K",
     "sku": "H0503 - H0508",
-    "tagline": "48 Gbps | 30AWG Copper Core | 8K 60Hz / 4K 120Hz",
-    "summary": "Pure copper core HDMI 2.1 cable supporting uncompressed 8K 60Hz video streaming.",
+    "tagline": "HDMI 8K | 1.5M, 2M, 3M, 5M, 10M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K Ultra Core (H0503 - H0508) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M",
@@ -1408,11 +1425,12 @@ const HOWELL_PRODUCTS = [
       "10M": "H0508"
     },
     "specs": {
-      "SKU Series": "H0503 to H0508",
-      "Speed": "48 Gbps / 8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "H0503 - H0508",
+      "Spesifikasi": "1.5M, 2M, 3M, 5M, 10M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High refresh rate 4K 120Hz / 8K 60Hz gaming connection.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K Ultra Core (H0503 - H0508) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0503 - H0507.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-core-h0503/h0503_-_h0508-01.webp",
@@ -1427,16 +1445,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-fo-8k-h0601",
-    "price": 522326,
-    "name": "HOWELL Active Optical Fiber HDMI 8K (H0601 - H0612)",
+    "price": 770000,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H0601 - H0612)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 210,
-    "badge": "Optic 200M 8K",
+    "badge": "HDMI Fiber 8K",
     "sku": "H0601 - H0612",
-    "tagline": "Active Fiber Optic | 48Gbps | 8K 60Hz | 10M to 200M",
-    "summary": "Hybrid fiber-optic HDMI 2.1 cable supporting 48Gbps uncompressed 8K video up to 200 meters without repeaters.",
+    "tagline": "HDMI Fiber 8K | 10M, 15M, 20M, 25M, 30M, 40M, 50M, 60M, 80M, 100M, 150M, 200M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H0601 - H0612) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "10M",
@@ -1444,8 +1462,12 @@ const HOWELL_PRODUCTS = [
         "20M",
         "25M",
         "30M",
+        "40M",
         "50M",
+        "60M",
+        "80M",
         "100M",
+        "150M",
         "200M"
       ],
       "colors": [
@@ -1458,16 +1480,21 @@ const HOWELL_PRODUCTS = [
       "20M": "H0603",
       "25M": "H0604",
       "30M": "H0605",
+      "40M": "H0606",
       "50M": "H0607",
+      "60M": "H0608",
+      "80M": "H0609",
       "100M": "H0610",
+      "150M": "H0611",
       "200M": "H0612"
     },
     "specs": {
-      "SKU Series": "H0601 to H0612",
-      "Core": "Active Optical Fiber Hybrid",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "H0601 - H0612",
+      "Spesifikasi": "10M, 15M, 20M, 25M, 30M, 40M, 50M, 60M, 80M, 100M, 150M, 200M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Commercial auditorium and video wall optical HDMI link.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H0601 - H0612) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0601 - H0612.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-fo-8k-h0601/h0601_-_h0612-01.webp",
@@ -1483,16 +1510,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-slim-h0703",
-    "price": 45000,
-    "name": "HOWELL HDMI 4K Slim Cable 2M (H0703)",
+    "price": 62650,
+    "name": "HOWELL Kabel HDMI - HDMI 4K (slim) (H0703)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.8,
     "reviewsCount": 140,
-    "badge": "Slim 4K 2M",
+    "badge": "HDMI 4K",
     "sku": "H0703",
-    "tagline": "Ultra-Slim 3.8mm OD | 4K 60Hz | Flexible Wire",
-    "summary": "Ultra-thin 3.8mm diameter HDMI cable designed for compact travel bags and camera gimbals.",
+    "tagline": "HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K (slim) (H0703) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1503,10 +1530,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H0703",
-      "OD": "3.8mm Ultra Slim",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Lightweight, highly flexible HDMI cord.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K (slim) (H0703) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0703.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-slim-h0703/h0703-01.webp",
@@ -1519,16 +1547,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-90d-h0803",
-    "price": 48000,
-    "name": "HOWELL HDMI 4K 90-Degree Angle Cable 2M (H0803)",
+    "price": 62650,
+    "name": "HOWELL Kabel HDMI - HDMI 4K 90D (H0803)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 165,
-    "badge": "90D Right Angle",
+    "badge": "HDMI 4K",
     "sku": "H0803",
-    "tagline": "90-Degree Elbow Plug | 4K 60Hz | Flush Wall Mount",
-    "summary": "Right-angle HDMI plug preventing cable bend stress behind wall-mounted flat TVs.",
+    "tagline": "HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K 90D (H0803) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1539,10 +1567,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H0803",
-      "Angle": "90-Degree Right Angle",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Ideal for flush wall-mounted displays and tight equipment racks.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K 90D (H0803) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0803.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-90d-h0803/h0803-01.webp",
@@ -1554,16 +1583,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-braid-h0903",
-    "price": 52000,
-    "name": "HOWELL HDMI 4K High Speed Braided Cable 2M (H0903)",
+    "price": 62650,
+    "name": "HOWELL Kabel HDMI - HDMI 4K (slim) (H0903)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 155,
-    "badge": "Nylon Braided",
+    "badge": "HDMI 4K",
     "sku": "H0903",
-    "tagline": "18 Gbps | 4K 60Hz | High-Density Nylon Braid | 2M",
-    "summary": "Rugged nylon-braided HDMI 2.0 cable with reinforced strain relief.",
+    "tagline": "HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K (slim) (H0903) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1574,11 +1603,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H0903",
-      "Resolution": "4K 60Hz HDR",
-      "Conductor": "OFC Copper",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Durable nylon exterior prevents abrasion and tangling.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K (slim) (H0903) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H0903.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-braid-h0903/h0903-01.webp",
@@ -1591,16 +1620,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-flat-h1003",
-    "price": 55000,
-    "name": "HOWELL HDMI 4K Ultra-Flexible Flat Cable 2M (H1003)",
+    "price": 96500,
+    "name": "HOWELL Kabel HDMI - HDMI 8K (slim) (H1003)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 130,
-    "badge": "Flat Profile",
+    "badge": "HDMI 8K",
     "sku": "H1003",
-    "tagline": "Flat Ribbon Form Factor | Under Carpet Routing | 4K 60Hz",
-    "summary": "Low-profile flat ribbon HDMI cable engineered for discreet installations under carpets.",
+    "tagline": "HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K (slim) (H1003) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1611,11 +1640,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1003",
-      "Form Factor": "Ultra Flat",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Slides effortlessly along baseboards and under doors.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K (slim) (H1003) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1003.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-flat-h1003/h1003-01.webp",
@@ -1628,16 +1657,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-zinc-h1103",
-    "price": 58000,
-    "name": "HOWELL HDMI 4K Zinc Alloy Premium Shell 2M (H1103)",
+    "price": 96500,
+    "name": "HOWELL Kabel HDMI - HDMI 8K (slim) (H1103)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 142,
-    "badge": "Zinc Alloy Shell",
+    "badge": "HDMI 8K",
     "sku": "H1103",
-    "tagline": "Zinc Alloy Metal Hood | 18Gbps 4K 60Hz | Gold Pins",
-    "summary": "Heavy-duty zinc alloy housing HDMI cable with gold-plated pins.",
+    "tagline": "HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K (slim) (H1103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1648,11 +1677,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1103",
-      "Shell Material": "Zinc Alloy",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Engineered for harsh industrial and broadcast environments.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K (slim) (H1103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-zinc-h1103/h1103-01.webp",
@@ -1665,16 +1694,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-hd-h1303",
-    "price": 62000,
-    "name": "HOWELL HDMI 4K Heavy-Duty Armor Cable 2M (H1303)",
+    "price": 96500,
+    "name": "HOWELL Kabel HDMI - HDMI 8K (slim) (H1303)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 128,
-    "badge": "Armored Jacket",
+    "badge": "HDMI 8K",
     "sku": "H1303",
-    "tagline": "Reinforced Armor Jacket | 18Gbps | 4K 60Hz HDR",
-    "summary": "Crush-resistant armored HDMI 2.0 cable for stage and rental setups.",
+    "tagline": "HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K (slim) (H1303) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1685,11 +1714,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1303",
-      "Jacket": "Heavy-Duty Armor",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Built tough to withstand heavy foot traffic and bending.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K (slim) (H1303) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1303.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-hd-h1303/h1303-01.webp",
@@ -1702,19 +1731,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-short-h1401",
-    "price": 35000,
-    "name": "HOWELL HDMI 4K Patch Jumper Cable 1M (H1401)",
+    "price": 106650,
+    "name": "HOWELL Kabel HDMI - HDMI 8K Extension (H1401)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.8,
     "reviewsCount": 115,
-    "badge": "1M Patch",
+    "badge": "HDMI 8K",
     "sku": "H1401",
-    "tagline": "Compact 1 Meter | Clean Cable Management | 4K 60Hz",
-    "summary": "Short 1-meter HDMI patch cable for clean equipment rack setups.",
+    "tagline": "HDMI 8K | 50CM | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K Extension (H1401) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1M"
+        "50CM"
       ],
       "colors": [
         "Black PVC"
@@ -1722,11 +1751,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1401",
-      "Length": "1 Meter",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "50CM",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Eliminates cable clutter behind media centers.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K Extension (H1401) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1401.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-short-h1401/h1401-01.webp",
@@ -1740,16 +1769,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-alu-h1603",
-    "price": 54000,
-    "name": "HOWELL HDMI 4K Aluminum Shell Pro Cable 2M (H1603)",
+    "price": 96500,
+    "name": "HOWELL Kabel HDMI - HDMI 8K (H1603)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 135,
-    "badge": "Aluminum Shell",
+    "badge": "HDMI 8K",
     "sku": "H1603",
-    "tagline": "Anodized Aluminum Casing | 18Gbps | Triple Shielding",
-    "summary": "Anodized aluminum connector HDMI 2.0 cable with triple layer foil shielding.",
+    "tagline": "HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K (H1603) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1760,11 +1789,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1603",
-      "Shielding": "Triple Layer Foil+Braid",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Sleek metallic aesthetics matching modern laptops and monitors.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K (H1603) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1603.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-alu-h1603/h1603-01.webp",
@@ -1777,16 +1806,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-goldpins-h1703",
-    "price": 49000,
-    "name": "HOWELL HDMI 4K 24K Gold-Plated High-Speed Cable 2M (H1703)",
+    "price": 62650,
+    "name": "HOWELL Kabel HDMI - HDMI 4K (slim) (H1703)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 160,
-    "badge": "24K Gold",
+    "badge": "HDMI 4K",
     "sku": "H1703",
-    "tagline": "24K Gold Plated Contacts | Anti-Oxidation | 4K 60Hz",
-    "summary": "Precision gold-plated HDMI cable ensuring corrosion-free video contacts.",
+    "tagline": "HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K (slim) (H1703) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1797,11 +1826,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1703",
-      "Plating": "24K Gold Contacts",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Corrosion resistant connector for coastal or humid environments.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K (slim) (H1703) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1703.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-goldpins-h1703/h1703-01.webp",
@@ -1815,16 +1844,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-hdr-h1803",
-    "price": 53000,
-    "name": "HOWELL HDMI 4K Dynamic HDR Audio-Video Cable 2M (H1803)",
+    "price": 96500,
+    "name": "HOWELL Kabel HDMI - HDMI 8K (H1803)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 144,
-    "badge": "Dynamic HDR",
+    "badge": "HDMI 8K",
     "sku": "H1803",
-    "tagline": "Dynamic HDR Color Depth | BT.2020 Support | 4K 60Hz",
-    "summary": "HDMI 2.0 cable optimized for wide color gamut HDR10+ and Dolby Vision playback.",
+    "tagline": "HDMI 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 8K (H1803) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1835,11 +1864,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H1803",
-      "Color Depth": "12-Bit Deep Color",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Vibrant cinematic contrast for 4K OLED and QLED displays.",
+    "description": "HOWELL Kabel HDMI - HDMI 8K (H1803) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H1803.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-hdr-h1803/h1803-01.webp",
@@ -1853,19 +1882,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-port-h2001",
-    "price": 36000,
-    "name": "HOWELL HDMI 4K Compact Portable Cable 1M (H2001)",
+    "price": 103250,
+    "name": "HOWELL Kabel HDMI - HDMI 4K (spring) (H2001)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.8,
     "reviewsCount": 108,
-    "badge": "1M Portable",
+    "badge": "HDMI 4K",
     "sku": "H2001",
-    "tagline": "1M Travel Length | Lightweight | 4K 60Hz High Speed",
-    "summary": "Compact 1-meter HDMI cable perfect for presentations and mobile kits.",
+    "tagline": "HDMI 4K | 1.5M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K (spring) (H2001) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1M"
+        "1.5M"
       ],
       "colors": [
         "Black PVC"
@@ -1873,11 +1902,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2001",
-      "Length": "1 Meter",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "1.5M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Easy to store in laptop sleeves for business trips.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K (spring) (H2001) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2001.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-port-h2001/h2001-01.webp",
@@ -1890,16 +1919,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-studio-h2103",
-    "price": 56000,
-    "name": "HOWELL HDMI 4K Pro Studio Broadcast Cable 2M (H2103)",
+    "price": 66000,
+    "name": "HOWELL Kabel HDMI - HDMI 4K Ektension (slim) (H2103)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 122,
-    "badge": "Pro Studio",
+    "badge": "HDMI 4K",
     "sku": "H2103",
-    "tagline": "Broadcast Studio Grade | 18Gbps | High RF Rejection",
-    "summary": "Studio-grade HDMI cable designed for live video switchers and capture cards.",
+    "tagline": "HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI 4K Ektension (slim) (H2103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -1910,11 +1939,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2103",
-      "Application": "Studio & Broadcast",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Low jitter digital audio/video transmission for streaming rigs.",
+    "description": "HOWELL Kabel HDMI - HDMI 4K Ektension (slim) (H2103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-studio-h2103/h2103-01.webp",
@@ -1928,19 +1957,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-pro-h2303",
-    "price": 85000,
-    "name": "HOWELL HDMI 8K Dynamic HDR Ultra Pro Cable 2M (H2303)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2303)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 180,
-    "badge": "HDMI 8K Pro",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2303",
-    "tagline": "48Gbps Bandwidth | 8K 60Hz / 4K 120Hz | eARC & VRR",
-    "summary": "Next-gen HDMI 2.1 cable supporting 48Gbps, variable refresh rate (VRR), and eARC.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2303) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Space Grey"
@@ -1948,11 +1977,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2303",
-      "Bandwidth": "48 Gbps",
-      "Resolution": "8K 60Hz / 4K 120Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Tear-free gaming experience for PlayStation 5 and RTX 40 series.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2303) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2303.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-pro-h2303/h2303-01.webp",
@@ -1966,19 +1995,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-braid-h2403",
-    "price": 89000,
-    "name": "HOWELL HDMI 8K 48Gbps Braided Shielded Cable 2M (H2403)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2403)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 165,
-    "badge": "8K Braided",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2403",
-    "tagline": "Braided Cotton Armor | 48Gbps | 8K Ultra High Speed",
-    "summary": "Cotton braided HDMI 2.1 cable engineered with dual-layer aluminum foil shielding.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2403) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Black/Silver Braid"
@@ -1986,11 +2015,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2403",
-      "Jacket": "Cotton Braid",
-      "Resolution": "8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Premium look and feel with industrial-level bend protection.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2403) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2403.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-braid-h2403/h2403-01.webp",
@@ -2004,19 +2033,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-slim-h2503",
-    "price": 92000,
-    "name": "HOWELL HDMI 8K Ultra-Slim Flexible Cable 2M (H2503)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2503)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 138,
-    "badge": "8K Slim",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2503",
-    "tagline": "Slim 4.2mm OD | 48Gbps 8K 60Hz | Ultra Flexible",
-    "summary": "Remarkably thin 4.2mm HDMI 2.1 cable delivering full 48Gbps bandwidth.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2503) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Matte Black"
@@ -2024,11 +2053,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2503",
-      "OD": "4.2mm Ultra Thin",
-      "Resolution": "8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Unmatched flexibility for compact camera monitors and gimbal rigs.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2503) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2503.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-slim-h2503/h2503-01.webp",
@@ -2042,19 +2071,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-earc-h2603",
-    "price": 88000,
-    "name": "HOWELL HDMI 8K eARC High Refresh Cable 2M (H2603)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2603)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 172,
-    "badge": "eARC Master",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2603",
-    "tagline": "Enhanced Audio Return Channel | Dolby Atmos | 8K 60Hz",
-    "summary": "HDMI 2.1 cable tuned for lossless Dolby Atmos and DTS:X soundbars.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2603) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Charcoal Grey"
@@ -2062,11 +2091,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2603",
-      "Audio": "Lossless eARC / Dolby Atmos",
-      "Resolution": "8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Pristine audio return channel for high-end home theater soundbars.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2603) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2603.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-earc-h2603/h2603-01.webp",
@@ -2079,19 +2108,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-multi-h2703",
-    "price": 50000,
-    "name": "HOWELL HDMI 4K Multi-Shielded AV Cable 2M (H2703)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2703)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 119,
-    "badge": "Multi-Shield",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2703",
-    "tagline": "Quad Shielding | EMI/RFI Immune | 4K 60Hz 18Gbps",
-    "summary": "Quad-layer shielded HDMI cable preventing interference near high-voltage cables.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2703) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Black"
@@ -2099,11 +2128,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2703",
-      "Shielding": "Quad Layer Foil+Mesh",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Zero signal dropout in high electromagnetic environments.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2703) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2703.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-multi-h2703/h2703-01.webp",
@@ -2117,19 +2146,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-carbon-h2803",
-    "price": 65000,
-    "name": "HOWELL HDMI 4K Carbon Fiber Shell Cable 2M (H2803)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2803)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 140,
-    "badge": "Carbon Fiber",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2803",
-    "tagline": "Real Carbon Fiber Accents | Gold Contacts | 4K 60Hz",
-    "summary": "Luxury design HDMI cable featuring genuine carbon fiber hood styling.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2803) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Carbon Black"
@@ -2137,11 +2166,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2803",
-      "Hood Material": "Carbon Fiber + Zinc",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-end automotive inspired styling for executive desks.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2803) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2803.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-carbon-h2803/h2803-01.webp",
@@ -2155,19 +2184,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-cotton-h2903",
-    "price": 58000,
-    "name": "HOWELL HDMI 4K Cotton Braided Designer Cable 2M (H2903)",
+    "price": 1218500,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2903)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 126,
-    "badge": "Cotton Braid",
+    "badge": "HDMI Fiber 8K",
     "sku": "H2903",
-    "tagline": "Soft-Touch Cotton Braid | Flexible & Durable | 4K 60Hz",
-    "summary": "Soft textured cotton jacket HDMI cable that bends smoothly without stiff resistance.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2903) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Grey Cotton"
@@ -2175,11 +2204,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H2903",
-      "Jacket": "Braided Cotton",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Smooth, kink-free flexibility for clean desktop setups.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H2903) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H2903.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-cotton-h2903/h2903-01.webp",
@@ -2193,19 +2222,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-game-h3003",
-    "price": 96000,
-    "name": "HOWELL HDMI 8K Next-Gen Gaming Cable 2M (H3003)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3003)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 188,
-    "badge": "Gaming 8K",
+    "badge": "HDMI Fiber 8K",
     "sku": "H3003",
-    "tagline": "4K 144Hz / 8K 60Hz | ALLM & QFT Low Latency | 48Gbps",
-    "summary": "Certified HDMI 2.1 gaming cable with Auto Low Latency Mode (ALLM) and Quick Frame Transport (QFT).",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3003) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Cyber Black"
@@ -2213,11 +2242,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H3003",
-      "Features": "ALLM, QFT, VRR",
-      "Resolution": "8K 60Hz / 4K 144Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Ultra responsive gameplay with minimum display lag.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3003) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H3003.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-game-h3003/h3003-01.webp",
@@ -2231,19 +2260,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-tangle-h3103",
-    "price": 52000,
-    "name": "HOWELL HDMI 4K Anti-Tangle Cable 2M (H3103)",
+    "price": 2936200,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3103)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.8,
     "reviewsCount": 110,
-    "badge": "Anti-Tangle",
+    "badge": "HDMI Fiber 8K",
     "sku": "H3103",
-    "tagline": "Anti-Kink Textured Jacket | 18Gbps | 4K 60Hz",
-    "summary": "Tangle-free textured cable jacket preventing knots during storage.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Matte Black"
@@ -2251,11 +2280,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H3103",
-      "Texture": "Ribbed Anti-Tangle",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Tough exterior that coils smoothly every single time.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H3103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-tangle-h3103/h3103-01.webp",
@@ -2268,19 +2297,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-pro-h3203",
-    "price": 55000,
-    "name": "HOWELL HDMI 4K Pro Video Transmission Cable 2M (H3203)",
+    "price": 1218500,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3203)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 115,
-    "badge": "Pro Video",
+    "badge": "HDMI Fiber 8K",
     "sku": "H3203",
-    "tagline": "Pro Grade Signal Purity | 18Gbps 4K 60Hz | Low Noise",
-    "summary": "High-purity OFC copper core HDMI cable ensuring zero pixel dropouts.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Black"
@@ -2288,11 +2317,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H3203",
-      "Conductor": "OFC Copper 99.99%",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Accurate color rendering for graphic design and video editing.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H3203.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-pro-h3203/h3203-01.webp",
@@ -2307,19 +2336,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-bw-h3303",
-    "price": 98000,
-    "name": "HOWELL HDMI 8K High-Bandwidth 48Gbps Cable 2M (H3303)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3303)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 154,
-    "badge": "48Gbps Ultra",
+    "badge": "HDMI Fiber 8K",
     "sku": "H3303",
-    "tagline": "Uncompressed 8K 60Hz | 48Gbps High Bandwidth | Dynamic HDR",
-    "summary": "Full spec HDMI 2.1 cable supporting uncompressed high-bandwidth multi-channel audio.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3303) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Gunmetal Grey"
@@ -2327,11 +2356,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H3303",
-      "Bandwidth": "48 Gbps",
-      "Resolution": "8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Ready for high-end cinema projectors and master monitors.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3303) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H3303.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-bw-h3303/h3303-01.webp",
@@ -2345,19 +2374,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-8k-lux-h3403",
-    "price": 105000,
-    "name": "HOWELL HDMI 8K Gold Plated Luxury Edition 2M (H3403)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3403)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 5,
     "reviewsCount": 166,
-    "badge": "Luxury Gold",
+    "badge": "HDMI Fiber 8K",
     "sku": "H3403",
-    "tagline": "Gold Mirror Finish | 48Gbps 8K 60Hz | Supreme Shielding",
-    "summary": "Luxury edition HDMI 2.1 cable featuring gold-accented metal plugs and braided sleeving.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3403) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Gold Mirror"
@@ -2365,11 +2394,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H3403",
-      "Finish": "Gold Mirror Alloy",
-      "Resolution": "8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Flagship audiovisual cable for luxury home theater installations.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3403) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H3403.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-8k-lux-h3403/h3403-01.webp",
@@ -2383,19 +2412,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-4k-comm-h3503",
-    "price": 59000,
-    "name": "HOWELL HDMI 4K Commercial Grade Cable 2M (H3503)",
+    "price": 913850,
+    "name": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3503)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 120,
-    "badge": "Commercial",
+    "badge": "HDMI Fiber 8K",
     "sku": "H3503",
-    "tagline": "Heavy Duty In-Wall CL3 Rated | 4K 60Hz | 2M",
-    "summary": "CL3 fire-rated jacket HDMI cable certified for in-wall installation in commercial buildings.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3503) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Matte Black"
@@ -2403,11 +2432,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "H3503",
-      "Fire Rating": "CL3 In-Wall Certified",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Safe for in-wall routing inside conference rooms and offices.",
+    "description": "HOWELL Kabel HDMI - HDMI FO 8K Ultra (H3503) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/H3503.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-4k-comm-h3503/h3503-01.webp",
@@ -2421,19 +2450,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-typec-ch0101",
-    "price": 78000,
-    "name": "HOWELL Type-C to HDMI 4K 60Hz Converter Cable (CH0101)",
+    "price": 2758500,
+    "name": "HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0101)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 210,
-    "badge": "Type-C 4K 60Hz",
+    "badge": "HDMI Fiber 8K",
     "sku": "CH0101",
-    "tagline": "Thunderbolt 3/4 & USB-C Compatible | 4K 60Hz | Plug & Play",
-    "summary": "Connect MacBook, iPad, or Android USB-C directly to 4K HDMI TV or monitor.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0101) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1.8M"
+        "20M"
       ],
       "colors": [
         "Space Grey Metal"
@@ -2441,11 +2470,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "CH0101",
-      "Interface": "USB-C to HDMI",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Direct plug and play connection with no drivers needed.",
+    "description": "HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0101) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/CH0101.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-typec-ch0101/ch0101-01.webp",
@@ -2459,19 +2488,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-typec-ch0201",
-    "price": 69000,
-    "name": "HOWELL Type-C to HDMI Adapter Aluminum 4K (CH0201)",
+    "price": 2758500,
+    "name": "HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0201)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.8,
     "reviewsCount": 185,
-    "badge": "Type-C Adapter",
+    "badge": "HDMI Fiber 8K",
     "sku": "CH0201",
-    "tagline": "Compact Dongle Adapter | Aluminum Shell | 4K 60Hz",
-    "summary": "Pocket-sized Type-C male to HDMI female dongle adapter with heat-dissipating aluminum shell.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0201) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "Dongle 15cm"
+        "20M"
       ],
       "colors": [
         "Silver Aluminum"
@@ -2479,11 +2508,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "CH0201",
-      "Material": "Aluminum Alloy",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Essential pocket dongle for modern ultrabooks and MacBooks.",
+    "description": "HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0201) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/CH0201.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-typec-ch0201/ch0201-01.webp",
@@ -2497,19 +2526,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-typec-ch0301",
-    "price": 82000,
-    "name": "HOWELL Type-C to HDMI Braided Cable 4K 60Hz (CH0301)",
+    "price": 2758500,
+    "name": "HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0301)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 195,
-    "badge": "Type-C Braided",
+    "badge": "HDMI Fiber 8K",
     "sku": "CH0301",
-    "tagline": "Nylon Braided Cable | Gold Plated Plugs | 4K 60Hz",
-    "summary": "Braided USB Type-C to HDMI display cable offering superior durability and zero lag.",
+    "tagline": "HDMI Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0301) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Grey Nylon Braid"
@@ -2517,11 +2546,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "CH0301",
-      "Jacket": "High Density Nylon",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Seamless mirror and extend modes for dual-screen productivity.",
+    "description": "HOWELL Kabel FO Type C to HDMI 4K 60HZ (CH0301) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/CH0301.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-typec-ch0301/ch0301-01.webp",
@@ -2535,19 +2564,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-dp-dh0103",
-    "price": 68000,
-    "name": "HOWELL DisplayPort to HDMI 4K Converter Cable 2M (DH0103)",
+    "price": 55850,
+    "name": "HOWELL Kabel Micro HDMI - HDMI 4K (slim) (DH0103)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 160,
-    "badge": "DP to HDMI",
+    "badge": "HDMI 4K",
     "sku": "DH0103",
-    "tagline": "DisplayPort PC to HDMI TV / Monitor | 4K 60Hz | Audio Synced",
-    "summary": "Uni-directional DisplayPort to HDMI converter cable for graphics cards.",
+    "tagline": "HDMI 4K | 1.5M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Micro HDMI - HDMI 4K (slim) (DH0103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "1.5M"
       ],
       "colors": [
         "Black PVC"
@@ -2555,11 +2584,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DH0103",
-      "Direction": "DP Source to HDMI Sink",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "1.5M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Connect GPU DisplayPort output directly to 4K HDMI TV.",
+    "description": "HOWELL Kabel Micro HDMI - HDMI 4K (slim) (DH0103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/DH0103.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-dp-dh0103/dh0103-01.webp",
@@ -2571,16 +2600,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-minidp-dh0203",
-    "price": 65000,
-    "name": "HOWELL Mini DisplayPort to HDMI Cable 2M (DH0203)",
+    "price": 60950,
+    "name": "HOWELL Kabel Micro HDMI - HDMI 4K (slim) Nylon (DH0203)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.8,
     "reviewsCount": 140,
-    "badge": "Mini DP to HDMI",
+    "badge": "HDMI 4K",
     "sku": "DH0203",
-    "tagline": "Mini DP / Thunderbolt 2 to HDMI | 4K Support | 2M",
-    "summary": "Mini DP to HDMI cable ideal for Microsoft Surface and legacy Apple MacBook displays.",
+    "tagline": "HDMI 4K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Micro HDMI - HDMI 4K (slim) Nylon (DH0203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2591,11 +2620,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DH0203",
-      "Compatibility": "Mini DP / Thunderbolt 2",
-      "Resolution": "4K 30Hz / 1080P 120Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Connect Surface Pro or older MacBooks to external HDMI displays.",
+    "description": "HOWELL Kabel Micro HDMI - HDMI 4K (slim) Nylon (DH0203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/DH0203.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-minidp-dh0203/dh0203-01.webp",
@@ -2607,19 +2636,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-dp-dh0301",
-    "price": 55000,
-    "name": "HOWELL DisplayPort to HDMI 4K Adapter Converter (DH0301)",
+    "price": 103250,
+    "name": "HOWELL Kabel Micro HDMI - HDMI 4K (spring) (DH0301)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 175,
-    "badge": "DP Adapter",
+    "badge": "HDMI 4K",
     "sku": "DH0301",
-    "tagline": "DisplayPort Male to HDMI Female Adapter Dongle | 4K",
-    "summary": "Compact DP to HDMI female adapter allowing use of any standard HDMI cable.",
+    "tagline": "HDMI 4K | 1.5M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Micro HDMI - HDMI 4K (spring) (DH0301) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "Adapter Dongle"
+        "1.5M"
       ],
       "colors": [
         "Black"
@@ -2627,11 +2656,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DH0301",
-      "Connector": "DP Male to HDMI Female",
-      "Resolution": "4K 30Hz / 1080P 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "1.5M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Easily adapts existing HDMI cables to graphics card DP ports.",
+    "description": "HOWELL Kabel Micro HDMI - HDMI 4K (spring) (DH0301) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/DH0301.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-dp-dh0301/dh0301-01.webp",
@@ -2643,16 +2672,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-mini-mh0301",
-    "price": 48000,
-    "name": "HOWELL Mini HDMI to HDMI High-Speed Cable (MH0301)",
+    "price": 103250,
+    "name": "HOWELL Kabel Mini HDMI - HDMI 4K (spring) (MH0301)",
     "category": "hdmi-video",
     "categoryName": "HDMI Cables",
     "rating": 4.9,
     "reviewsCount": 132,
-    "badge": "Mini HDMI",
+    "badge": "HDMI 4K",
     "sku": "MH0301",
-    "tagline": "Mini HDMI (Type C) to HDMI (Type A) | 4K 60Hz | DSLR & Camcorder",
-    "summary": "Bi-directional Mini HDMI to standard HDMI cable designed for DSLR cameras and graphics cards.",
+    "tagline": "HDMI 4K | 1.5M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Mini HDMI - HDMI 4K (spring) (MH0301) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M"
@@ -2663,11 +2692,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "MH0301",
-      "Connector": "Mini HDMI Type-C to Type-A",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "1.5M",
+      "Kategori": "HDMI Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Essential link for camera field monitors and capture devices.",
+    "description": "HOWELL Kabel Mini HDMI - HDMI 4K (spring) (MH0301) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/MH0301.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-mini-mh0301/mh0301-01.webp",
@@ -2680,19 +2709,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-hdmi-usb-usb0206",
-    "price": 115000,
-    "name": "HOWELL USB 3.0 to HDMI Multi-Display Adapter (USB0206)",
+    "price": 2758500,
+    "name": "HOWELL Kabel USB 3.2 AM - AF (optic) (USB0206)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 4.8,
     "reviewsCount": 145,
-    "badge": "USB to HDMI",
+    "badge": "USB0206",
     "sku": "USB0206",
-    "tagline": "USB 3.0 External Graphic Card | Full HD 1080P | Dual Monitor",
-    "summary": "USB 3.0 to HDMI video adapter to add a second monitor to PCs without extra video ports.",
+    "tagline": "USB0206 | 30M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB 3.2 AM - AF (optic) (USB0206) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "Dongle Cable 20cm"
+        "30M"
       ],
       "colors": [
         "Silver Aluminum"
@@ -2700,11 +2729,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "USB0206",
-      "Input": "USB 3.0 5Gbps",
-      "Resolution": "1080P 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "30M",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Instantly expand your workstation to a dual-screen productivity setup.",
+    "description": "HOWELL Kabel USB 3.2 AM - AF (optic) (USB0206) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/hdmi-cable/USB0206.webp",
     "gallery": [
       "assets/products/gallery/hw-hdmi-usb-usb0206/usb0206-01.webp",
@@ -2717,16 +2746,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0103",
-    "price": 52301,
-    "name": "HOWELL 6.35mm Male to XLR Female Audio Cable 2M (AU0103)",
+    "price": 103250,
+    "name": "HOWELL Kabel Audio 6.35MM - Xlr (f) (AU0103)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.9,
     "reviewsCount": 185,
-    "badge": "XLR to 6.35mm",
+    "badge": "Audio Cable",
     "sku": "AU0103",
-    "tagline": "6.35mm Jack to XLR Female | Cotton Braided | 2M",
-    "summary": "Balanced 6.35mm TRS to XLR female audio cable featuring cotton-braided outer jacket.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio 6.35MM - Xlr (f) (AU0103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2737,11 +2766,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0103",
-      "Conductor": "OFC Pure Copper",
-      "Jacket": "Cotton Braided",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Pro-audio studio connection for microphones and mixers.",
+    "description": "HOWELL Kabel Audio 6.35MM - Xlr (f) (AU0103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0103.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0103/au0103-01.webp",
@@ -2753,16 +2782,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0203",
-    "price": 52301,
-    "name": "HOWELL 6.35mm Male to XLR Male Audio Cable 2M (AU0203)",
+    "price": 103250,
+    "name": "HOWELL Kabel Audio 6.35MM - Xlr (m) (AU0203)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.9,
     "reviewsCount": 160,
-    "badge": "XLR to 6.35mm M",
+    "badge": "Audio Cable",
     "sku": "AU0203",
-    "tagline": "6.35mm Jack to XLR Male | Grey Cotton Braided | 2M",
-    "summary": "Heavy-duty 6.35mm jack to XLR male interconnect cable.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio 6.35MM - Xlr (m) (AU0203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2773,11 +2802,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0203",
-      "Conductor": "OFC 99.99%",
-      "Jacket": "Cotton Braided",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Stage-ready audio interconnect cable.",
+    "description": "HOWELL Kabel Audio 6.35MM - Xlr (m) (AU0203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0203.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0203/au0203-01.webp",
@@ -2789,16 +2818,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0303",
-    "price": 34290,
-    "name": "HOWELL 3.5mm Aux to 6.35mm Guitar Cable 2M (AU0303)",
+    "price": 90550,
+    "name": "HOWELL Kabel Audio AUX 3.5MM - 6.35MM (AU0303)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.9,
     "reviewsCount": 220,
-    "badge": "Aux to 6.35mm",
+    "badge": "Audio Cable",
     "sku": "AU0303",
-    "tagline": "3.5mm AUX to 6.35mm Jack | Red Cotton Braided | 2M",
-    "summary": "Red cotton braided 3.5mm headphone jack to 6.35mm instrument audio adapter cable.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio AUX 3.5MM - 6.35MM (AU0303) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2809,10 +2838,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0303",
-      "Conductor": "OFC Oxygen Free Copper",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Connect smartphones or laptops to amplifiers and audio interfaces.",
+    "description": "HOWELL Kabel Audio AUX 3.5MM - 6.35MM (AU0303) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0303.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0303/au0303-01.webp",
@@ -2824,16 +2854,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0403",
-    "price": 38000,
-    "name": "HOWELL 6.35mm TRS Male to Male Audio Cable 2M (AU0403)",
+    "price": 99850,
+    "name": "HOWELL Kabel Audio 6.35MM - 6.35MM (AU0403)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 5,
     "reviewsCount": 140,
-    "badge": "6.35mm Stereo",
+    "badge": "Audio Cable",
     "sku": "AU0403",
-    "tagline": "6.35mm TRS Male to Male | Red Cotton Braided | 2M",
-    "summary": "Balanced 6.35mm 1/4 inch TRS stereo jack patch cable.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio 6.35MM - 6.35MM (AU0403) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2844,10 +2874,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0403",
-      "Conductor": "OFC Core",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Electric guitar and synthesizer audio cable.",
+    "description": "HOWELL Kabel Audio 6.35MM - 6.35MM (AU0403) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0403.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0403/au0403-01.webp",
@@ -2859,16 +2890,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0503",
-    "price": 36500,
-    "name": "HOWELL 3.5mm Male to 2RCA Stereo Audio Cable 2M (AU0503)",
+    "price": 114250,
+    "name": "HOWELL Kabel Audio 6.35MM - 2rca (AU0503)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.9,
     "reviewsCount": 210,
-    "badge": "3.5mm to 2RCA",
+    "badge": "Audio Cable",
     "sku": "AU0503",
-    "tagline": "3.5mm Mini Jack to 2RCA Stereo (Red/White) | Gold Plated | 2M",
-    "summary": "Stereo audio interconnect cable connecting phone or PC to speakers or home theater receiver.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio 6.35MM - 2rca (AU0503) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2879,11 +2910,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0503",
-      "Connector": "3.5mm to 2x RCA Male",
-      "Plating": "24K Gold",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Crisp analog audio delivery with low crosstalk.",
+    "description": "HOWELL Kabel Audio 6.35MM - 2rca (AU0503) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0503.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0503/au0503-01.webp",
@@ -2895,16 +2926,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0603",
-    "price": 32000,
-    "name": "HOWELL 3.5mm Aux Male to Male Braided Cable 2M (AU0603)",
+    "price": 86350,
+    "name": "HOWELL Kabel Audio AUX 3.5MM (f) - 6.35MM (AU0603)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.8,
     "reviewsCount": 245,
-    "badge": "3.5mm Aux",
+    "badge": "Audio Cable",
     "sku": "AU0603",
-    "tagline": "3.5mm Stereo Aux to Aux | Durable Braid | Step-down Plug | 2M",
-    "summary": "Universal 3.5mm auxiliary audio cable with step-down connector fitting phone cases.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio AUX 3.5MM (f) - 6.35MM (AU0603) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2915,10 +2946,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0603",
-      "Connector": "3.5mm Male to Male",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Ideal for car stereos, headphones, and portable Bluetooth speakers.",
+    "description": "HOWELL Kabel Audio AUX 3.5MM (f) - 6.35MM (AU0603) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0603.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0603/au0603-01.webp",
@@ -2930,16 +2962,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0703",
-    "price": 42000,
-    "name": "HOWELL 2RCA to 2RCA Male Stereo Hi-Fi Cable 2M (AU0703)",
+    "price": 101550,
+    "name": "HOWELL Kabel Audio AUX 3.5MM - 2x 6.35MM (AU0703)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.9,
     "reviewsCount": 165,
-    "badge": "2RCA to 2RCA",
+    "badge": "Audio Cable",
     "sku": "AU0703",
-    "tagline": "Stereo Dual RCA Male to Male | OFC Conductor | Hi-Fi Grade | 2M",
-    "summary": "Dual RCA interconnect cable for amplifiers, DACs, and turntables.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio AUX 3.5MM - 2x 6.35MM (AU0703) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2950,11 +2982,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0703",
-      "Connector": "2RCA Male to 2RCA Male",
-      "Conductor": "OFC 99.99%",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Audiophile grade low-capacitance cable for warm analog sound.",
+    "description": "HOWELL Kabel Audio AUX 3.5MM - 2x 6.35MM (AU0703) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0703.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0703/au0703-01.webp",
@@ -2966,16 +2998,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0803",
-    "price": 45000,
-    "name": "HOWELL Optical Toslink Digital Audio Cable 2M (AU0803)",
+    "price": 93100,
+    "name": "HOWELL Kabel Audio AUX 3.5MM - 2rca (AU0803)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 5,
     "reviewsCount": 190,
-    "badge": "Optical Toslink",
+    "badge": "Audio Cable",
     "sku": "AU0803",
-    "tagline": "S/PDIF Digital Optical Toslink | Fiber Core | Surround Sound | 2M",
-    "summary": "Digital optical audio cable delivering uncompressed 5.1/7.1 surround sound to soundbars.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio AUX 3.5MM - 2rca (AU0803) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -2986,11 +3018,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0803",
-      "Core": "PMMA Optical Fiber",
-      "Audio": "Dolby Digital & DTS",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Zero ground loop electrical hum thanks to optical isolation.",
+    "description": "HOWELL Kabel Audio AUX 3.5MM - 2rca (AU0803) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0803.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0803/au0803-01.webp",
@@ -3002,16 +3034,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au0903",
-    "price": 58000,
-    "name": "HOWELL XLR Male to XLR Female Balanced Mic Cable 2M (AU0903)",
+    "price": 77000,
+    "name": "HOWELL Kabel Audio RCA (MF) (AU0903)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 5,
     "reviewsCount": 215,
-    "badge": "XLR Balanced",
+    "badge": "Audio Cable",
     "sku": "AU0903",
-    "tagline": "3-Pin Balanced XLR M-F | Heavy Shielding | Studio & Stage | 2M",
-    "summary": "Balanced 3-pin XLR microphone cable with zinc alloy die-cast connectors.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio RCA (MF) (AU0903) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -3022,11 +3054,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU0903",
-      "Connector": "3-Pin XLR Male to Female",
-      "Conductor": "Balanced OFC Twisted Pair",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Noise-free signal for condenser microphones and audio consoles.",
+    "description": "HOWELL Kabel Audio RCA (MF) (AU0903) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU0903.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au0903/au0903-01.webp",
@@ -3038,16 +3070,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au1003",
-    "price": 31000,
-    "name": "HOWELL 3.5mm Headphone Jack Extension Cable 2M (AU1003)",
+    "price": 126950,
+    "name": "HOWELL Kabel Audio Xlr (MF) (AU1003)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.8,
     "reviewsCount": 178,
-    "badge": "3.5mm Extension",
+    "badge": "Audio Cable",
     "sku": "AU1003",
-    "tagline": "3.5mm Male to 3.5mm Female Extension | Gold Plated | 2M",
-    "summary": "Extends the reach of your existing headphones or audio cables by 2 meters.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio Xlr (MF) (AU1003) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -3058,10 +3090,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU1003",
-      "Connector": "3.5mm M to 3.5mm F",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Convenient extra reach without audio fidelity degradation.",
+    "description": "HOWELL Kabel Audio Xlr (MF) (AU1003) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU1003.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au1003/au1003-01.webp",
@@ -3077,19 +3110,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-audio-au1103",
-    "price": 28000,
-    "name": "HOWELL 3.5mm Audio Y-Splitter Cable (AU1103)",
+    "price": 126950,
+    "name": "HOWELL Kabel Audio Xlr (MF) Nylon (AU1103)",
     "category": "audio",
     "categoryName": "Audio Cables",
     "rating": 4.8,
     "reviewsCount": 142,
-    "badge": "Audio Splitter",
+    "badge": "Audio Cable",
     "sku": "AU1103",
-    "tagline": "3.5mm Male to Dual 3.5mm Female Headphone Splitter | 20cm",
-    "summary": "Share music from one device with two pairs of headphones simultaneously.",
+    "tagline": "Audio Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Audio Xlr (MF) Nylon (AU1103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "20cm"
+        "2M"
       ],
       "colors": [
         "Black"
@@ -3097,10 +3130,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AU1103",
-      "Type": "1 Male to 2 Female Splitter",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "Audio Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compact Y-splitter for flights and shared listening sessions.",
+    "description": "HOWELL Kabel Audio Xlr (MF) Nylon (AU1103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/audio-cable/AU1103.webp",
     "gallery": [
       "assets/products/gallery/hw-audio-au1103/au1103-01.webp",
@@ -3116,16 +3150,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-ac01",
-    "price": 38000,
-    "name": "HOWELL USB-A to Lightning Fast Charging Cable (AC01)",
+    "price": 133700,
+    "name": "HOWELL Kabel USB 4IN1 Charger PD 65W (AC01)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 260,
-    "badge": "Fast Charge",
+    "badge": "4-in-1 PD 65W",
     "sku": "AC01",
-    "tagline": "2.4A Fast Charging | Reinforced SR Joint | iPhone Compatible | 1M",
-    "summary": "Durable USB-A to Lightning charging and data transfer cable for iPhones and iPads.",
+    "tagline": "4-in-1 PD 65W | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB 4IN1 Charger PD 65W (AC01) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1M"
@@ -3136,11 +3170,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AC01",
-      "Output": "5V 2.4A",
-      "Connector": "USB-A to Lightning",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Smart chip prevents over-voltage damage to your phone battery.",
+    "description": "HOWELL Kabel USB 4IN1 Charger PD 65W (AC01) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/AC01.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac01/ac01-01.webp",
@@ -3152,16 +3186,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-ac02",
-    "price": 35000,
-    "name": "HOWELL USB-A to Type-C 3A Fast Charging Cable (AC02)",
+    "price": 44850,
+    "name": "HOWELL Kabel USB Type A to C 2A (1PACK = 2PCS) (AC02)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 230,
-    "badge": "QC 3.0 3A",
+    "badge": "AC02",
     "sku": "AC02",
-    "tagline": "Quick Charge 3.0 | 3A Max Output | 480Mbps Sync | 1M",
-    "summary": "Fast charging USB-A to USB Type-C cable with 56kÎ© pull-up resistor for safety.",
+    "tagline": "AC02 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB Type A to C 2A (1PACK = 2PCS) (AC02) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1M"
@@ -3172,11 +3206,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AC02",
-      "Output": "3A Max / QC 3.0",
-      "Connector": "USB-A to Type-C",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compatible with Samsung, Xiaomi, and other Type-C smartphones.",
+    "description": "HOWELL Kabel USB Type A to C 2A (1PACK = 2PCS) (AC02) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/AC02.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac02/ac02-01.webp",
@@ -3188,16 +3222,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-ac03",
-    "price": 29000,
-    "name": "HOWELL USB-A to Micro USB Durable Data Cable (AC03)",
+    "price": 44850,
+    "name": "HOWELL Kabel USB Type A to C 3A Black (1.2 Meter) (AC03)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.8,
     "reviewsCount": 180,
-    "badge": "Micro USB 2.4A",
+    "badge": "AC03",
     "sku": "AC03",
-    "tagline": "2.4A Charging | High-Speed 480Mbps Data | 1M",
-    "summary": "Reliable Micro-USB cable for power banks, wireless mice, and older mobile devices.",
+    "tagline": "AC03 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB Type A to C 3A Black (1.2 Meter) (AC03) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1M"
@@ -3208,11 +3242,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AC03",
-      "Output": "5V 2.4A",
-      "Connector": "USB-A to Micro USB",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Built with pure copper wires for efficient charging.",
+    "description": "HOWELL Kabel USB Type A to C 3A Black (1.2 Meter) (AC03) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/AC03.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac03/ac03-01.webp",
@@ -3224,16 +3258,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-ac04",
-    "price": 48000,
-    "name": "HOWELL 3-in-1 Universal Multi-Charging Cable (AC04)",
+    "price": 44850,
+    "name": "HOWELL Kabel USB Type A to C 3A Green (1.2 Meter) (AC04)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 310,
-    "badge": "3-in-1 Multi",
+    "badge": "AC04",
     "sku": "AC04",
-    "tagline": "Lightning + Type-C + Micro USB | 3.5A Total | Braided Cord | 1.2M",
-    "summary": "All-in-one charging cable featuring 3 connector heads to charge multiple devices at once.",
+    "tagline": "AC04 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB Type A to C 3A Green (1.2 Meter) (AC04) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.2M"
@@ -3244,11 +3278,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AC04",
-      "Output": "3.5A Total Max",
-      "Connectors": "Lightning, Type-C, Micro-USB",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "The ultimate travel cable for family trips and road trips.",
+    "description": "HOWELL Kabel USB Type A to C 3A Green (1.2 Meter) (AC04) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/AC04.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac04/ac04-01.webp",
@@ -3260,19 +3294,23 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-ac05",
-    "price": 45000,
-    "name": "HOWELL Type-C to Lightning PD 20W Fast Cable (AC05)",
+    "price": 27100,
+    "name": "HOWELL Kabel USB 3.2 AM - CM (AC05)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 275,
-    "badge": "PD 20W Fast",
+    "badge": "AC05",
     "sku": "AC05",
-    "tagline": "Power Delivery 20W | 50% Charge in 30 Mins | iPhone Fast | 1M",
-    "summary": "USB-C to Lightning cable supporting Power Delivery 20W for iPhone 11-14 series.",
+    "tagline": "AC05 | 30CM, 90CM, 1M, 1.8M, 3M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB 3.2 AM - CM (AC05) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1M"
+        "30CM",
+        "90CM",
+        "1M",
+        "1.8M",
+        "3M"
       ],
       "colors": [
         "White"
@@ -3280,11 +3318,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "AC05",
-      "Power Delivery": "PD 20W Max",
-      "Connector": "USB-C to Lightning",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "30CM, 90CM, 1M, 1.8M, 3M",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Charges iPhone from 0 to 50% in approximately 30 minutes.",
+    "description": "HOWELL Kabel USB 3.2 AM - CM (AC05) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/AC05.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-ac05/ac05-01.webp",
@@ -3301,20 +3339,27 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-acc-ac05/ac05-12.webp",
       "assets/products/gallery/hw-acc-ac05/ac05-13.webp",
       "assets/products/gallery/hw-acc-ac05/ac05-14.webp"
-    ]
+    ],
+    "lengthSkuMap": {
+      "30CM": "AC0501",
+      "90CM": "AC0502",
+      "1M": "AC0503",
+      "1.8M": "AC0504",
+      "3M": "AC0505"
+    }
   },
   {
     "id": "hw-acc-cc01",
-    "price": 49000,
-    "name": "HOWELL Dual USB Fast Car Charger 3.1A Metal (CC01)",
+    "price": 46550,
+    "name": "HOWELL Kabel USB Type C to C 3A Black (1.2 Meter) (CC01)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 195,
-    "badge": "Dual USB Car",
+    "badge": "CC01",
     "sku": "CC01",
-    "tagline": "Dual USB Ports | 3.1A Max | Solid Aluminum Alloy Body",
-    "summary": "Miniature dual USB car charger fitting flush into standard 12V/24V cigarette lighter sockets.",
+    "tagline": "CC01 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB Type C to C 3A Black (1.2 Meter) (CC01) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Car Adapter"
@@ -3325,11 +3370,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "CC01",
-      "Input": "DC 12V-24V",
-      "Output": "5V 3.1A Dual",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Heavy-duty aluminum alloy body with soft blue LED power ring.",
+    "description": "HOWELL Kabel USB Type C to C 3A Black (1.2 Meter) (CC01) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/CC01.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-cc01/cc01-01.webp",
@@ -3340,16 +3385,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-cc02",
-    "price": 65000,
-    "name": "HOWELL USB-C PD + USB-A 36W Fast Car Charger (CC02)",
+    "price": 46550,
+    "name": "HOWELL Kabel USB Type C to C 3A Green (1.2 Meter) (CC02)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 180,
-    "badge": "PD 36W Car",
+    "badge": "CC02",
     "sku": "CC02",
-    "tagline": "PD 20W + QC 3.0 18W | 36W Dual Fast Charge | Intelligent IC",
-    "summary": "High-output 36W car charger capable of fast-charging two devices simultaneously on the go.",
+    "tagline": "CC02 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel USB Type C to C 3A Green (1.2 Meter) (CC02) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Car Adapter"
@@ -3360,11 +3405,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "CC02",
-      "Total Output": "36W Max",
-      "Ports": "1x USB-C PD, 1x USB-A QC3.0",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Multi-protection circuit against overheating and short-circuits.",
+    "description": "HOWELL Kabel USB Type C to C 3A Green (1.2 Meter) (CC02) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/CC02.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-cc02/cc02-01.webp",
@@ -3375,16 +3420,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-charger-gan-65w",
-    "price": 298842,
-    "name": "HOWELL GaN III 65W Fast Charger (HW-C01)",
+    "price": 62650,
+    "name": "HOWELL Adaptor Charger 10W (HW-C01)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 280,
-    "badge": "GaN III 65W",
+    "badge": "Charger 10W",
     "sku": "HW-C01",
-    "tagline": "GaN III Tech | Dual USB-C + USB-A | 65W Power Delivery",
-    "summary": "Compact 65W GaN III fast wall charger powering MacBooks, laptops, iPhones, and Android devices.",
+    "tagline": "Charger 10W | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adaptor Charger 10W (HW-C01) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Wall Plug"
@@ -3395,10 +3440,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW-C01",
-      "Output": "65W Max PD 3.0",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-efficiency Gallium Nitride III power delivery wall adapter.",
+    "description": "HOWELL Adaptor Charger 10W (HW-C01) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/HW-C01.webp",
     "gallery": [
       "assets/products/gallery/hw-charger-gan-65w/hw-c01-01.webp",
@@ -3410,16 +3456,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-charger-pd-30w",
-    "price": 149378,
-    "name": "HOWELL 30W USB-C PD Fast Charger (HW-C02A)",
+    "price": 110850,
+    "name": "HOWELL Adaptor Charger PD 20W + Cable (HW-C02A)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 230,
-    "badge": "PD 30W Fast",
+    "badge": "PD 20W + Cable",
     "sku": "HW-C02A",
-    "tagline": "30W Power Delivery | PPS Support | Fast Charge iPhone / Android",
-    "summary": "Ultra-compact 30W USB-C Power Delivery wall charger optimized for smartphones and tablets.",
+    "tagline": "PD 20W + Cable | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adaptor Charger PD 20W + Cable (HW-C02A) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Wall Plug"
@@ -3430,10 +3476,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW-C02A",
-      "Output": "30W Max PD/PPS",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compact fast charger for latest iPhone and Samsung devices.",
+    "description": "HOWELL Adaptor Charger PD 20W + Cable (HW-C02A) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/HW-C02A.webp",
     "gallery": [
       "assets/products/gallery/hw-charger-pd-30w/hw-c02a-01.webp",
@@ -3445,16 +3492,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-hwc03",
-    "price": 58000,
-    "name": "HOWELL 100W PD Type-C to Type-C Braided Cable 1.5M (HW-C03)",
+    "price": 149800,
+    "name": "HOWELL Adaptor Charger PD 30W (HW-C03)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 210,
-    "badge": "100W PD 5A",
+    "badge": "Charger 30W",
     "sku": "HW-C03",
-    "tagline": "100W Power Delivery | E-Marker Chip | 5A Fast Charge | 1.5M",
-    "summary": "High-power 100W Type-C cable with E-Marker smart chip to safely fast-charge laptops.",
+    "tagline": "Charger 30W | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adaptor Charger PD 30W (HW-C03) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.5M"
@@ -3465,11 +3512,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW-C03",
-      "Power": "100W (20V/5A)",
-      "Chip": "Smart E-Marker",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Charges MacBook Pro, Dell XPS, and iPads at top speeds.",
+    "description": "HOWELL Adaptor Charger PD 30W (HW-C03) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/HW-C03.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-hwc03/hw-c03-01.webp",
@@ -3480,16 +3527,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-hwc03a",
-    "price": 42000,
-    "name": "HOWELL 60W Type-C to Type-C Fast Charging Cable 1M (HW-C03A)",
+    "price": 176000,
+    "name": "HOWELL Adaptor Charger PD 30W + Cable (HW-C03A)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 185,
-    "badge": "60W PD 3A",
+    "badge": "PD 30W + Cable",
     "sku": "HW-C03A",
-    "tagline": "60W Power Delivery | 3A Output | Durable TPE | 1M",
-    "summary": "Everyday 60W USB-C to USB-C charging cable with flexible TPE jacket.",
+    "tagline": "PD 30W + Cable | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adaptor Charger PD 30W + Cable (HW-C03A) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1M"
@@ -3500,10 +3547,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW-C03A",
-      "Power": "60W (20V/3A)",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Fast charging for iPad Pro, Nintendo Switch, and USB-C phones.",
+    "description": "HOWELL Adaptor Charger PD 30W + Cable (HW-C03A) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/HW-C03A.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-hwc03a/hw-c03a-01.webp",
@@ -3514,16 +3562,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-acc-hwc04",
-    "price": 89000,
-    "name": "HOWELL 15W Magnetic Fast Wireless Charger (HW-C04)",
+    "price": 384200,
+    "name": "HOWELL Adaptor Charger PD 65W (HW-C04)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 165,
-    "badge": "15W MagCharge",
+    "badge": "Charger 65W",
     "sku": "HW-C04",
-    "tagline": "Magnetic Wireless Charging | 15W Max | Slim Aluminum Disc",
-    "summary": "Snap-on magnetic wireless charger compatible with MagSafe iPhones and Qi wireless devices.",
+    "tagline": "Charger 65W | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adaptor Charger PD 65W (HW-C04) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Charging Pad + 1M Cable"
@@ -3534,10 +3582,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW-C04",
-      "Output": "15W / 10W / 7.5W / 5W",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Strong magnetic alignment with sleek brushed aluminum body.",
+    "description": "HOWELL Adaptor Charger PD 65W (HW-C04) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/acc-ponsel/HW-C04.webp",
     "gallery": [
       "assets/products/gallery/hw-acc-hwc04/hw-c04-01.webp",
@@ -3551,19 +3600,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-power-cpu-c13-15m",
-    "price": 22411,
-    "name": "HOWELL CPU AC Power Cord C13 (POW-101 - POW-102)",
+    "price": 26750,
+    "name": "HOWELL Kabel Power Adaptor C5 (POW-101 - POW-102)",
     "category": "power-cable",
     "categoryName": "Power & PDU Cables",
     "rating": 4.9,
     "reviewsCount": 450,
-    "badge": "10A 250V C13",
+    "badge": "Power C5",
     "sku": "POW-101 - POW-102",
-    "tagline": "10A 220V | 3x0.75mmÂ² CCA | CEE 7/7 Schuko to C13",
-    "summary": "Standard EU Schuko CEE 7/7 to IEC C13 AC power cord for desktop PCs, monitors, and printers.",
+    "tagline": "Power C5 | 1.2M, 1.8M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Power Adaptor C5 (POW-101 - POW-102) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1.5M",
+        "1.2M",
         "1.8M"
       ],
       "colors": [
@@ -3571,11 +3620,12 @@ const HOWELL_PRODUCTS = [
       ]
     },
     "specs": {
-      "SKU Series": "POW-101 to POW-102",
-      "Rating": "10A / 250V",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "POW-101 - POW-102",
+      "Spesifikasi": "1.2M, 1.8M",
+      "Kategori": "Power & PDU Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Reliable power cable with molded plug stress relief.",
+    "description": "HOWELL Kabel Power Adaptor C5 (POW-101 - POW-102) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/cable-power/POW-101 - POW-102.webp",
     "gallery": [
       "assets/products/gallery/hw-power-cpu-c13-15m/pow-101_-_pow-102-01.webp",
@@ -3585,58 +3635,24 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-power-cpu-c13-15m/pow-101_-_pow-102-05.webp",
       "assets/products/gallery/hw-power-cpu-c13-15m/pow-101_-_pow-102-06.webp",
       "assets/products/gallery/hw-power-cpu-c13-15m/pow-101_-_pow-102-07.webp"
-    ]
+    ],
+    "lengthSkuMap": {
+      "1.2M": "POW-101",
+      "1.8M": "POW-102"
+    }
   },
   {
     "id": "hw-power-c5-mickey-15m",
-    "price": 20917,
-    "name": "HOWELL Laptop Charger Power Cord C5 (POW-201 - POW-202)",
+    "price": 56900,
+    "name": "HOWELL Kabel Power CPU C13 90D (POW-201 - POW-202)",
     "category": "power-cable",
     "categoryName": "Power & PDU Cables",
     "rating": 4.9,
     "reviewsCount": 390,
-    "badge": "C5 Clover 10A",
+    "badge": "Power C13",
     "sku": "POW-201 - POW-202",
-    "tagline": "10A 220V | 3x0.75mmÂ² CCS | CEE 7/7 to IEC C5",
-    "summary": "CEE 7/7 Schuko to 3-prong cloverleaf IEC C5 power cord for laptop charger adapters.",
-    "variants": {
-      "lengths": [
-        "1.5M",
-        "1.8M"
-      ],
-      "colors": [
-        "Black PVC"
-      ]
-    },
-    "specs": {
-      "SKU Series": "POW-201 to POW-202",
-      "Rating": "10A / 250V",
-      "Warranty": "12-Month Warranty"
-    },
-    "description": "Universal laptop charger power cord.",
-    "image": "assets/products/cable-power/POW-201 - POW-202.webp",
-    "gallery": [
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-01.webp",
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-02.webp",
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-03.webp",
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-04.webp",
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-05.webp",
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-06.webp",
-      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-07.webp"
-    ]
-  },
-  {
-    "id": "hw-power-server-c14-c13",
-    "price": 42500,
-    "name": "HOWELL Server PDU Power Cord C13 to C14 (POW-301 - POW-302)",
-    "category": "power-cable",
-    "categoryName": "Power & PDU Cables",
-    "rating": 5,
-    "reviewsCount": 280,
-    "badge": "PDU C13-C14",
-    "sku": "POW-301 - POW-302",
-    "tagline": "10A/16A 250V | IEC C13 to IEC C14 Jumper Cord | Server Rack",
-    "summary": "Heavy-duty server rack PDU power extension cable with molded IEC C13 and C14 connectors.",
+    "tagline": "Power C13 | 1.8M, 3M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Power CPU C13 90D (POW-201 - POW-202) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.8M",
@@ -3647,12 +3663,55 @@ const HOWELL_PRODUCTS = [
       ]
     },
     "specs": {
-      "SKU Series": "POW-301 to POW-302",
-      "Current": "10A 250V",
-      "Wire": "3x0.75mmÂ² Solid Core",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "POW-201 - POW-202",
+      "Spesifikasi": "1.8M, 3M",
+      "Kategori": "Power & PDU Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Industrial server rack PDU jumper for data centers and UPS connections.",
+    "description": "HOWELL Kabel Power CPU C13 90D (POW-201 - POW-202) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
+    "image": "assets/products/cable-power/POW-201 - POW-202.webp",
+    "gallery": [
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-01.webp",
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-02.webp",
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-03.webp",
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-04.webp",
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-05.webp",
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-06.webp",
+      "assets/products/gallery/hw-power-c5-mickey-15m/pow-201_-_pow-202-07.webp"
+    ],
+    "lengthSkuMap": {
+      "1.8M": "POW-201",
+      "3M": "POW-202"
+    }
+  },
+  {
+    "id": "hw-power-server-c14-c13",
+    "price": 26750,
+    "name": "HOWELL Kabel Power CPU C13 (POW-301 - POW-302)",
+    "category": "power-cable",
+    "categoryName": "Power & PDU Cables",
+    "rating": 5,
+    "reviewsCount": 280,
+    "badge": "Power C13",
+    "sku": "POW-301 - POW-302",
+    "tagline": "Power C13 | 1.2M, 1.8M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Power CPU C13 (POW-301 - POW-302) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
+    "variants": {
+      "lengths": [
+        "1.2M",
+        "1.8M"
+      ],
+      "colors": [
+        "Black PVC"
+      ]
+    },
+    "specs": {
+      "SKU Code": "POW-301 - POW-302",
+      "Spesifikasi": "1.2M, 1.8M",
+      "Kategori": "Power & PDU Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
+    },
+    "description": "HOWELL Kabel Power CPU C13 (POW-301 - POW-302) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/cable-power/POW-301 - POW-302.webp",
     "gallery": [
       "assets/products/gallery/hw-power-server-c14-c13/pow-301_-_pow-302-01.webp",
@@ -3662,20 +3721,24 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-power-server-c14-c13/pow-301_-_pow-302-05.webp",
       "assets/products/gallery/hw-power-server-c14-c13/pow-301_-_pow-302-06.webp",
       "assets/products/gallery/hw-power-server-c14-c13/pow-301_-_pow-302-07.webp"
-    ]
+    ],
+    "lengthSkuMap": {
+      "1.2M": "POW-301",
+      "1.8M": "POW-302"
+    }
   },
   {
     "id": "hw-tws-hw01",
-    "price": 358628,
-    "name": "HOWELL ANC Wireless TWS Earbuds (HW01)",
+    "price": 446100,
+    "name": "HOWELL Earphone Bluetooth HW01 (HW01)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 5,
     "reviewsCount": 190,
-    "badge": "35dB ANC",
+    "badge": "Bluetooth TWS",
     "sku": "HW01",
-    "tagline": "Active Noise Cancellation | 35dB ANC | Bluetooth 5.3 | 32H Battery",
-    "summary": "Flagship hybrid active noise cancelling TWS earbuds with transparency mode and 32-hour playback battery life.",
+    "tagline": "Bluetooth TWS | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Bluetooth HW01 (HW01) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Earbuds + Case"
@@ -3686,11 +3749,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW01",
-      "ANC Depth": "35dB Hybrid ANC",
-      "Battery": "32 Hours Total",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Studio acoustics and immersive noise isolation TWS.",
+    "description": "HOWELL Earphone Bluetooth HW01 (HW01) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW01.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw01/hw01-01.webp"
@@ -3698,16 +3761,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw02b",
-    "price": 268971,
-    "name": "HOWELL Dynamic Bass In-Ear Earphones Black (HW02-B)",
+    "price": 223900,
+    "name": "HOWELL Earphone Bluetooth HW02 Black (HW02-B)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 165,
-    "badge": "Deep Bass",
+    "badge": "Bluetooth TWS",
     "sku": "HW02-B",
-    "tagline": "Bluetooth 5.3 | 40ms Low Latency | 10mm Dynamic Drivers | Black",
-    "summary": "Ultra-low latency 40ms gaming wireless earbuds with 10mm dynamic drivers in midnight black.",
+    "tagline": "Bluetooth TWS | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Bluetooth HW02 Black (HW02-B) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Earbuds + Case"
@@ -3718,11 +3781,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW02-B",
-      "Latency": "40ms Game Mode",
-      "Color": "Midnight Black",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Zero audio lag mobile gaming TWS.",
+    "description": "HOWELL Earphone Bluetooth HW02 Black (HW02-B) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW02-B.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw02b/hw02-b-01.webp",
@@ -3735,16 +3798,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw02w",
-    "price": 268971,
-    "name": "HOWELL Dynamic Bass In-Ear Earphones White (HW02-W)",
+    "price": 223900,
+    "name": "HOWELL Earphone Bluetooth HW02 White (HW02-W)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 150,
-    "badge": "Deep Bass",
+    "badge": "Bluetooth TWS",
     "sku": "HW02-W",
-    "tagline": "Bluetooth 5.3 | 40ms Low Latency | Pure White Finish",
-    "summary": "Ultra-low latency 40ms gaming wireless earbuds in clean pure white finish.",
+    "tagline": "Bluetooth TWS | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Bluetooth HW02 White (HW02-W) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Earbuds + Case"
@@ -3755,11 +3818,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW02-W",
-      "Latency": "40ms Game Mode",
-      "Color": "Pure White",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Crisp acoustic soundstage with powerful dynamic bass punch.",
+    "description": "HOWELL Earphone Bluetooth HW02 White (HW02-W) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW02-W.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw02w/hw02-w-01.webp",
@@ -3774,16 +3837,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw03",
-    "price": 194195,
-    "name": "HOWELL Studio In-Ear Monitor Dual Driver (HW03-W & HW03-B)",
+    "price": 32200,
+    "name": "HOWELL Earphone Cable 3.5MM White (HW03-W & HW03-B)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.8,
     "reviewsCount": 140,
-    "badge": "Studio Dual",
+    "badge": "3.5mm Earphone",
     "sku": "HW03-W & HW03-B",
-    "tagline": "Dual Dynamic Titanium Drivers | Detachable Cable | Audiophile Hi-Res",
-    "summary": "Hi-Res wired in-ear studio monitor earphones with titanium driver diaphragms.",
+    "tagline": "3.5mm Earphone | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Cable 3.5MM White (HW03-W & HW03-B) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.2M Cable"
@@ -3793,11 +3856,12 @@ const HOWELL_PRODUCTS = [
       ]
     },
     "specs": {
-      "SKU Series": "HW03-W & HW03-B",
-      "Driver": "10mm Titanium Dual Core",
-      "Warranty": "12-Month Warranty"
+      "SKU Code": "HW03-W & HW03-B",
+      "Spesifikasi": "1.2M Cable",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Clean voice calls and uncolored audiophile music listening.",
+    "description": "HOWELL Earphone Cable 3.5MM White (HW03-W & HW03-B) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW03-W & HW03-B.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw03/hw03-w_hw03-b-01.webp",
@@ -3808,16 +3872,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw04",
-    "price": 78000,
-    "name": "HOWELL Type-C Digital Hi-Fi Earphones with Mic (HW04)",
+    "price": 54200,
+    "name": "HOWELL Earphone Cable 3.5MM Black (HW04)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.8,
     "reviewsCount": 175,
-    "badge": "Type-C DAC",
+    "badge": "3.5mm Earphone",
     "sku": "HW04",
-    "tagline": "Built-in 24-bit DAC | Lossless Type-C Audio | In-Line Remote",
-    "summary": "Digital Type-C earphones featuring lossless HD audio and built-in microphone.",
+    "tagline": "3.5mm Earphone | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Cable 3.5MM Black (HW04) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.2M Cable"
@@ -3828,11 +3892,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW04",
-      "DAC": "24-Bit / 96kHz Digital",
-      "Connector": "USB Type-C",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Plug and play digital earphones for Samsung, iPad, and Xiaomi.",
+    "description": "HOWELL Earphone Cable 3.5MM Black (HW04) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW04.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw04/hw04-01.webp",
@@ -3843,16 +3907,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw05",
-    "price": 85000,
-    "name": "HOWELL Lightning DAC In-Ear Earphones for iPhone (HW05)",
+    "price": 35550,
+    "name": "HOWELL Earphone Cable 3.5MM White (HW05)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 160,
-    "badge": "Lightning DAC",
+    "badge": "3.5mm Earphone",
     "sku": "HW05",
-    "tagline": "Direct Lightning Plug | HD Microphone | Ergonomic Fit",
-    "summary": "In-ear stereo earphones with direct Lightning connection for iPhone.",
+    "tagline": "3.5mm Earphone | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Cable 3.5MM White (HW05) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "1.2M Cable"
@@ -3863,11 +3927,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW05",
-      "Interface": "Apple Lightning",
-      "Driver": "10mm Composite Diaphragm",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Direct Lightning earphones with clear call microphone.",
+    "description": "HOWELL Earphone Cable 3.5MM White (HW05) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW05.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw05/hw05-01.webp",
@@ -3878,16 +3942,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw06",
-    "price": 135000,
-    "name": "HOWELL Sport Wireless Bluetooth Neckband Earphones (HW06)",
+    "price": 83800,
+    "name": "HOWELL Earphone Cable Type C Black (HW06)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.8,
     "reviewsCount": 145,
-    "badge": "Sport Neckband",
+    "badge": "Type-C Earphone",
     "sku": "HW06",
-    "tagline": "IPX5 Sweatproof | 18-Hour Battery | Magnetic Earbuds",
-    "summary": "Flexible ergonomic neckband wireless earphones built for running and workouts.",
+    "tagline": "Type-C Earphone | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Cable Type C Black (HW06) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Neckband"
@@ -3898,11 +3962,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW06",
-      "Waterproof": "IPX5 Sweatproof",
-      "Playtime": "18 Hours Continuous",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Secure fit magnetic earbuds that won't fall out during vigorous exercise.",
+    "description": "HOWELL Earphone Cable Type C Black (HW06) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW06.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw06/hw06-01.webp",
@@ -3913,16 +3977,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-tws-hw07",
-    "price": 175000,
-    "name": "HOWELL True Wireless Stereo ENC Earbuds (HW07)",
+    "price": 69400,
+    "name": "HOWELL Earphone Cable Type C Black (HW07)",
     "category": "gadget-acc",
     "categoryName": "Gadget Acc",
     "rating": 4.9,
     "reviewsCount": 185,
-    "badge": "Dual Mic ENC",
+    "badge": "Type-C Earphone",
     "sku": "HW07",
-    "tagline": "Environmental Noise Cancellation | 4 Microphones | 28H Playtime",
-    "summary": "Crystal-clear calling TWS earbuds with quad-mic environmental noise cancellation.",
+    "tagline": "Type-C Earphone | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Earphone Cable Type C Black (HW07) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Earbuds + Case"
@@ -3933,11 +3997,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HW07",
-      "ENC": "Quad-Mic Noise Canceling",
-      "Bluetooth": "v5.3 Low Energy",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Gadget Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Filters out background street and office noise during phone calls.",
+    "description": "HOWELL Earphone Cable Type C Black (HW07) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/earphone/HW07.webp",
     "gallery": [
       "assets/products/gallery/hw-tws-hw07/hw07-01.webp",
@@ -3951,16 +4015,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-001",
-    "price": 28000,
-    "name": "HOWELL HDMI Male to Female 90-Degree Angle Adapter (ADP001)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K HDMI AF - AF (ADP001)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 210,
-    "badge": "90D HDMI",
+    "badge": "Adapter",
     "sku": "ADP001",
-    "tagline": "Right Angle 90-Degree | 4K 60Hz | Space Saver",
-    "summary": "Solves tight clearance behind wall-mounted TVs by redirecting cables at a 90-degree angle.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AF - AF (ADP001) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -3971,11 +4035,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP001",
-      "Angle": "90 Degree Right Angle",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Prevents severe bending and damage to HDMI cables on wall installations.",
+    "description": "HOWELL Adapter 8K HDMI AF - AF (ADP001) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP001.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-001/adp001-01.webp",
@@ -4021,16 +4085,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-002",
-    "price": 25000,
-    "name": "HOWELL HDMI Female to Female Coupler Extender (ADP002)",
+    "price": 14400,
+    "name": "HOWELL Adapter 4K HDMI AF - AF (ADP002)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 195,
-    "badge": "HDMI Coupler",
+    "badge": "Adapter",
     "sku": "ADP002",
-    "tagline": "Join Two HDMI Cables | 4K 60Hz | Zero Latency",
-    "summary": "Extends HDMI run length by connecting two male cables together seamlessly.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI AF - AF (ADP002) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Coupler"
@@ -4041,11 +4105,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP002",
-      "Connector": "HDMI Female to HDMI Female",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Sturdy female-to-female barrel connector with gold-plated pins.",
+    "description": "HOWELL Adapter 4K HDMI AF - AF (ADP002) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP002.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-002/adp002-01.webp",
@@ -4061,16 +4125,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-003",
-    "price": 28000,
-    "name": "HOWELL HDMI Male to Mini HDMI Female Adapter (ADP003)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K HDMI AM - AF 90D (ADP003)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 140,
-    "badge": "Mini HDMI",
+    "badge": "Adapter",
     "sku": "ADP003",
-    "tagline": "Standard HDMI M to Mini HDMI F | 4K 60Hz | Gold Plated",
-    "summary": "Converts standard HDMI plug to connect with Mini HDMI cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AM - AF 90D (ADP003) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4081,11 +4145,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP003",
-      "Connectors": "HDMI Male to Mini HDMI Female",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Essential adapter for tablets, camcorders, and graphics cards.",
+    "description": "HOWELL Adapter 8K HDMI AM - AF 90D (ADP003) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP003.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-003/adp003-01.webp",
@@ -4102,16 +4166,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-004",
-    "price": 28000,
-    "name": "HOWELL HDMI Male to Micro HDMI Female Adapter (ADP004)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K HDMI AM - AF 270d (ADP004)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 135,
-    "badge": "Micro HDMI",
+    "badge": "Adapter",
     "sku": "ADP004",
-    "tagline": "Standard HDMI M to Micro HDMI F | 4K 60Hz | Gold Plated",
-    "summary": "Converts standard HDMI output to accept Micro HDMI device cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AM - AF 270d (ADP004) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4122,11 +4186,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP004",
-      "Connectors": "HDMI Male to Micro HDMI Female",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compatible with action cameras, Raspberry Pi 4, and ultrabooks.",
+    "description": "HOWELL Adapter 8K HDMI AM - AF 270d (ADP004) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP004.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-004/adp004-01.webp",
@@ -4143,16 +4207,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-005",
-    "price": 32000,
-    "name": "HOWELL DVI 24+1 Male to HDMI Female Adapter (ADP005)",
+    "price": 35550,
+    "name": "HOWELL Adapter 8K HDMI AM - AF Right (ADP005)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 170,
-    "badge": "DVI to HDMI",
+    "badge": "Adapter",
     "sku": "ADP005",
-    "tagline": "DVI-D 24+1 Male to HDMI Female | Bi-Directional | 1080P",
-    "summary": "Converts DVI graphics card output to plug in standard HDMI cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AM - AF Right (ADP005) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4163,11 +4227,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP005",
-      "Connectors": "DVI-D 24+1 Male to HDMI Female",
-      "Resolution": "1920x1200 / 1080P",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Thumb screws secure firm connection to computer graphics ports.",
+    "description": "HOWELL Adapter 8K HDMI AM - AF Right (ADP005) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP005.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-005/adp005-01.webp",
@@ -4189,16 +4253,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-006",
-    "price": 32000,
-    "name": "HOWELL DVI 24+1 Female to HDMI Male Adapter (ADP006)",
+    "price": 35550,
+    "name": "HOWELL Adapter 8K HDMI AM - AF Left (ADP006)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 155,
-    "badge": "HDMI to DVI",
+    "badge": "Adapter",
     "sku": "ADP006",
-    "tagline": "HDMI Male to DVI-D 24+1 Female | Gold Plated | 1080P",
-    "summary": "Converts HDMI source signal into a female DVI socket for DVI monitor cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AM - AF Left (ADP006) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4209,11 +4273,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP006",
-      "Connectors": "HDMI Male to DVI-D Female",
-      "Resolution": "1080P 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Gold-plated pins ensure clean digital signal transmission.",
+    "description": "HOWELL Adapter 8K HDMI AM - AF Left (ADP006) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP006.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-006/adp006-01.webp",
@@ -4235,16 +4299,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-007",
-    "price": 30000,
-    "name": "HOWELL VGA Male to DVI 24+5 Female Converter Adapter (ADP007)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K HDMI AM - AF (ADP007)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 125,
-    "badge": "VGA to DVI",
+    "badge": "Adapter",
     "sku": "ADP007",
-    "tagline": "VGA 15-Pin Male to DVI-I 24+5 Female | Analog Video",
-    "summary": "Connects VGA display outputs to DVI-I monitor cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AM - AF (ADP007) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4255,11 +4319,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP007",
-      "Connectors": "VGA Male to DVI-I 24+5 Female",
-      "Type": "Analog Passthrough",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Molded housing with secure finger thumb screws.",
+    "description": "HOWELL Adapter 8K HDMI AM - AF (ADP007) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP007.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-007/adp007-01.webp",
@@ -4271,16 +4335,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-008",
-    "price": 30000,
-    "name": "HOWELL VGA Female to DVI 24+5 Male Converter Adapter (ADP008)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K HDMI AM - AM (ADP008)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 130,
-    "badge": "DVI to VGA",
+    "badge": "Adapter",
     "sku": "ADP008",
-    "tagline": "DVI-I 24+5 Male to VGA 15-Pin Female | Analog Passthrough",
-    "summary": "Connects DVI-I ports on graphics cards directly to VGA cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K HDMI AM - AM (ADP008) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4291,11 +4355,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP008",
-      "Connectors": "DVI-I 24+5 Male to VGA Female",
-      "Type": "Analog Passthrough",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Converts DVI-I port on PC to standard 15-pin VGA monitor.",
+    "description": "HOWELL Adapter 8K HDMI AM - AM (ADP008) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP008.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-008/adp008-01.webp",
@@ -4310,16 +4374,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-009",
-    "price": 42000,
-    "name": "HOWELL DisplayPort Male to HDMI Female Adapter (ADP009)",
+    "price": 14400,
+    "name": "HOWELL Adapter 4K HDMI AM - AF 90D (ADP009)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 185,
-    "badge": "DP to HDMI",
+    "badge": "Adapter",
     "sku": "ADP009",
-    "tagline": "DP Male to HDMI Female Dongle | 4K 30Hz / 1080P",
-    "summary": "Connects PC DisplayPort output to any HDMI TV or monitor cable.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI AM - AF 90D (ADP009) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -4330,11 +4394,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP009",
-      "Connectors": "DisplayPort Male to HDMI Female",
-      "Resolution": "4K 30Hz / 1080P",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Latch button prevents accidental disconnection from GPU port.",
+    "description": "HOWELL Adapter 4K HDMI AM - AF 90D (ADP009) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP009.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-009/adp009-01.webp",
@@ -4352,16 +4416,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-010",
-    "price": 45000,
-    "name": "HOWELL Mini DisplayPort to HDMI Converter Adapter (ADP010)",
+    "price": 14400,
+    "name": "HOWELL Adapter 4K HDMI AM - AF 270d (ADP010)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 165,
-    "badge": "Mini DP HDMI",
+    "badge": "Adapter",
     "sku": "ADP010",
-    "tagline": "Mini DP Male to HDMI Female | Mac & Surface Compatible",
-    "summary": "Mini DisplayPort to HDMI adapter for MacBooks and laptops.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI AM - AF 270d (ADP010) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -4372,11 +4436,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP010",
-      "Connectors": "Mini DP Male to HDMI Female",
-      "Resolution": "1080P / 4K 30Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compact dongle for connecting MacBooks to meeting room displays.",
+    "description": "HOWELL Adapter 4K HDMI AM - AF 270d (ADP010) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP010.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-010/adp010-01.webp",
@@ -4394,16 +4458,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-011",
-    "price": 48000,
-    "name": "HOWELL DisplayPort Male to VGA Female Adapter (ADP011)",
+    "price": 23200,
+    "name": "HOWELL Adapter 4K HDMI AM - AF Left (ADP011)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 150,
-    "badge": "DP to VGA",
+    "badge": "Adapter",
     "sku": "ADP011",
-    "tagline": "DP Male to VGA 15-Pin Female | Active IC Chipset | 1080P",
-    "summary": "Connects modern DisplayPort GPUs to legacy VGA monitors and projectors.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI AM - AF Left (ADP011) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -4414,11 +4478,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP011",
-      "Connectors": "DP Male to VGA 15-Pin Female",
-      "Chipset": "Active Digital to Analog",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Active digital conversion delivers crisp 1080P analog video.",
+    "description": "HOWELL Adapter 4K HDMI AM - AF Left (ADP011) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP011.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-011/adp011-01.webp",
@@ -4438,16 +4502,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-012",
-    "price": 49000,
-    "name": "HOWELL Mini DisplayPort to VGA Converter Adapter (ADP012)",
+    "price": 23200,
+    "name": "HOWELL Adapter 4K HDMI AM - AF Right (ADP012)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 140,
-    "badge": "Mini DP VGA",
+    "badge": "Adapter",
     "sku": "ADP012",
-    "tagline": "Mini DP to VGA Female | Projector Adapter | 1080P",
-    "summary": "Presentation adapter for MacBooks and Surface tablets to VGA projectors.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI AM - AF Right (ADP012) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -4458,11 +4522,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP012",
-      "Connectors": "Mini DP to VGA Female",
-      "Resolution": "1920x1200 / 1080P",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Reliable classroom and office presentation companion.",
+    "description": "HOWELL Adapter 4K HDMI AM - AF Right (ADP012) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP012.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-012/adp012-01.webp",
@@ -4482,16 +4546,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-013",
-    "price": 46000,
-    "name": "HOWELL DisplayPort Male to DVI Female Adapter (ADP013)",
+    "price": 14400,
+    "name": "HOWELL Adapter 4K HDMI AM - AF (ADP013)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 135,
-    "badge": "DP to DVI",
+    "badge": "Adapter",
     "sku": "ADP013",
-    "tagline": "DisplayPort Male to DVI 24+1 Female | Digital Video",
-    "summary": "Connects DisplayPort graphics ports to DVI desktop monitors.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI AM - AF (ADP013) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -4502,11 +4566,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP013",
-      "Connectors": "DP Male to DVI-D Female",
-      "Resolution": "1920x1080 Full HD",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Direct digital video connection with locking DP latch.",
+    "description": "HOWELL Adapter 4K HDMI AM - AF (ADP013) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP013.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-013/adp013-01.webp",
@@ -4522,16 +4586,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-014",
-    "price": 24000,
-    "name": "HOWELL USB 3.0 to Type-C OTG Metal Adapter (ADP014)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K Mini HDMI (CM) - HDMI (AF) (ADP014)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 4.9,
     "reviewsCount": 220,
-    "badge": "OTG Metal",
+    "badge": "Adapter",
     "sku": "ADP014",
-    "tagline": "USB 3.0 Male to USB-C Female | 5Gbps | Zinc Alloy",
-    "summary": "Adapts older USB-A ports to accept modern Type-C devices and cables.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K Mini HDMI (CM) - HDMI (AF) (ADP014) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Plug"
@@ -4542,11 +4606,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP014",
-      "Speed": "USB 3.0 5Gbps",
-      "Material": "Zinc Alloy Shell",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compact metal casing resistant to scratches and overheating.",
+    "description": "HOWELL Adapter 8K Mini HDMI (CM) - HDMI (AF) (ADP014) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP014.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-014/adp014-01.webp",
@@ -4562,16 +4626,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-015",
-    "price": 24000,
-    "name": "HOWELL Type-C to USB 3.0 Female OTG Adapter (ADP015)",
+    "price": 16100,
+    "name": "HOWELL Adapter 4K Mini HDMI (CM) - HDMI (AF) (ADP015)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 4.9,
     "reviewsCount": 240,
-    "badge": "Type-C OTG",
+    "badge": "Adapter",
     "sku": "ADP015",
-    "tagline": "Type-C Male to USB-A 3.0 Female | Flash Drive OTG | 5Gbps",
-    "summary": "Plug flash drives, mice, and keyboards directly into Type-C phones & laptops.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K Mini HDMI (CM) - HDMI (AF) (ADP015) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Plug"
@@ -4582,11 +4646,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP015",
-      "Interface": "Type-C to USB 3.0 A Female",
-      "Speed": "5Gbps SuperSpeed",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Instant OTG support for tablets and smartphones.",
+    "description": "HOWELL Adapter 4K Mini HDMI (CM) - HDMI (AF) (ADP015) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP015.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-015/adp015-01.webp",
@@ -4602,16 +4666,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-016",
-    "price": 18000,
-    "name": "HOWELL Micro USB to Type-C Adapter Converter (ADP016)",
+    "price": 28450,
+    "name": "HOWELL Adapter 4K HDMI 3IN1 (micro+mini) - HDMI (AF) (ADP016)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 175,
-    "badge": "Micro to Type-C",
+    "badge": "Adapter",
     "sku": "ADP016",
-    "tagline": "Micro USB Female to Type-C Male | Fast Charge & Sync",
-    "summary": "Reuse your old Micro USB cables on new USB-C devices easily.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K HDMI 3IN1 (micro+mini) - HDMI (AF) (ADP016) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Plug"
@@ -4622,11 +4686,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP016",
-      "Connectors": "Micro USB F to Type-C M",
-      "Support": "Charging & Sync",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compact plug converter with 56kÎ© pull-up safety resistor.",
+    "description": "HOWELL Adapter 4K HDMI 3IN1 (micro+mini) - HDMI (AF) (ADP016) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP016.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-016/adp016-01.webp",
@@ -4642,16 +4706,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-017",
-    "price": 18000,
-    "name": "HOWELL Type-C to Micro USB Adapter Converter (ADP017)",
+    "price": 32200,
+    "name": "HOWELL Adapter 8K Micro HDMI (DM) - HDMI (AF) (ADP017)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 160,
-    "badge": "Type-C to Micro",
+    "badge": "Adapter",
     "sku": "ADP017",
-    "tagline": "Type-C Female to Micro USB Male | Charge & Data",
-    "summary": "Charge legacy Micro USB devices using Type-C chargers.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 8K Micro HDMI (DM) - HDMI (AF) (ADP017) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Plug"
@@ -4662,10 +4726,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP017",
-      "Connectors": "Type-C F to Micro USB M",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Keep one Type-C charger for all your devices.",
+    "description": "HOWELL Adapter 8K Micro HDMI (DM) - HDMI (AF) (ADP017) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP017.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-017/adp017-01.webp",
@@ -4683,16 +4748,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-018",
-    "price": 22000,
-    "name": "HOWELL USB-A Male to USB-A Female 90-Degree Adapter (ADP018)",
+    "price": 16100,
+    "name": "HOWELL Adapter 4K Micro HDMI (DM) - HDMI (AF) (ADP018)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 4.8,
     "reviewsCount": 130,
-    "badge": "90D USB-A",
+    "badge": "Adapter",
     "sku": "ADP018",
-    "tagline": "USB 3.0 90-Degree Elbow Angle | Port Saver",
-    "summary": "Protects USB ports in tight spaces from cable bend stress.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K Micro HDMI (DM) - HDMI (AF) (ADP018) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4703,11 +4768,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP018",
-      "Angle": "90 Degree Right Angle",
-      "Speed": "USB 3.0 5Gbps",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Ideal for tight wall mounts and behind PC cases.",
+    "description": "HOWELL Adapter 4K Micro HDMI (DM) - HDMI (AF) (ADP018) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP018.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-018/adp018-01.webp",
@@ -4724,16 +4789,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-019",
-    "price": 20000,
-    "name": "HOWELL USB-A Female to Female Coupler Extension (ADP019)",
+    "price": 23700,
+    "name": "HOWELL Adapter USB 3.0 AM - AF (ADP019)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 4.8,
     "reviewsCount": 140,
-    "badge": "USB Coupler",
+    "badge": "Adapter",
     "sku": "ADP019",
-    "tagline": "USB 3.0 Female to Female Joiner | 5Gbps Data Extension",
-    "summary": "Joins two standard USB male cables together to increase total length.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AM - AF (ADP019) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Coupler"
@@ -4744,11 +4809,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP019",
-      "Connectors": "USB 3.0 Female to Female",
-      "Speed": "5Gbps SuperSpeed",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-speed USB extension coupler with gold-plated pins.",
+    "description": "HOWELL Adapter USB 3.0 AM - AF (ADP019) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP019.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-019/adp019-01.webp",
@@ -4763,16 +4828,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-020",
-    "price": 26000,
-    "name": "HOWELL 3.5mm Male to 6.35mm Female Gold Audio Adapter (ADP020)",
+    "price": 23700,
+    "name": "HOWELL Adapter USB 3.0 AM - AM (ADP020)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 195,
-    "badge": "3.5 to 6.35",
+    "badge": "Adapter",
     "sku": "ADP020",
-    "tagline": "3.5mm Plug to 1/4\" (6.35mm) Jack | 24K Gold Plated",
-    "summary": "Connect studio 6.35mm headphones to phones, tablets, or laptops.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AM - AM (ADP020) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Audio Plug"
@@ -4783,11 +4848,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP020",
-      "Connectors": "3.5mm M to 6.35mm F",
-      "Plating": "24K Gold",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Solid brass construction with knurled grip pattern.",
+    "description": "HOWELL Adapter USB 3.0 AM - AM (ADP020) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP020.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-020/adp020-01.webp",
@@ -4803,16 +4868,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-021",
-    "price": 26000,
-    "name": "HOWELL 6.35mm Male to 3.5mm Female Gold Audio Adapter (ADP021)",
+    "price": 23700,
+    "name": "HOWELL Adapter USB 3.0 AF - AF (ADP021)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 205,
-    "badge": "6.35 to 3.5",
+    "badge": "Adapter",
     "sku": "ADP021",
-    "tagline": "1/4\" (6.35mm) Plug to 3.5mm Jack | 24K Gold Plated",
-    "summary": "Connect standard 3.5mm headphones to guitar amps and mixers.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AF - AF (ADP021) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Audio Plug"
@@ -4823,11 +4888,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP021",
-      "Connectors": "6.35mm M to 3.5mm F",
-      "Plating": "24K Gold",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Audiophile grade connection for electric instruments and mixers.",
+    "description": "HOWELL Adapter USB 3.0 AF - AF (ADP021) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP021.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-021/adp021-01.webp",
@@ -4843,16 +4908,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-022",
-    "price": 25000,
-    "name": "HOWELL 3.5mm Female to Dual RCA Male Audio Splitter (ADP022)",
+    "price": 28450,
+    "name": "HOWELL Adapter USB 3.0 AM - AF Right (ADP022)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 150,
-    "badge": "3.5F to 2RCA",
+    "badge": "Adapter",
     "sku": "ADP022",
-    "tagline": "3.5mm Aux Female to Dual RCA Male | Stereo Splitter",
-    "summary": "Adapts 3.5mm aux cables into red and white RCA audio inputs.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AM - AF Right (ADP022) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4863,11 +4928,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP022",
-      "Connectors": "3.5mm F to 2x RCA M",
-      "Channels": "Stereo Left/Right",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Connect mobile devices to vintage stereo receivers.",
+    "description": "HOWELL Adapter USB 3.0 AM - AF Right (ADP022) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP022.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-022/adp022-01.webp",
@@ -4887,16 +4952,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-023",
-    "price": 25000,
-    "name": "HOWELL 2RCA Female to 3.5mm Male Stereo Adapter (ADP023)",
+    "price": 28450,
+    "name": "HOWELL Adapter USB 3.0 AM - AF Left (ADP023)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 145,
-    "badge": "2RCA to 3.5M",
+    "badge": "Adapter",
     "sku": "ADP023",
-    "tagline": "Dual RCA Female to 3.5mm Male Plug | Stereo Audio",
-    "summary": "Connects RCA cables directly into standard 3.5mm headphone jacks.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AM - AF Left (ADP023) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4907,10 +4972,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP023",
-      "Connectors": "2x RCA F to 3.5mm M",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Simple audio routing for soundcards and powered speakers.",
+    "description": "HOWELL Adapter USB 3.0 AM - AF Left (ADP023) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP023.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-023/adp023-01.webp",
@@ -4930,16 +4996,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-024",
-    "price": 20000,
-    "name": "HOWELL RCA Female to RCA Female Coupler Joiner (ADP024)",
+    "price": 28450,
+    "name": "HOWELL Adapter USB 3.0 AM - AF 90D (ADP024)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 120,
-    "badge": "RCA Coupler",
+    "badge": "Adapter",
     "sku": "ADP024",
-    "tagline": "RCA Female to Female Joiner | Audio / Video Extension",
-    "summary": "Connects two RCA cables together to extend overall reach.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AM - AF 90D (ADP024) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Coupler"
@@ -4950,10 +5016,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP024",
-      "Connectors": "RCA Female to RCA Female",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compact barrel joiner for subwoofer or composite video cables.",
+    "description": "HOWELL Adapter USB 3.0 AM - AF 90D (ADP024) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP024.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-024/adp024-01.webp",
@@ -4971,16 +5038,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-025",
-    "price": 22000,
-    "name": "HOWELL Optical Toslink to 3.5mm Mini Toslink Adapter (ADP025)",
+    "price": 28450,
+    "name": "HOWELL Adapter USB 3.0 AM - AF 270d (ADP025)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 135,
-    "badge": "Mini Toslink",
+    "badge": "Adapter",
     "sku": "ADP025",
-    "tagline": "Standard Toslink F to 3.5mm Optical M | Digital Audio",
-    "summary": "Connects optical cables to MacBook or DAC 3.5mm optical audio outputs.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 AM - AF 270d (ADP025) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -4991,10 +5058,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP025",
-      "Type": "Digital Optical Audio",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Lossless S/PDIF digital fiber optic conversion.",
+    "description": "HOWELL Adapter USB 3.0 AM - AF 270d (ADP025) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP025.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-025/adp025-01.webp",
@@ -5012,16 +5080,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-026",
-    "price": 22000,
-    "name": "HOWELL Optical Toslink Female Coupler Adapter (ADP026)",
+    "price": 32200,
+    "name": "HOWELL Adapter USB 3.0 Af- AF Keystone (ADP026)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 125,
-    "badge": "Toslink Coupler",
+    "badge": "Adapter",
     "sku": "ADP026",
-    "tagline": "Toslink F to Toslink F Coupler | Optical Extension",
-    "summary": "Extends digital optical fiber audio cables without light loss.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 Af- AF Keystone (ADP026) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Coupler"
@@ -5032,10 +5100,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP026",
-      "Connectors": "Toslink F to Toslink F",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Precision alignment sleeve protects the fiber optic lens.",
+    "description": "HOWELL Adapter USB 3.0 Af- AF Keystone (ADP026) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP026.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-026/adp026-01.webp",
@@ -5052,15 +5121,15 @@ const HOWELL_PRODUCTS = [
   {
     "id": "hw-adp-027",
     "price": 22000,
-    "name": "HOWELL 3.5mm Male to Female Right Angle 90D Adapter (ADP027)",
+    "name": "HOWELL Adapter RJ45 FF Keystone (ADP027)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 160,
-    "badge": "90D Audio",
+    "badge": "Adapter",
     "sku": "ADP027",
-    "tagline": "3.5mm 90-Degree Right Angle Adapter | 4-Pole TRRS",
-    "summary": "Low-profile right-angle 3.5mm plug for flush smartphone headphone sockets.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter RJ45 FF Keystone (ADP027) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -5071,11 +5140,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP027",
-      "Pole": "4-Pole TRRS (Mic Supported)",
-      "Angle": "90 Degree",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Prevents bending fatigue on headphone wires plugged into phones.",
+    "description": "HOWELL Adapter RJ45 FF Keystone (ADP027) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP027.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-027/adp027-01.webp",
@@ -5090,16 +5159,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-028",
-    "price": 38000,
-    "name": "HOWELL Type-C to 3.5mm Headphone Jack DAC Adapter (ADP028)",
+    "price": 43200,
+    "name": "HOWELL Adapter USB 3.0 Type C FF Keystone (ADP028)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 210,
-    "badge": "Type-C DAC",
+    "badge": "Adapter",
     "sku": "ADP028",
-    "tagline": "Built-in DAC Chip | 24-Bit / 96kHz | Hi-Res Audio",
-    "summary": "High-resolution Type-C to 3.5mm headphone audio adapter with smart decoding chip.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 Type C FF Keystone (ADP028) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Dongle 10cm"
@@ -5110,11 +5179,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP028",
-      "DAC": "24-Bit / 96kHz Digital",
-      "Connector": "USB-C to 3.5mm Female",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Compatible with iPad, Samsung Galaxy, and Pixel devices.",
+    "description": "HOWELL Adapter USB 3.0 Type C FF Keystone (ADP028) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP028.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-028/adp028-01.webp",
@@ -5129,16 +5198,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-029",
-    "price": 42000,
-    "name": "HOWELL Lightning to 3.5mm Headphone Jack Audio Adapter (ADP029)",
+    "price": 22000,
+    "name": "HOWELL Coupler RJ45 FF (ADP029)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 195,
-    "badge": "Lightning Audio",
+    "badge": "Coupler",
     "sku": "ADP029",
-    "tagline": "Lightning to 3.5mm Aux Adapter | Lossless Sound",
-    "summary": "Connect traditional headphones to iPhone Lightning ports with lossless sound.",
+    "tagline": "Coupler | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Coupler RJ45 FF (ADP029) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Dongle 10cm"
@@ -5149,10 +5218,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP029",
-      "Interface": "Lightning to 3.5mm F",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High fidelity audio conversion with inline volume control support.",
+    "description": "HOWELL Coupler RJ45 FF (ADP029) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP029.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-029/adp029-01.webp",
@@ -5168,16 +5238,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-030",
-    "price": 20000,
-    "name": "HOWELL RJ45 Female to Female Network Coupler Joiner (ADP030)",
+    "price": 54200,
+    "name": "HOWELL Coupler RJ45 FF Aluminum (ADP030)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 180,
-    "badge": "RJ45 Coupler",
+    "badge": "Coupler",
     "sku": "ADP030",
-    "tagline": "Cat6 RJ45 Inline Coupler | Gigabit 1000Mbps | Keystone",
-    "summary": "Connects two Ethernet patch cables end-to-end without loss of Gigabit speed.",
+    "tagline": "Coupler | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Coupler RJ45 FF Aluminum (ADP030) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Coupler"
@@ -5188,11 +5258,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP030",
-      "Bandwidth": "Gigabit 1000Mbps",
-      "Type": "RJ45 8P8C Coupler",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Gold-plated 8P8C contacts ensure reliable network handoff.",
+    "description": "HOWELL Coupler RJ45 FF Aluminum (ADP030) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP030.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-030/adp030-01.webp",
@@ -5208,16 +5278,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-031",
-    "price": 28000,
-    "name": "HOWELL RJ45 1 to 2 Ethernet Splitter Adapter (ADP031)",
+    "price": 33850,
+    "name": "HOWELL Splitter RJ45 1X2 (ADP031)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 160,
-    "badge": "RJ45 Splitter",
+    "badge": "ADP031",
     "sku": "ADP031",
-    "tagline": "RJ45 1 Male to 2 Female Splitter | Network Hub Adapter",
-    "summary": "Splits an Ethernet cable line for alternating device access in offices.",
+    "tagline": "ADP031 | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Splitter RJ45 1X2 (ADP031) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter"
@@ -5228,10 +5298,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP031",
-      "Interface": "1 RJ45 In, 2 RJ45 Out",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Convenient hardware network splitter.",
+    "description": "HOWELL Splitter RJ45 1X2 (ADP031) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP031.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-031/adp031-01.webp",
@@ -5247,16 +5318,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-032",
-    "price": 95000,
-    "name": "HOWELL USB 3.0 to Gigabit RJ45 Ethernet Adapter (ADP032)",
+    "price": 43200,
+    "name": "HOWELL Adapter USB Type C MF (ADP032)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 4.9,
     "reviewsCount": 215,
-    "badge": "USB Gigabit LAN",
+    "badge": "Adapter",
     "sku": "ADP032",
-    "tagline": "USB 3.0 to 1000Mbps Gigabit RJ45 | Aluminum Housing",
-    "summary": "Adds a fast 1000Mbps Gigabit LAN network port to any PC or laptop via USB.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB Type C MF (ADP032) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Dongle 15cm"
@@ -5267,11 +5338,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP032",
-      "Speed": "10/100/1000 Mbps",
-      "Interface": "USB 3.0 to RJ45",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-speed wired network connection for ultrabooks without LAN ports.",
+    "description": "HOWELL Adapter USB Type C MF (ADP032) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP032.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-032/adp032-01.webp",
@@ -5287,16 +5358,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-033",
-    "price": 98000,
-    "name": "HOWELL Type-C to Gigabit RJ45 Ethernet Lan Adapter (ADP033)",
+    "price": 43200,
+    "name": "HOWELL Adapter USB Type C 90D MF (ADP033)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 5,
     "reviewsCount": 230,
-    "badge": "Type-C LAN",
+    "badge": "Adapter",
     "sku": "ADP033",
-    "tagline": "USB-C to Gigabit Ethernet 1000Mbps | MacBook & iPad",
-    "summary": "Reliable, high-speed wired internet connection for modern Type-C laptops.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB Type C 90D MF (ADP033) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Dongle 15cm"
@@ -5307,11 +5378,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP033",
-      "Speed": "1000 Mbps Gigabit",
-      "Interface": "Type-C to RJ45",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Low latency gaming and video conference network connectivity.",
+    "description": "HOWELL Adapter USB Type C 90D MF (ADP033) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP033.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-033/adp033-01.webp",
@@ -5326,16 +5397,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-035",
-    "price": 75000,
-    "name": "HOWELL VGA to HDMI 1080P Converter with Audio Jack (ADP035)",
+    "price": 43200,
+    "name": "HOWELL Adapter USB 3.0 Type C (m) - USB AF (ADP035)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.8,
     "reviewsCount": 150,
-    "badge": "VGA to HDMI",
+    "badge": "Adapter",
     "sku": "ADP035",
-    "tagline": "VGA + 3.5mm Audio In to HDMI Out | 1080P Active Converter",
-    "summary": "Converts legacy VGA desktop computer signals with audio to modern HDMI monitors.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter USB 3.0 Type C (m) - USB AF (ADP035) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -5346,11 +5417,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP035",
-      "Input": "VGA + 3.5mm Audio",
-      "Output": "HDMI 1080P",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Breathes new life into older PCs by connecting them to modern HDMI TVs.",
+    "description": "HOWELL Adapter USB 3.0 Type C (m) - USB AF (ADP035) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP035.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-035/adp035-01.webp",
@@ -5366,16 +5437,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-037",
-    "price": 68000,
-    "name": "HOWELL HDMI to VGA 1080P Active Converter Adapter (ADP037)",
+    "price": 54200,
+    "name": "HOWELL Adapter 4K DP (m) - HDMI (AF) (ADP037)",
     "category": "adapter",
     "categoryName": "Adapter, Switch & Splitter",
     "rating": 4.9,
     "reviewsCount": 185,
-    "badge": "HDMI to VGA",
+    "badge": "Adapter",
     "sku": "ADP037",
-    "tagline": "HDMI Male to VGA Female Converter | 1080P Active IC",
-    "summary": "Connects HDMI laptops to VGA classroom and boardroom projectors.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K DP (m) - HDMI (AF) (ADP037) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Adapter Dongle"
@@ -5386,12 +5457,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP037",
-      "Input": "HDMI Male",
-      "Output": "VGA 15-Pin Female",
-      "Resolution": "1080P 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Adapter, Switch & Splitter",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Essential meeting room dongle for business presentations.",
+    "description": "HOWELL Adapter 4K DP (m) - HDMI (AF) (ADP037) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP037.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-037/adp037-01.webp",
@@ -5406,16 +5476,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-adp-038",
-    "price": 135000,
-    "name": "HOWELL Multiport Type-C 4-in-1 Hub HDMI VGA USB 3.0 (ADP038)",
+    "price": 54200,
+    "name": "HOWELL Adapter 4K DP (m) - Mini DP (f) (ADP038)",
     "category": "computer-acc",
     "categoryName": "Computer Acc",
     "rating": 5,
     "reviewsCount": 240,
-    "badge": "4-in-1 Hub",
+    "badge": "Adapter",
     "sku": "ADP038",
-    "tagline": "Type-C to HDMI 4K + VGA + USB 3.0 + PD 87W | Aluminum Dock",
-    "summary": "All-in-one docking converter hub for modern laptops.",
+    "tagline": "Adapter | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Adapter 4K DP (m) - Mini DP (f) (ADP038) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "Hub 15cm Cable"
@@ -5426,10 +5496,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "ADP038",
-      "Ports": "HDMI 4K, VGA 1080P, USB 3.0, PD 87W",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "Standard",
+      "Kategori": "Computer Acc",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "One USB-C port unlocks complete workstation connectivity.",
+    "description": "HOWELL Adapter 4K DP (m) - Mini DP (f) (ADP038) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/adapter/ADP038.webp",
     "gallery": [
       "assets/products/gallery/hw-adp-038/adp038-01.webp",
@@ -5445,19 +5516,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-8k-dp0203",
-    "price": 62687,
-    "name": "HOWELL DisplayPort 1.4 8K Cable 2M (DP0203)",
+    "price": 1210000,
+    "name": "HOWELL Kabel FO DP - DP 8K 60HZ (DP0203)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.9,
     "reviewsCount": 310,
-    "badge": "DP 1.4 8K",
+    "badge": "DP Fiber 8K",
     "sku": "DP0203",
-    "tagline": "32.4 Gbps | 8K 60Hz / 4K 144Hz | 30AWG CCS | 2M",
-    "summary": "DisplayPort 1.4 cable supporting 32.4Gbps bandwidth, 8K 60Hz, and 4K 144Hz high refresh rates.",
+    "tagline": "DP Fiber 8K | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel FO DP - DP 8K 60HZ (DP0203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Black PVC"
@@ -5465,10 +5536,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0203",
-      "Speed": "32.4 Gbps / 8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "G-Sync and FreeSync gaming monitor link.",
+    "description": "HOWELL Kabel FO DP - DP 8K 60HZ (DP0203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0203.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-8k-dp0203/dp0203-01.webp",
@@ -5482,19 +5554,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-fo-8k-dp0303",
-    "price": 746524,
-    "name": "HOWELL Active Optical Fiber DisplayPort 8K (DP0303)",
+    "price": 106650,
+    "name": "HOWELL Kabel DP - DP 8K 60HZ (DP0303)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 5,
     "reviewsCount": 145,
-    "badge": "DP Optic 8K",
+    "badge": "DP 8K",
     "sku": "DP0303",
-    "tagline": "Active Fiber Optic | 32 Gbps | 8K 60Hz Display Head | 20M",
-    "summary": "Optical DisplayPort 1.4 cable transmitting uncompressed 8K signals up to 50 meters.",
+    "tagline": "DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 8K 60HZ (DP0303) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "20M"
+        "2M"
       ],
       "colors": [
         "Zinc Alloy Shell"
@@ -5502,10 +5574,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0303",
-      "Core": "Active Optic Fiber",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Professional workstation and multi-monitor optical DP link.",
+    "description": "HOWELL Kabel DP - DP 8K 60HZ (DP0303) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0303.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-fo-8k-dp0303/dp0303-01.webp",
@@ -5519,16 +5592,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-16k-dp0403",
-    "price": 95000,
-    "name": "HOWELL DisplayPort 2.0 16K Ultra Cable 2M (DP0403)",
+    "price": 106650,
+    "name": "HOWELL Kabel DP - DP 8K 60HZ (DP0403)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 5,
     "reviewsCount": 170,
-    "badge": "DP 2.0 16K",
+    "badge": "DP 8K",
     "sku": "DP0403",
-    "tagline": "80 Gbps Bandwidth | 16K 60Hz / 8K 120Hz | UHBR10",
-    "summary": "Next-gen DisplayPort 2.0 cable with massive 80Gbps throughput for multi-monitor 16K workstations.",
+    "tagline": "DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 8K 60HZ (DP0403) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5539,11 +5612,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0403",
-      "Bandwidth": "80 Gbps UHBR10",
-      "Resolution": "16K 60Hz / 8K 120Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Extreme bandwidth for VR headsets and high-end visual design monitors.",
+    "description": "HOWELL Kabel DP - DP 8K 60HZ (DP0403) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0403.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-16k-dp0403/dp0403-01.webp",
@@ -5557,16 +5630,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-braid-dp0503",
-    "price": 75000,
-    "name": "HOWELL DisplayPort to DisplayPort Braided 8K Cable 2M (DP0503)",
+    "price": 106650,
+    "name": "HOWELL Kabel DP - DP 8K 60HZ (DP0503)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.9,
     "reviewsCount": 155,
-    "badge": "DP Braided 8K",
+    "badge": "DP 8K",
     "sku": "DP0503",
-    "tagline": "Nylon Braided | 32.4 Gbps | 8K 60Hz / 4K 144Hz | 2M",
-    "summary": "Heavy-duty nylon braided DisplayPort 1.4 cable with gold-plated latching plugs.",
+    "tagline": "DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 8K 60HZ (DP0503) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5577,11 +5650,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0503",
-      "Jacket": "High Density Braid",
-      "Resolution": "8K 60Hz / 4K 144Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Abrasion resistant braided jacket protects against pet chews and friction.",
+    "description": "HOWELL Kabel DP - DP 8K 60HZ (DP0503) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0503.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-braid-dp0503/dp0503-01.webp",
@@ -5595,16 +5668,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-minidp-dp0703",
-    "price": 68000,
-    "name": "HOWELL Mini DisplayPort to DisplayPort 8K Cable 2M (DP0703)",
+    "price": 106650,
+    "name": "HOWELL Kabel DP - DP 8K 60HZ (DP0703)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.9,
     "reviewsCount": 140,
-    "badge": "Mini DP to DP",
+    "badge": "DP 8K",
     "sku": "DP0703",
-    "tagline": "Mini DP to Standard DP | 8K 60Hz / 4K 144Hz | 2M",
-    "summary": "Connects laptops with Mini DP ports to external DisplayPort gaming monitors.",
+    "tagline": "DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 8K 60HZ (DP0703) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5615,11 +5688,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0703",
-      "Connectors": "Mini DP Male to Standard DP Male",
-      "Resolution": "8K 60Hz / 4K 144Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Flawless gaming connection from Surface or ThinkPad to gaming screen.",
+    "description": "HOWELL Kabel DP - DP 8K 60HZ (DP0703) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0703.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-minidp-dp0703/dp0703-01.webp",
@@ -5633,16 +5706,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-hdmi-dp0803",
-    "price": 69000,
-    "name": "HOWELL DisplayPort to HDMI 4K 60Hz HDR Cable 2M (DP0803)",
+    "price": 106650,
+    "name": "HOWELL Kabel DP - DP 8K 60HZ (DP0803)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.9,
     "reviewsCount": 160,
-    "badge": "DP to HDMI 4K",
+    "badge": "DP 8K",
     "sku": "DP0803",
-    "tagline": "DP Male to HDMI Male | 4K 60Hz HDR | Uni-Directional | 2M",
-    "summary": "Direct cable connection from graphics card DisplayPort to 4K HDMI screen.",
+    "tagline": "DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 8K 60HZ (DP0803) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5653,11 +5726,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0803",
-      "Direction": "DisplayPort Source to HDMI Sink",
-      "Resolution": "4K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Smooth 4K 60Hz output without needing separate adapters.",
+    "description": "HOWELL Kabel DP - DP 8K 60HZ (DP0803) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0803.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-hdmi-dp0803/dp0803-01.webp",
@@ -5672,16 +5745,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-dvi-dp0903",
-    "price": 66000,
-    "name": "HOWELL DisplayPort to DVI-D Dual Link Cable 2M (DP0903)",
+    "price": 123550,
+    "name": "HOWELL Kabel DP - DP 16K 60HZ (DP0903)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.8,
     "reviewsCount": 130,
-    "badge": "DP to DVI",
+    "badge": "DP 16K",
     "sku": "DP0903",
-    "tagline": "DisplayPort to DVI 24+1 Male | 1080P 60Hz | Gold Plated | 2M",
-    "summary": "Connects PC DisplayPort to high-resolution DVI desktop monitor.",
+    "tagline": "DP 16K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 16K 60HZ (DP0903) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5692,11 +5765,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP0903",
-      "Connectors": "DP Male to DVI-D 24+1 Male",
-      "Resolution": "1920x1080 Full HD",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Direct PC to DVI monitor interconnect.",
+    "description": "HOWELL Kabel DP - DP 16K 60HZ (DP0903) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP0903.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-dvi-dp0903/dp0903-01.webp",
@@ -5710,19 +5783,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-optic-dp1006",
-    "price": 685000,
-    "name": "HOWELL Active Optical Fiber DisplayPort 8K 15M (DP1006)",
+    "price": 397700,
+    "name": "HOWELL Kabel DP - DP 8K 60HZ (DP1006)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 5,
     "reviewsCount": 115,
-    "badge": "DP Optic 15M",
+    "badge": "DP 8K",
     "sku": "DP1006",
-    "tagline": "Active Optic Fiber | 32.4Gbps | 8K 60Hz | 15 Meters",
-    "summary": "Long-distance optical DisplayPort link with zero signal attenuation.",
+    "tagline": "DP 8K | 10M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel DP - DP 8K 60HZ (DP1006) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "15M"
+        "10M"
       ],
       "colors": [
         "Metallic Shell"
@@ -5730,11 +5803,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP1006",
-      "Length": "15 Meters Optical",
-      "Resolution": "8K 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "10M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Zero latency and electromagnetic immunity across 15 meters.",
+    "description": "HOWELL Kabel DP - DP 8K 60HZ (DP1006) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP1006.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-optic-dp1006/dp1006-01.webp",
@@ -5748,16 +5821,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-minihdmi-dp1203",
-    "price": 64000,
-    "name": "HOWELL Mini DisplayPort to HDMI 4K Ultra Cable 2M (DP1203)",
+    "price": 125250,
+    "name": "HOWELL Kabel Mini DP - Mini DP 4K (DP1203)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 4.8,
     "reviewsCount": 135,
-    "badge": "Mini DP HDMI",
+    "badge": "DP1203",
     "sku": "DP1203",
-    "tagline": "Mini DP to HDMI 4K | Surface & MacBook Pro | 2M",
-    "summary": "Connects Mini DisplayPort / Thunderbolt 2 laptops directly to HDMI displays.",
+    "tagline": "DP1203 | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Mini DP - Mini DP 4K (DP1203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5768,11 +5841,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP1203",
-      "Connectors": "Mini DP to HDMI Male",
-      "Resolution": "4K 30Hz / 1080P",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Simple plug-and-play direct connection.",
+    "description": "HOWELL Kabel Mini DP - Mini DP 4K (DP1203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP1203.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-minihdmi-dp1203/dp1203-01.webp",
@@ -5785,16 +5858,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dp-240hz-dp1303",
-    "price": 79000,
-    "name": "HOWELL DisplayPort 1.4 High-Refresh 240Hz Gaming Cable 2M (DP1303)",
+    "price": 125250,
+    "name": "HOWELL Kabel Mini DP - DP 8K (DP1303)",
     "category": "displayport",
     "categoryName": "DisplayPort 8K / 16K",
     "rating": 5,
     "reviewsCount": 190,
-    "badge": "240Hz Gaming",
+    "badge": "DP 8K",
     "sku": "DP1303",
-    "tagline": "Full HD 240Hz / 2K 165Hz / 4K 144Hz | FreeSync & G-Sync | 2M",
-    "summary": "High-refresh esports gaming DisplayPort cable engineered for high FPS displays.",
+    "tagline": "DP 8K | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Mini DP - DP 8K (DP1303) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5805,10 +5878,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DP1303",
-      "Refresh Rates": "240Hz (1080P), 165Hz (2K), 144Hz (4K)",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DisplayPort 8K / 16K",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Smooth frame pacing for competitive esports tournament play.",
+    "description": "HOWELL Kabel Mini DP - DP 8K (DP1303) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dp-cable/DP1303.webp",
     "gallery": [
       "assets/products/gallery/hw-dp-240hz-dp1303/dp1303-01.webp",
@@ -5822,16 +5896,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-fo-20m",
-    "price": 1138086,
-    "name": "HOWELL DVI-D Active Optic Fiber Cable 20M (DVI0103)",
+    "price": 1336950,
+    "name": "HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0103)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 5,
     "reviewsCount": 88,
-    "badge": "DVI Optic 20M",
+    "badge": "DVI Cable",
     "sku": "DVI0103",
-    "tagline": "DVI-D Dual Link 24+1 | Active Fiber Optic | Source Head | 20M",
-    "summary": "DVI-D 24+1 fiber optic long-distance extension cable for medical displays and digital signage.",
+    "tagline": "DVI Cable | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0103) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "20M"
@@ -5842,10 +5916,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DVI0103",
-      "Resolution": "2560x1600 Dual-Link",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Zero signal degradation optical DVI extension link.",
+    "description": "HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0103) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/DVI0103.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-fo-20m/dvi0103-01.webp",
@@ -5858,19 +5933,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-dual-link-2m",
-    "price": 58000,
-    "name": "HOWELL DVI-D Dual Link 24+1 Cable 2M (DVI0203)",
+    "price": 1336950,
+    "name": "HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0203)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.8,
     "reviewsCount": 110,
-    "badge": "DVI-D 24+1",
+    "badge": "DVI Cable",
     "sku": "DVI0203",
-    "tagline": "DVI-D 24+1 Pins | 3840x2400 Resolution | Gold Plated | 2M",
-    "summary": "Heavy-duty DVI-D 24+1 male-to-male cable with dual ferrite cores.",
+    "tagline": "DVI Cable | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Black PVC"
@@ -5878,10 +5953,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DVI0203",
-      "Ferrite Cores": "Dual Anti-Interference",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Stable DVI monitor connection for desktop PCs.",
+    "description": "HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/DVI0203.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-dual-link-2m/dvi0203-01.webp",
@@ -5894,19 +5970,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-braid-dvi0403",
-    "price": 65000,
-    "name": "HOWELL DVI-D to DVI-D Dual Link Braided Cable 2M (DVI0403)",
+    "price": 2047700,
+    "name": "HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0403)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.9,
     "reviewsCount": 95,
-    "badge": "DVI Braided",
+    "badge": "DVI Cable",
     "sku": "DVI0403",
-    "tagline": "Nylon Braided Jacket | DVI-D 24+1 | Gold Plated Plugs | 2M",
-    "summary": "Abrasion-resistant braided DVI-D cable for durable office desktop routing.",
+    "tagline": "DVI Cable | 20M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0403) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "20M"
       ],
       "colors": [
         "Black/Grey Braid"
@@ -5914,11 +5990,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DVI0403",
-      "Jacket": "High Density Nylon Braid",
-      "Resolution": "2560x1600",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "20M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Tough exterior protects against desk pinch points.",
+    "description": "HOWELL Kabel Dvi-dvi D Dual Link FO (DVI0403) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/DVI0403.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-braid-dvi0403/dvi0403-01.webp",
@@ -5931,16 +6007,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-vga-dvi0503",
-    "price": 56000,
-    "name": "HOWELL DVI-I 24+5 Male to VGA Male High-Res Cable 2M (DVI0503)",
+    "price": 79550,
+    "name": "HOWELL Kabel Dvi-dvi D Dual Link (DVI0503)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.8,
     "reviewsCount": 105,
-    "badge": "DVI to VGA",
+    "badge": "DVI Cable",
     "sku": "DVI0503",
-    "tagline": "DVI-I 24+5 Male to VGA 15-Pin Male | Analog Video | 2M",
-    "summary": "Connects DVI-I graphics card output directly to standard VGA monitors.",
+    "tagline": "DVI Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Dvi-dvi D Dual Link (DVI0503) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -5951,11 +6027,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DVI0503",
-      "Connectors": "DVI-I 24+5 to VGA 15-Pin",
-      "Resolution": "1080P Full HD",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Direct cable eliminating the need for bulky adapter blocks.",
+    "description": "HOWELL Kabel Dvi-dvi D Dual Link (DVI0503) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/DVI0503.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-vga-dvi0503/dvi0503-01.webp",
@@ -5968,19 +6044,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-hd-dvi0601",
-    "price": 52000,
-    "name": "HOWELL DVI-D 24+1 Male to Male Heavy-Duty Cable 1.5M (DVI0601)",
+    "price": 79550,
+    "name": "HOWELL Kabel Dvi-dvi D Dual Link (DVI0601)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.8,
     "reviewsCount": 90,
-    "badge": "DVI-D 1.5M",
+    "badge": "DVI Cable",
     "sku": "DVI0601",
-    "tagline": "DVI-D 24+1 Dual Link | High Purity Conductor | 1.5M",
-    "summary": "Compact 1.5-meter DVI-D cable for standard desktop computer desks.",
+    "tagline": "DVI Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Dvi-dvi D Dual Link (DVI0601) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1.5M"
+        "2M"
       ],
       "colors": [
         "Black PVC"
@@ -5988,11 +6064,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "DVI0601",
-      "Length": "1.5 Meters",
-      "Resolution": "2560x1600",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Clean cable management for office workstations.",
+    "description": "HOWELL Kabel Dvi-dvi D Dual Link (DVI0601) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/DVI0601.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-hd-dvi0601/dvi0601-01.webp",
@@ -6005,19 +6081,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-hdmi-hd0102",
-    "price": 48000,
-    "name": "HOWELL HDMI to DVI-D 24+1 Bi-Directional Cable 1.5M (HD0102)",
+    "price": 50800,
+    "name": "HOWELL Kabel HDMI - DVI D Dual Link (HD0102)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.9,
     "reviewsCount": 135,
-    "badge": "HDMI to DVI",
+    "badge": "DVI Cable",
     "sku": "HD0102",
-    "tagline": "Bi-Directional HDMI to DVI-D | Full HD 1080P | 1.5M",
-    "summary": "Bi-directional interconnect between HDMI and DVI video sources.",
+    "tagline": "DVI Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - DVI D Dual Link (HD0102) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "1.5M"
+        "2M"
       ],
       "colors": [
         "Black PVC"
@@ -6025,11 +6101,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HD0102",
-      "Direction": "Bi-Directional",
-      "Resolution": "1080P 60Hz",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Connect Raspberry Pi, PlayStation, or PC to DVI monitors.",
+    "description": "HOWELL Kabel HDMI - DVI D Dual Link (HD0102) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/HD0102.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-hdmi-hd0102/hd0102-01.webp",
@@ -6044,16 +6120,16 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-dvi-hdmi-hd0203",
-    "price": 54000,
-    "name": "HOWELL HDMI to DVI-D 24+1 Gold Bi-Directional Cable 2M (HD0203)",
+    "price": 50800,
+    "name": "HOWELL Kabel HDMI - DVI D Dual Link (HD0203)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.9,
     "reviewsCount": 145,
-    "badge": "HDMI DVI Gold",
+    "badge": "DVI Cable",
     "sku": "HD0203",
-    "tagline": "24K Gold Plated Plugs | Bi-Directional 1080P / 1200P | 2M",
-    "summary": "Premium gold-plated HDMI to DVI-D bi-directional interconnect cable.",
+    "tagline": "DVI Cable | 2M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel HDMI - DVI D Dual Link (HD0203) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
         "2M"
@@ -6064,11 +6140,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "HD0203",
-      "Plating": "24K Gold Plated Contacts",
-      "Resolution": "1920x1200 / 1080P",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "2M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "High-durability gold connectors for frequent plugging and unplugging.",
+    "description": "HOWELL Kabel HDMI - DVI D Dual Link (HD0203) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/dvi-cable/HD0203.webp",
     "gallery": [
       "assets/products/gallery/hw-dvi-hdmi-hd0203/hd0203-01.webp",
@@ -6082,19 +6158,19 @@ const HOWELL_PRODUCTS = [
   },
   {
     "id": "hw-vga-vga0106",
-    "price": 45000,
-    "name": "HOWELL Heavy-Duty VGA 3+6 Male to Male Cable with Dual Ferrite Cores (VGA0106)",
+    "price": 204800,
+    "name": "HOWELL Kabel Vga-vga 3+6 (VGA0106)",
     "category": "dvi-vga",
     "categoryName": "DVI & VGA Cables",
     "rating": 4.9,
     "reviewsCount": 180,
-    "badge": "VGA 3+6 Dual Core",
+    "badge": "VGA Cable",
     "sku": "VGA0106",
-    "tagline": "3+6 Pure Copper Core | Dual Ferrite Noise Chokes | 1080P | 2M",
-    "summary": "High-grade VGA cable with 3 coaxial RGB lines and dual ferrite cores for razor-sharp projector displays.",
+    "tagline": "VGA Cable | 10M | Garansi Resmi 12 & 24 Bulan",
+    "summary": "Produk resmi HOWELL Kabel Vga-vga 3+6 (VGA0106) dengan kualitas standar profesional dan dukungan garansi resmi 12 & 24 bulan.",
     "variants": {
       "lengths": [
-        "2M"
+        "10M"
       ],
       "colors": [
         "Industrial Black"
@@ -6102,12 +6178,11 @@ const HOWELL_PRODUCTS = [
     },
     "specs": {
       "SKU Code": "VGA0106",
-      "Conductor": "3+6 OFC Pure Copper",
-      "Ferrite Cores": "Dual Anti-Interference Chokes",
-      "Resolution": "1920x1080 Full HD",
-      "Warranty": "12-Month Warranty"
+      "Spesifikasi": "10M",
+      "Kategori": "DVI & VGA Cables",
+      "Warranty": "12 & 24 Bulan Resmi"
     },
-    "description": "Anti-ghosting coaxial wiring delivers ghost-free video on projectors and monitors.",
+    "description": "HOWELL Kabel Vga-vga 3+6 (VGA0106) adalah lini produk resmi PT Howell Niaga Indonesia. Dirancang untuk koneksi stabil dan penggunaan harian maupun profesional dengan dukungan garansi resmi 12 & 24 bulan.",
     "image": "assets/products/vga-cable/VGA0106.webp",
     "gallery": [
       "assets/products/gallery/hw-vga-vga0106/vga0106-01.webp",
