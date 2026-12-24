@@ -437,9 +437,64 @@
               return `<div class="brand-story-video-frame ${cls}"><iframe src="${escapeHtml(v.embedUrl)}" title="${escapeHtml(v.title)}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div>`;
             })
             .join("");
+          bindMutedVideoPlayers(videoGrid);
         }
       }
     }
+  }
+
+  function bindMutedVideoPlayers(container) {
+    if (!container) return;
+    container.querySelectorAll("iframe").forEach(iframe => {
+      if (iframe.dataset.hwMuteBound === "1") return;
+      iframe.dataset.hwMuteBound = "1";
+      const src = iframe.getAttribute("src") || "";
+
+      if (/mediadelivery\.net/i.test(src)) {
+        const sendMuteMsg = () => {
+          try {
+            iframe.contentWindow.postMessage(
+              JSON.stringify({ context: "player.js", version: "0.0.11", method: "mute" }),
+              "*"
+            );
+            iframe.contentWindow.postMessage(
+              JSON.stringify({ context: "player.js", version: "0.0.11", method: "setVolume", value: 0 }),
+              "*"
+            );
+          } catch {}
+        };
+        iframe.addEventListener("load", sendMuteMsg);
+
+        let tries = 0;
+        const attachPlayer = () => {
+          if (window.playerjs && typeof window.playerjs.Player === "function") {
+            try {
+              const player = new window.playerjs.Player(iframe);
+              player.on("ready", () => {
+                try { player.mute(); } catch {}
+                try { player.setVolume(0); } catch {}
+                try { player.play(); } catch {}
+              });
+            } catch {}
+            return;
+          }
+          if (tries < 15) {
+            tries += 1;
+            setTimeout(attachPlayer, 200);
+          }
+        };
+        attachPlayer();
+      } else if (/youtube(?:-nocookie)?\.com/i.test(src)) {
+        iframe.addEventListener("load", () => {
+          try {
+            iframe.contentWindow.postMessage(
+              JSON.stringify({ event: "command", func: "mute", args: [] }),
+              "*"
+            );
+          } catch {}
+        });
+      }
+    });
   }
 
   function enforceMutedEmbed(url) {
@@ -452,6 +507,7 @@
       } else if (/youtube(?:-nocookie)?\.com$/i.test(u.hostname)) {
         u.searchParams.set("mute", "1");
         u.searchParams.set("autoplay", "1");
+        u.searchParams.set("enablejsapi", "1");
       }
       return u.toString();
     } catch {
@@ -1215,6 +1271,7 @@
       applyCmsBanners(window.HOWELL_CMS_DATA);
     } else {
       initEditorialHero();
+      bindMutedVideoPlayers(document.getElementById("brand-story-media-grid"));
     }
     renderHeroAndNewSections();
 
