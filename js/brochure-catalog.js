@@ -52,6 +52,10 @@
       filmstripAllTitle: "Navigasi Semua Halaman",
       toastPdfSaved: "PDF halaman berhasil diunduh.",
       toastPdfFail: "Gagal membuat PDF otomatis, membuka tampilan cetak.",
+      allSubcats: "Semua",
+      downloadSubPdf: "Download PDF",
+      toastSubPdfSaved: "PDF sub-kategori berhasil diunduh.",
+      toastSubPdfFail: "Gagal membuat PDF sub-kategori. Silakan coba lagi.",
       catCountLabel: n => `${n} kategori`
     },
     en: {
@@ -92,6 +96,10 @@
       filmstripAllTitle: "All Catalog Pages",
       toastPdfSaved: "Single-page PDF downloaded.",
       toastPdfFail: "Could not build PDF directly, opening print view.",
+      allSubcats: "All",
+      downloadSubPdf: "Download PDF",
+      toastSubPdfSaved: "Sub-category PDF downloaded.",
+      toastSubPdfFail: "Could not build sub-category PDF. Please try again.",
       catCountLabel: n => `${n} categories`
     },
     zh: {
@@ -132,6 +140,10 @@
       filmstripAllTitle: "全部画册页面",
       toastPdfSaved: "单页 PDF 已开始下载。",
       toastPdfFail: "无法直接生成 PDF，已打开打印窗口。",
+      allSubcats: "全部",
+      downloadSubPdf: "下载 PDF",
+      toastSubPdfSaved: "子分类 PDF 已开始下载。",
+      toastSubPdfFail: "无法生成子分类 PDF，请重试。",
       catCountLabel: n => `${n} 个分类`
     }
   };
@@ -139,6 +151,7 @@
   const state = {
     level: 1,
     catSlug: "",
+    subSlug: "",
     pageNo: 1,
     globalQuery: "",
     catQuery: "",
@@ -175,6 +188,18 @@
 
   function getCat(slug) {
     return getCategories().find(c => c.slug === slug) || null;
+  }
+
+  function getSub(cat, subSlug) {
+    if (!cat || !subSlug || !Array.isArray(cat.subcategories)) return null;
+    return cat.subcategories.find(s => s.slug === subSlug) || null;
+  }
+
+  function subName(sub) {
+    if (!sub) return "";
+    if (state.lang === "en") return sub.nameEn || sub.name;
+    if (state.lang === "zh") return sub.nameZh || sub.name;
+    return sub.name;
   }
 
   function getPage(pno) {
@@ -249,6 +274,7 @@
   function readUrlState() {
     const params = new URLSearchParams(window.location.search);
     const kat = params.get("kat") || "";
+    const sub = params.get("sub") || "";
     const hal = parseInt(params.get("hal") || "", 10);
     const total = getMeta().totalPages || 143;
 
@@ -257,25 +283,32 @@
       state.level = 3;
       state.pageNo = hal;
       state.catSlug = kat && getCat(kat) ? kat : (p && p.category ? p.category : "");
+      const cObj = getCat(state.catSlug);
+      state.subSlug = sub && getSub(cObj, sub) ? sub : "";
       return;
     }
     if (kat && getCat(kat)) {
+      const cObj = getCat(kat);
       state.level = 2;
       state.catSlug = kat;
+      state.subSlug = sub && getSub(cObj, sub) ? sub : "";
       state.catQuery = "";
       return;
     }
     state.level = 1;
     state.catSlug = "";
+    state.subSlug = "";
   }
 
   function pushUrlState(replace) {
     const params = new URLSearchParams();
     if (state.level === 2 && state.catSlug) {
       params.set("kat", state.catSlug);
+      if (state.subSlug) params.set("sub", state.subSlug);
     } else if (state.level === 3) {
       params.set("hal", String(state.pageNo));
       if (state.catSlug) params.set("kat", state.catSlug);
+      if (state.subSlug) params.set("sub", state.subSlug);
     }
     const qs = params.toString();
     const nextUrl = "/katalog-pdf/" + (qs ? "?" + qs : "");
@@ -288,16 +321,19 @@
   function goLevel1() {
     state.level = 1;
     state.catSlug = "";
+    state.subSlug = "";
     state.catQuery = "";
     pushUrlState(false);
     render();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  function goLevel2(slug) {
-    if (!getCat(slug)) return goLevel1();
+  function goLevel2(slug, subSlug) {
+    const cat = getCat(slug);
+    if (!cat) return goLevel1();
     state.level = 2;
     state.catSlug = slug;
+    state.subSlug = subSlug && getSub(cat, subSlug) ? subSlug : "";
     state.catQuery = "";
     pushUrlState(false);
     render();
@@ -574,10 +610,12 @@
             </div>
             <span class="bc-count-pill" id="bc-cat-count">${cat.productPages} ${escapeHtml(dict.productPagesWord)}</span>
           </div>
+          <div id="bc-subcat-bar-wrap"></div>
           <div id="bc-level2-grid-wrap"></div>
         </div>
       </section>`;
 
+    renderSubcatPills();
     renderLevel2Grid();
 
     document.getElementById("bc-bc-all")?.addEventListener("click", goLevel1);
@@ -604,27 +642,112 @@
     }
   }
 
+  function renderSubcatPills() {
+    const barWrap = document.getElementById("bc-subcat-bar-wrap");
+    if (!barWrap) return;
+    const cat = getCat(state.catSlug);
+    const subs = cat && Array.isArray(cat.subcategories) ? cat.subcategories : [];
+    if (subs.length === 0) {
+      barWrap.innerHTML = "";
+      return;
+    }
+    const dict = t();
+    const allCount = cat.productPages || 0;
+    const pillsHtml = [
+      `<button type="button" class="bc-subcat-pill${!state.subSlug ? " is-active" : ""}" data-subcat-filter=""><span>${escapeHtml(dict.allSubcats)}</span><span class="bc-subcat-pill-count">(${allCount})</span></button>`
+    ];
+    for (const s of subs) {
+      const cnt = Array.isArray(s.pages) ? s.pages.length : 0;
+      const active = state.subSlug === s.slug;
+      pillsHtml.push(
+        `<button type="button" class="bc-subcat-pill${active ? " is-active" : ""}" data-subcat-filter="${escapeHtml(s.slug)}"><span>${escapeHtml(subName(s))}</span><span class="bc-subcat-pill-count">(${cnt})</span></button>`
+      );
+    }
+    barWrap.innerHTML = `<div class="bc-subcat-bar" role="tablist" aria-label="Filter sub-kategori">${pillsHtml.join("")}</div>`;
+    barWrap.querySelectorAll("[data-subcat-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.subSlug = btn.getAttribute("data-subcat-filter") || "";
+        pushUrlState(true);
+        barWrap.querySelectorAll("[data-subcat-filter]").forEach(b => b.classList.toggle("is-active", b === btn));
+        renderLevel2Grid();
+      });
+    });
+  }
+
   function renderLevel2Grid() {
     const wrap = document.getElementById("bc-level2-grid-wrap");
     const countEl = document.getElementById("bc-cat-count");
     if (!wrap) return;
     const dict = t();
+    const cat = getCat(state.catSlug);
+    const subs = cat && Array.isArray(cat.subcategories) ? cat.subcategories : [];
     const q = state.catQuery.trim().toLowerCase();
 
     const catPages = getPages().filter(p => p.category === state.catSlug && p.kind === "product");
-    const filtered = q
-      ? catPages.filter(p => `${p.searchText || ""} ${p.title || ""} ${(p.skus || []).join(" ")}`.toLowerCase().includes(q))
-      : catPages;
+    const matchesSearch = p => !q || `${p.searchText || ""} ${p.title || ""} ${(p.skus || []).join(" ")}`.toLowerCase().includes(q);
 
-    if (countEl) countEl.textContent = `${filtered.length} ${dict.productPagesWord}`;
+    if (subs.length === 0) {
+      const filtered = catPages.filter(matchesSearch);
+      if (countEl) countEl.textContent = `${filtered.length} ${dict.productPagesWord}`;
+      if (filtered.length === 0) {
+        wrap.innerHTML = `<div class="bc-empty-state"><h3>${escapeHtml(dict.noResultsTitle)}</h3><p>${escapeHtml(dict.noResultsDesc)}</p></div>`;
+        return;
+      }
+      wrap.innerHTML = `<div class="bc-page-grid">${filtered.map(p => buildPageCardHtml(p, false)).join("")}</div>`;
+      bindPageCardClicks(wrap);
+      return;
+    }
 
-    if (filtered.length === 0) {
+    const activeSubs = state.subSlug ? subs.filter(s => s.slug === state.subSlug) : subs;
+    let totalShown = 0;
+    const sectionHtmls = [];
+
+    for (const s of activeSubs) {
+      const subPages = catPages.filter(p => p.subcategory === s.slug && matchesSearch(p));
+      if (subPages.length === 0) continue;
+      totalShown += subPages.length;
+      sectionHtmls.push(`
+        <section class="bc-subcat-section" aria-label="${escapeHtml(subName(s))}">
+          <div class="bc-subcat-head">
+            <div class="bc-subcat-head-left">
+              <h3 class="bc-subcat-title">${escapeHtml(subName(s))}</h3>
+              <span class="bc-count-pill">${subPages.length} ${escapeHtml(dict.productPagesWord)}</span>
+            </div>
+            <button type="button" class="bc-btn-outline bc-btn-sm" data-dl-subcat="${escapeHtml(s.slug)}">${escapeHtml(dict.downloadSubPdf)}</button>
+          </div>
+          <div class="bc-page-grid">${subPages.map(p => buildPageCardHtml(p, false)).join("")}</div>
+        </section>`);
+    }
+
+    if (countEl) countEl.textContent = `${totalShown} ${dict.productPagesWord}`;
+
+    if (sectionHtmls.length === 0) {
       wrap.innerHTML = `<div class="bc-empty-state"><h3>${escapeHtml(dict.noResultsTitle)}</h3><p>${escapeHtml(dict.noResultsDesc)}</p></div>`;
       return;
     }
 
-    wrap.innerHTML = `<div class="bc-page-grid">${filtered.map(p => buildPageCardHtml(p, false)).join("")}</div>`;
+    wrap.innerHTML = `<div class="bc-subcat-sections">${sectionHtmls.join("")}</div>`;
     bindPageCardClicks(wrap);
+    wrap.querySelectorAll("[data-dl-subcat]").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const sSlug = btn.getAttribute("data-dl-subcat");
+        const sObj = getSub(cat, sSlug);
+        if (!sObj) return;
+        const sPages = catPages.filter(p => p.subcategory === sSlug);
+        if (sPages.length === 0) return;
+        btn.disabled = true;
+        btn.textContent = dict.downloading;
+        try {
+          await downloadSubcategoryPdf(cat, sObj, sPages);
+          showToast(dict.toastSubPdfSaved);
+        } catch {
+          showToast(dict.toastSubPdfFail);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = dict.downloadSubPdf;
+        }
+      });
+    });
   }
 
   // ── Level 3: Per-Page Brochure Viewer ────────────────────────────────────
@@ -713,7 +836,7 @@
     document.getElementById("bc-viewer-back")?.addEventListener("click", () => {
       const currentObj = getPage(state.pageNo);
       const targetCat = (currentObj && currentObj.category) || state.catSlug;
-      if (targetCat && getCat(targetCat)) goLevel2(targetCat);
+      if (targetCat && getCat(targetCat)) goLevel2(targetCat, state.subSlug);
       else goLevel1();
     });
 
@@ -838,11 +961,12 @@
       const skuChips = skuList.slice(0, 8).map(s => `<span class="bc-sku-chip">${escapeHtml(s)}</span>`).join("");
       const moreSku = skuList.length > 8 ? `<span>+${skuList.length - 8} SKU</span>` : "";
       const waMsg = `Halo HOWELL, saya ingin menanyakan stok & harga dari Katalog PDF halaman ${pObj.page}: ${pageTitle(pObj)}${skuList.length ? ` (SKU: ${skuList.slice(0, 5).join(", ")})` : ""}.`;
+      const subObj = cat && pObj.subcategory ? getSub(cat, pObj.subcategory) : null;
       metaWrap.innerHTML = `
         <div class="bc-viewer-meta-copy">
           <h2>${escapeHtml(pageTitle(pObj))}</h2>
           <div class="bc-viewer-meta-sub">
-            ${cat ? `<span>${escapeHtml(catName(cat))}</span>` : ""}
+            ${cat ? `<span>${escapeHtml(catName(cat))}${subObj ? ` / ${escapeHtml(subName(subObj))}` : ""}</span>` : ""}
             ${skuChips}${moreSku}
           </div>
         </div>
@@ -895,7 +1019,7 @@
       .slice(0, 48) || "Produk";
   }
 
-  function buildSingleImagePdf(jpegBytes, imgW, imgH) {
+  function buildMultiImagePdf(items) {
     const pageW = 595.28; // A4 width pt
     const pageH = 841.89; // A4 height pt
     const enc = new TextEncoder();
@@ -915,33 +1039,42 @@
       pushStr(`${num} 0 obj\n`);
     }
 
+    const totalObjs = 2 + items.length * 3;
+    const kidsRefs = items.map((_, idx) => `${3 + idx * 3} 0 R`).join(" ");
+
     pushStr("%PDF-1.4\n%\xFF\xFF\xFF\xFF\n");
 
     startObj(1);
     pushStr("<< /Type /Catalog /Pages 2 0 R >>\nendobj\n");
 
     startObj(2);
-    pushStr("<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n");
+    pushStr(`<< /Type /Pages /Kids [${kidsRefs}] /Count ${items.length} >>\nendobj\n`);
 
-    startObj(3);
-    pushStr(`<< /Type /Page /Parent 2 0 R /Resources << /XObject << /Im0 4 0 R >> >> /MediaBox [0 0 ${pageW} ${pageH}] /Contents 5 0 R >>\nendobj\n`);
+    items.forEach((it, idx) => {
+      const pageObjNum = 3 + idx * 3;
+      const imgObjNum = pageObjNum + 1;
+      const contentObjNum = pageObjNum + 2;
 
-    startObj(4);
-    pushStr(`<< /Type /XObject /Subtype /Image /Width ${imgW} /Height ${imgH} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpegBytes.length} >>\nstream\n`);
-    pushBytes(jpegBytes);
-    pushStr("\nendstream\nendobj\n");
+      startObj(pageObjNum);
+      pushStr(`<< /Type /Page /Parent 2 0 R /Resources << /XObject << /Im0 ${imgObjNum} 0 R >> >> /MediaBox [0 0 ${pageW} ${pageH}] /Contents ${contentObjNum} 0 R >>\nendobj\n`);
 
-    const contentStream = `q\n${pageW} 0 0 ${pageH} 0 0 cm\n/Im0 Do\nQ\n`;
-    startObj(5);
-    pushStr(`<< /Length ${contentStream.length} >>\nstream\n${contentStream}endstream\nendobj\n`);
+      startObj(imgObjNum);
+      pushStr(`<< /Type /XObject /Subtype /Image /Width ${it.width} /Height ${it.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${it.jpegBytes.length} >>\nstream\n`);
+      pushBytes(it.jpegBytes);
+      pushStr("\nendstream\nendobj\n");
+
+      const contentStream = `q\n${pageW} 0 0 ${pageH} 0 0 cm\n/Im0 Do\nQ\n`;
+      startObj(contentObjNum);
+      pushStr(`<< /Length ${contentStream.length} >>\nstream\n${contentStream}endstream\nendobj\n`);
+    });
 
     const xrefPos = pos;
-    pushStr("xref\n0 6\n");
+    pushStr(`xref\n0 ${totalObjs + 1}\n`);
     pushStr("0000000000 65535 f \n");
-    for (let i = 1; i <= 5; i++) {
+    for (let i = 1; i <= totalObjs; i++) {
       pushStr(String(offsets[i]).padStart(10, "0") + " 00000 n \n");
     }
-    pushStr(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xrefPos}\n%%EOF`);
+    pushStr(`trailer\n<< /Size ${totalObjs + 1} /Root 1 0 R >>\nstartxref\n${xrefPos}\n%%EOF`);
 
     const totalLen = parts.reduce((sum, u) => sum + u.length, 0);
     const out = new Uint8Array(totalLen);
@@ -961,8 +1094,8 @@
     return bytes;
   }
 
-  async function downloadSinglePagePdf(pageObj) {
-    const url = pageImgUrl(pageObj.page);
+  async function renderPageToJpegItem(pno, quality) {
+    const url = pageImgUrl(pno);
     const img = await new Promise((resolve, reject) => {
       const im = new Image();
       im.crossOrigin = "anonymous";
@@ -970,7 +1103,6 @@
       im.onerror = reject;
       im.src = url;
     });
-
     const canvas = document.createElement("canvas");
     canvas.width = img.naturalWidth || 1600;
     canvas.height = img.naturalHeight || 2263;
@@ -978,20 +1110,39 @@
     ctx.fillStyle = "#FFFFFF";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    const jpegDataUrl = canvas.toDataURL("image/jpeg", quality || 0.92);
+    return {
+      jpegBytes: dataUrlToBytes(jpegDataUrl),
+      width: canvas.width,
+      height: canvas.height
+    };
+  }
 
-    const jpegDataUrl = canvas.toDataURL("image/jpeg", 0.94);
-    const jpegBytes = dataUrlToBytes(jpegDataUrl);
-    const pdfBytes = buildSingleImagePdf(jpegBytes, canvas.width, canvas.height);
+  function triggerPdfDownload(pdfBytes, filename) {
     const blob = new Blob([pdfBytes], { type: "application/pdf" });
     const blobUrl = URL.createObjectURL(blob);
-
     const a = document.createElement("a");
     a.href = blobUrl;
-    a.download = `HOWELL-Katalog-Hal-${padPage(pageObj.page)}-${slugifyFilePart(pageObj.title)}.pdf`;
+    a.download = filename;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
     setTimeout(() => URL.revokeObjectURL(blobUrl), 2500);
+  }
+
+  async function downloadSinglePagePdf(pageObj) {
+    const item = await renderPageToJpegItem(pageObj.page, 0.94);
+    const pdfBytes = buildMultiImagePdf([item]);
+    triggerPdfDownload(pdfBytes, `HOWELL-Katalog-${slugifyFilePart(pageObj.title)}.pdf`);
+  }
+
+  async function downloadSubcategoryPdf(cat, sub, pageObjs) {
+    const items = [];
+    for (const p of pageObjs) {
+      items.push(await renderPageToJpegItem(p.page, 0.9));
+    }
+    const pdfBytes = buildMultiImagePdf(items);
+    triggerPdfDownload(pdfBytes, `HOWELL-Katalog-${slugifyFilePart(sub.slug)}.pdf`);
   }
 
   function printCurrentPage() {

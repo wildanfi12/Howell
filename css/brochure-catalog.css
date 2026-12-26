@@ -480,6 +480,97 @@
   margin-bottom: 20px;
 }
 
+/* Sub-category Filter Pills & Grouped Sections */
+.bc-subcat-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.bc-subcat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid #D1D5DB;
+  background: #FFFFFF;
+  color: #111318;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.bc-subcat-pill:hover {
+  border-color: #111318;
+}
+
+.bc-subcat-pill.is-active {
+  background: #FFC700;
+  border-color: #FFC700;
+  color: #111318;
+}
+
+.bc-subcat-pill-count {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #5B6374;
+}
+
+.bc-subcat-pill.is-active .bc-subcat-pill-count {
+  color: #111318;
+}
+
+.bc-subcat-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+
+.bc-subcat-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bc-subcat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #E5E7EB;
+  padding-bottom: 12px;
+}
+
+.bc-subcat-head-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bc-subcat-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+  color: #111318;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 640px) {
+  .bc-subcat-pill {
+    padding: 7px 13px;
+    font-size: 12px;
+  }
+  .bc-subcat-title {
+    font-size: 16px;
+  }
+}
+
 /* Brochure Thumbnail Page Grid */
 .bc-page-grid {
   display: grid;
