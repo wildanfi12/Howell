@@ -18,14 +18,14 @@
       eyebrow: "KATALOG BROSUR RESMI",
       heroTitle: "Download PDF Center",
       heroDesc: "Jelajahi katalog brosur resmi HOWELL berdasarkan kategori, pilih produk, lalu lihat, cetak, atau simpan brosur per halaman.",
-      btnFullPdf: "Download PDF Lengkap (143 Hal)",
-      btnOpenFull: "Buka Katalog Lengkap (Mulai Hal 1)",
+      btnFullPdf: "Download PDF Lengkap",
+      btnOpenFull: "Buka Katalog Lengkap",
       searchPh: "Cari produk, kode SKU, atau kategori (mis. H0403, HDMI, ADP)...",
       searchInCatPh: "Filter produk atau SKU di kategori ini...",
-      quickCover: "Cover (Hal 1)",
-      quickToc: "Daftar Isi (Hal 2)",
-      quickAbout: "Profil Perusahaan (Hal 3)",
-      quickContact: "Kontak (Hal 143)",
+      quickCover: "Cover",
+      quickToc: "Daftar Isi",
+      quickAbout: "Profil Perusahaan",
+      quickContact: "Kontak",
       catSectionTitle: "Pilih Kategori Brosur",
       catSectionSub: "Klik kategori untuk melihat seluruh halaman brosur produk di dalamnya.",
       allCats: "Semua Kategori",
@@ -58,14 +58,14 @@
       eyebrow: "OFFICIAL BROCHURE CATALOG",
       heroTitle: "Download PDF Center",
       heroDesc: "Browse the official HOWELL brochure catalog by category, pick a product, then view, print, or save each brochure page as PDF.",
-      btnFullPdf: "Download Full PDF (143 Pages)",
-      btnOpenFull: "Open Full Catalog (Start Page 1)",
+      btnFullPdf: "Download Full PDF",
+      btnOpenFull: "Open Full Catalog",
       searchPh: "Search product, SKU, or category (e.g. H0403, HDMI, ADP)...",
       searchInCatPh: "Filter products or SKUs in this category...",
-      quickCover: "Cover (P1)",
-      quickToc: "Contents (P2)",
-      quickAbout: "Company Profile (P3)",
-      quickContact: "Contact (P143)",
+      quickCover: "Cover",
+      quickToc: "Contents",
+      quickAbout: "Company Profile",
+      quickContact: "Contact",
       catSectionTitle: "Choose Brochure Category",
       catSectionSub: "Click any category to browse all product brochure pages inside.",
       allCats: "All Categories",
@@ -98,14 +98,14 @@
       eyebrow: "官方产品画册中心",
       heroTitle: "PDF 画册下载中心",
       heroDesc: "按分类浏览 HOWELL 官方产品画册，选择产品后即可在线查看、打印或保存单页 PDF。",
-      btnFullPdf: "下载完整 PDF (143 页)",
-      btnOpenFull: "浏览完整画册 (从第 1 页开始)",
+      btnFullPdf: "下载完整 PDF",
+      btnOpenFull: "浏览完整画册",
       searchPh: "搜索产品、SKU 或分类 (如 H0403、HDMI、ADP)...",
       searchInCatPh: "筛选本分类内的产品或 SKU...",
-      quickCover: "封面 (第 1 页)",
-      quickToc: "目录 (第 2 页)",
-      quickAbout: "公司简介 (第 3 页)",
-      quickContact: "联系我们 (第 143 页)",
+      quickCover: "封面",
+      quickToc: "目录",
+      quickAbout: "公司简介",
+      quickContact: "联系我们",
       catSectionTitle: "选择画册分类",
       catSectionSub: "点击任意分类即可查看该分类下的全部产品画册页。",
       allCats: "全部分类",
@@ -363,7 +363,7 @@
             </div>
             <div class="bc-hero-actions">
               <a href="${escapeHtml(meta.fullPdfUrl)}" download="HOWELL-Product-Catalog.pdf" rel="noopener noreferrer" class="bc-btn-yellow">
-                ${escapeHtml(dict.btnFullPdf)}${fullSize ? ` (${escapeHtml(fullSize)})` : ""}
+                ${escapeHtml(dict.btnFullPdf)}
               </a>
               <button type="button" class="bc-btn-outline-light" id="bc-open-cover-btn">
                 ${escapeHtml(dict.btnOpenFull)}
@@ -489,7 +489,6 @@
                 <div class="bc-cat-body">
                   <button type="button" class="bc-cat-name-btn" data-open-cat="${escapeHtml(c.slug)}">${escapeHtml(name)}</button>
                   <p class="bc-cat-desc">${escapeHtml(desc)}</p>
-                  <div class="bc-cat-range">${escapeHtml(dict.pageWord)} ${c.start}-${c.end}${sizeStr ? ` | ${escapeHtml(sizeStr)}` : ""}</div>
                   <div class="bc-cat-actions">
                     <button type="button" class="bc-btn-yellow" data-open-cat="${escapeHtml(c.slug)}">${escapeHtml(dict.viewProducts)}</button>
                     <a href="${escapeHtml(c.pdfUrl)}" download="${escapeHtml(pdfFileName)}" rel="noopener noreferrer" class="bc-btn-outline" title="${escapeHtml(dict.downloadCatPdf)}">${escapeHtml(dict.downloadPdf)}</a>
@@ -515,7 +514,6 @@
       <button type="button" class="bc-page-card" data-view-page="${p.page}" data-view-cat="${escapeHtml(p.category || "")}">
         <div class="bc-page-thumb">
           <img src="${thumbImgUrl(p.page)}" alt="${escapeHtml(title)}" width="400" height="566" loading="lazy" decoding="async">
-          <span class="bc-page-num-badge">${escapeHtml(formatPageLabel(p.page))}</span>
         </div>
         <div class="bc-page-info">
           ${showCatLabel && cat ? `<span class="bc-page-cat-label">${escapeHtml(catName(cat))}</span>` : ""}
@@ -553,12 +551,12 @@
           <div class="bc-level-row">
             <div>
               <h1 class="bc-level-title">${escapeHtml(catName(cat))}</h1>
-              <p class="bc-level-meta">${escapeHtml(catDesc(cat))} | ${cat.productPages} ${escapeHtml(dict.productPagesWord)} (${escapeHtml(dict.pageWord)} ${cat.start}-${cat.end})</p>
+              <p class="bc-level-meta">${escapeHtml(catDesc(cat))} | ${cat.productPages} ${escapeHtml(dict.productPagesWord)}</p>
             </div>
             <div class="bc-level-actions">
               <button type="button" class="bc-btn-outline bc-btn-sm" id="bc-back-all-btn">${escapeHtml(dict.allCats)}</button>
               <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-open-cat-cover-btn">${escapeHtml(dict.viewCatCover)}</button>
-              <a href="${escapeHtml(cat.pdfUrl)}" download="${escapeHtml(pdfFileName)}" rel="noopener noreferrer" class="bc-btn-yellow bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}${sizeStr ? ` (${escapeHtml(sizeStr)})` : ""}</a>
+              <a href="${escapeHtml(cat.pdfUrl)}" download="${escapeHtml(pdfFileName)}" rel="noopener noreferrer" class="bc-btn-yellow bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}</a>
             </div>
           </div>
         </div>
@@ -636,14 +634,14 @@
     const front = pages.filter(p => !p.category);
     let html = `<optgroup label="Katalog Utama">`;
     for (const p of front) {
-      html += `<option value="${p.page}" ${p.page === state.pageNo ? "selected" : ""}>${escapeHtml(formatPageLabel(p.page))} - ${escapeHtml(pageTitle(p).slice(0, 38))}</option>`;
+      html += `<option value="${p.page}" ${p.page === state.pageNo ? "selected" : ""}>${escapeHtml(pageTitle(p).slice(0, 42))}</option>`;
     }
     html += `</optgroup>`;
     for (const c of getCategories()) {
       html += `<optgroup label="${escapeHtml(catName(c))}">`;
       for (const p of pages.filter(x => x.category === c.slug)) {
-        const shortT = pageTitle(p).slice(0, 34);
-        html += `<option value="${p.page}" ${p.page === state.pageNo ? "selected" : ""}>${escapeHtml(formatPageLabel(p.page))} - ${escapeHtml(shortT)}</option>`;
+        const shortT = pageTitle(p).slice(0, 40);
+        html += `<option value="${p.page}" ${p.page === state.pageNo ? "selected" : ""}>${escapeHtml(shortT)}</option>`;
       }
       html += `</optgroup>`;
     }
@@ -844,8 +842,7 @@
         <div class="bc-viewer-meta-copy">
           <h2>${escapeHtml(pageTitle(pObj))}</h2>
           <div class="bc-viewer-meta-sub">
-            <span>${escapeHtml(formatPageLabel(pObj.page))} / ${total}</span>
-            ${cat ? `<span>| ${escapeHtml(catName(cat))}</span>` : ""}
+            ${cat ? `<span>${escapeHtml(catName(cat))}</span>` : ""}
             ${skuChips}${moreSku}
           </div>
         </div>
@@ -863,13 +860,12 @@
         ? getPages().filter(p => p.category === cat.slug)
         : getPages();
       if (stripTitle) stripTitle.textContent = cat ? `${dict.filmstripTitle} (${catName(cat)})` : dict.filmstripAllTitle;
-      if (stripRange) stripRange.textContent = cat ? `${dict.pageWord} ${cat.start}-${cat.end}` : `1-${total}`;
+      if (stripRange) stripRange.textContent = "";
       strip.innerHTML = pagesInStrip
         .map(
           p => `
-          <button type="button" class="bc-film-item ${p.page === state.pageNo ? "is-active" : ""}" data-film-page="${p.page}">
-            <img src="${thumbImgUrl(p.page)}" alt="${escapeHtml(formatPageLabel(p.page))}" width="80" height="113" loading="lazy">
-            <span>${p.page}</span>
+          <button type="button" class="bc-film-item ${p.page === state.pageNo ? "is-active" : ""}" data-film-page="${p.page}" aria-label="${escapeHtml(pageTitle(p))}">
+            <img src="${thumbImgUrl(p.page)}" alt="${escapeHtml(pageTitle(p))}" width="80" height="113" loading="lazy">
           </button>`
         )
         .join("");
