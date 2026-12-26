@@ -594,7 +594,6 @@
         });
 
         stage.addEventListener("pointerdown", e => {
-          if (e.target.closest(".hero-ed-arrow")) return;
           if (e.pointerType === "mouse" && e.button !== 0) return;
           isDragging = true;
           didSwipe = false;
