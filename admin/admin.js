@@ -494,14 +494,15 @@
                   <span>Judul Video</span>
                   <input type="text" data-video-field="title" value="${escapeHtml(v.title || "")}" maxlength="140" placeholder="Video Profil Brand HOWELL">
                 </label>
-                <label class="field">
-                  <span>Orientasi Frame</span>
-                  <select data-video-field="orientation">
-                    <option value="landscape" ${ori === "landscape" ? "selected" : ""}>Landscape (16:9)</option>
-                    <option value="banner" ${ori === "banner" ? "selected" : ""}>Banner Lebar (3680×1152)</option>
-                    <option value="portrait" ${ori === "portrait" ? "selected" : ""}>Portrait (9:16)</option>
-                  </select>
-                </label>
+                <div class="field">
+                  <span>Ukuran / Orientasi Frame</span>
+                  <input type="hidden" data-video-field="orientation" value="${ori}">
+                  <div class="video-size-pills" role="group" aria-label="Pilih ukuran video">
+                    <button type="button" class="video-size-pill${ori === "landscape" ? " is-active" : ""}" data-video-ori="landscape">Landscape (16:9)</button>
+                    <button type="button" class="video-size-pill${ori === "banner" ? " is-active" : ""}" data-video-ori="banner">Banner Lebar (3680×1152)</button>
+                    <button type="button" class="video-size-pill${ori === "portrait" ? " is-active" : ""}" data-video-ori="portrait">Portrait (9:16)</button>
+                  </div>
+                </div>
               </div>
               <label class="field">
                 <span>Link URL Video (Bunny Stream / YouTube / Google Drive)</span>
@@ -1112,28 +1113,6 @@
 
     const videosListEl = $("videos-editor-list");
     if (videosListEl) {
-      videosListEl.addEventListener("click", e => {
-        const del = e.target.closest("[data-video-delete]");
-        if (del) {
-          syncVideosToState();
-          state.siteConfig.brandVideos.splice(Number(del.getAttribute("data-video-delete")), 1);
-          renderVideosEditor();
-          return;
-        }
-        const mv = e.target.closest("[data-video-move]");
-        if (mv) {
-          syncVideosToState();
-          const i = Number(mv.getAttribute("data-idx"));
-          const dir = mv.getAttribute("data-video-move") === "up" ? -1 : 1;
-          const arr = state.siteConfig.brandVideos;
-          const j = i + dir;
-          if (j >= 0 && j < arr.length) {
-            [arr[i], arr[j]] = [arr[j], arr[i]];
-            renderVideosEditor();
-          }
-        }
-      });
-
       const refreshVideoRowPreview = row => {
         const urlInp = row.querySelector('[data-video-field="url"]');
         const oriSel = row.querySelector('[data-video-field="orientation"]');
@@ -1155,6 +1134,41 @@
             : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
         }
       };
+
+      videosListEl.addEventListener("click", e => {
+        const oriBtn = e.target.closest("[data-video-ori]");
+        if (oriBtn) {
+          const row = oriBtn.closest("[data-video-idx]");
+          const val = oriBtn.getAttribute("data-video-ori");
+          if (row && val) {
+            const hiddenInp = row.querySelector('[data-video-field="orientation"]');
+            if (hiddenInp) hiddenInp.value = val;
+            row.querySelectorAll("[data-video-ori]").forEach(b => b.classList.toggle("is-active", b === oriBtn));
+            syncVideosToState();
+            refreshVideoRowPreview(row);
+          }
+          return;
+        }
+        const del = e.target.closest("[data-video-delete]");
+        if (del) {
+          syncVideosToState();
+          state.siteConfig.brandVideos.splice(Number(del.getAttribute("data-video-delete")), 1);
+          renderVideosEditor();
+          return;
+        }
+        const mv = e.target.closest("[data-video-move]");
+        if (mv) {
+          syncVideosToState();
+          const i = Number(mv.getAttribute("data-idx"));
+          const dir = mv.getAttribute("data-video-move") === "up" ? -1 : 1;
+          const arr = state.siteConfig.brandVideos;
+          const j = i + dir;
+          if (j >= 0 && j < arr.length) {
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+            renderVideosEditor();
+          }
+        }
+      });
 
       let previewDebounce = null;
       const updateVideoBadgeOnly = row => {
