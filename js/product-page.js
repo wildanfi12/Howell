@@ -108,14 +108,13 @@
   function renderMenus() {
     const cats = getCategories();
 
-    const chevron = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`;
     const mobileCats = document.getElementById("mobile-category-list");
     if (mobileCats) {
       mobileCats.innerHTML = cats
         .map(
           cat => {
             const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
-            return `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cName)}</span>${chevron}</a></li>`;
+            return `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cName)}</span></a></li>`;
           }
         )
         .join("");
@@ -286,7 +285,7 @@
           <div class="pdp-main-media" id="pdp-main-media">
             <img id="pdp-main-img" src="${encodeAssetPath(product.image)}" alt="${escapeHtml(product.name)}" width="580" height="580" fetchpriority="high" onerror="this.src='assets/brand/howell-logo.png'">
             <button type="button" class="pdp-zoom-btn" id="pdp-zoom-trigger" aria-label="Perbesar gambar produk" title="Perbesar gambar">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
             </button>
           </div>
         </div>

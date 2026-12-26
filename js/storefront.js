@@ -243,11 +243,10 @@
 
     const mobileCats = document.getElementById("mobile-category-list");
     if (mobileCats) {
-      const chevron = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`;
       mobileCats.innerHTML = cats
         .map(
           cat =>
-            `<li><button type="button" class="cat-sidebar-btn" data-filter-category="${escapeHtml(cat.id)}"><span>${escapeHtml(cat.name)}</span>${chevron}</button></li>`
+            `<li><button type="button" class="cat-sidebar-btn" data-filter-category="${escapeHtml(cat.id)}"><span>${escapeHtml(cat.name)}</span></button></li>`
         )
         .join("");
     }
@@ -299,7 +298,7 @@
       .map(cat => {
         const icon = CATEGORY_ICONS[cat.id] || CATEGORY_ICONS["adapter"];
         const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
-        const ctaText = d && d.ui ? d.ui.viewCat(cName) : `Lihat ${cName} »`;
+        const ctaText = d && d.ui ? d.ui.viewCat(cName) : `Lihat ${cName}`;
         return `
           <div class="collection-card">
             <div class="collection-icon">${icon}</div>
@@ -366,7 +365,7 @@
       const tabsWrap = document.querySelector(".hero-ed-tabs");
       if (stage) {
         stage.querySelectorAll(".hero-ed-slide").forEach(el => el.remove());
-        const prevBtn = document.getElementById("hero-prev");
+        const scrim = stage.querySelector(".hero-ed-scrim");
         data.heroBanners.forEach((b, i) => {
           const slide = document.createElement("div");
           slide.className = "hero-ed-slide" + (i === 0 ? " is-active" : "");
@@ -375,7 +374,7 @@
           const alt = escapeHtml(b.alt || `Banner HOWELL ${i + 1}`);
           const src = escapeHtml(encodeAssetPath(b.image));
           slide.innerHTML = `<a href="${escapeHtml(href)}" class="hero-ed-link" draggable="false" aria-label="${alt}"><img src="${src}" alt="${alt}" class="hero-ed-img" width="1920" height="1080" draggable="false" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
-          if (prevBtn) stage.insertBefore(slide, prevBtn);
+          if (scrim) stage.insertBefore(slide, scrim);
           else stage.appendChild(slide);
         });
       }
@@ -783,14 +782,14 @@
 
         const btns = [];
         if (state.currentPage > 1) {
-          btns.push(`<button type="button" class="catalog-page-btn" data-page="${state.currentPage - 1}" aria-label="Halaman sebelumnya">&laquo;</button>`);
+          btns.push(`<button type="button" class="catalog-page-btn catalog-page-btn--nav" data-page="${state.currentPage - 1}" aria-label="Halaman sebelumnya">Prev</button>`);
         }
         for (let p = startPage; p <= endPage; p++) {
           const active = p === state.currentPage;
           btns.push(`<button type="button" class="catalog-page-btn${active ? " is-active" : ""}" data-page="${p}"${active ? ' aria-current="page"' : ""} aria-label="Halaman ${p}">${p}</button>`);
         }
         if (state.currentPage < totalPages) {
-          btns.push(`<button type="button" class="catalog-page-btn" data-page="${state.currentPage + 1}" aria-label="Halaman berikutnya">&raquo;</button>`);
+          btns.push(`<button type="button" class="catalog-page-btn catalog-page-btn--nav" data-page="${state.currentPage + 1}" aria-label="Halaman berikutnya">Next</button>`);
         }
 
         moreWrap.innerHTML = `<nav class="catalog-pagination-list" aria-label="Navigasi halaman produk">${btns.join("")}</nav>`;

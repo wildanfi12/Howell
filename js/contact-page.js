@@ -81,14 +81,12 @@
 
   function renderMenus() {
     const cats = getCategories();
-    const chevron = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`;
-
     const mobileCats = document.getElementById("mobile-category-list");
     if (mobileCats) {
       mobileCats.innerHTML = cats
         .map(cat => {
           const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
-          return `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cName)}</span>${chevron}</a></li>`;
+          return `<li><a href="${categoryToPath(cat.id)}" class="cat-sidebar-btn"><span>${escapeHtml(cName)}</span></a></li>`;
         })
         .join("");
     }

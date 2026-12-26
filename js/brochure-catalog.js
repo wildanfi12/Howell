@@ -556,7 +556,7 @@
               <p class="bc-level-meta">${escapeHtml(catDesc(cat))} | ${cat.productPages} ${escapeHtml(dict.productPagesWord)} (${escapeHtml(dict.pageWord)} ${cat.start}-${cat.end})</p>
             </div>
             <div class="bc-level-actions">
-              <button type="button" class="bc-btn-outline bc-btn-sm" id="bc-back-all-btn">← ${escapeHtml(dict.allCats)}</button>
+              <button type="button" class="bc-btn-outline bc-btn-sm" id="bc-back-all-btn">${escapeHtml(dict.allCats)}</button>
               <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-open-cat-cover-btn">${escapeHtml(dict.viewCatCover)}</button>
               <a href="${escapeHtml(cat.pdfUrl)}" download="${escapeHtml(pdfFileName)}" rel="noopener noreferrer" class="bc-btn-yellow bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}${sizeStr ? ` (${escapeHtml(sizeStr)})` : ""}</a>
             </div>
@@ -666,13 +666,13 @@
         <div class="bc-viewer-topbar">
           <div class="container bc-viewer-bar-inner">
             <div class="bc-viewer-group">
-              <button type="button" class="bc-btn-outline bc-btn-sm" id="bc-viewer-back">← ${escapeHtml(backLabel)}</button>
+              <button type="button" class="bc-btn-outline bc-btn-sm" id="bc-viewer-back">${escapeHtml(backLabel)}</button>
             </div>
 
             <div class="bc-viewer-group">
-              <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-prev-btn">← ${escapeHtml(dict.prev)}</button>
+              <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-prev-btn">${escapeHtml(dict.prev)}</button>
               <select id="bc-page-select" class="bc-page-select" aria-label="Pilih halaman">${buildJumpSelectOptions()}</select>
-              <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-next-btn">${escapeHtml(dict.next)} →</button>
+              <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-next-btn">${escapeHtml(dict.next)}</button>
             </div>
 
             <div class="bc-viewer-group">
@@ -688,13 +688,6 @@
             </div>
           </div>
         </div>
-
-        <button type="button" class="bc-stage-nav bc-stage-nav--prev" id="bc-stage-prev" aria-label="${escapeHtml(dict.prev)}">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
-        </button>
-        <button type="button" class="bc-stage-nav bc-stage-nav--next" id="bc-stage-next" aria-label="${escapeHtml(dict.next)}">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-        </button>
 
         <div class="bc-stage-wrap" id="bc-stage-wrap">
           <div class="bc-stage-sheet" id="bc-stage-sheet">
@@ -728,8 +721,6 @@
 
     document.getElementById("bc-prev-btn")?.addEventListener("click", () => setPageInViewer(state.pageNo - 1));
     document.getElementById("bc-next-btn")?.addEventListener("click", () => setPageInViewer(state.pageNo + 1));
-    document.getElementById("bc-stage-prev")?.addEventListener("click", () => setPageInViewer(state.pageNo - 1));
-    document.getElementById("bc-stage-next")?.addEventListener("click", () => setPageInViewer(state.pageNo + 1));
 
     document.getElementById("bc-page-select")?.addEventListener("change", e => {
       setPageInViewer(Number(e.target.value));
@@ -832,18 +823,14 @@
 
     const prevDisabled = state.pageNo <= 1;
     const nextDisabled = state.pageNo >= total;
-    ["bc-prev-btn", "bc-stage-prev"].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.disabled = prevDisabled;
-    });
-    ["bc-next-btn", "bc-stage-next"].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.disabled = nextDisabled;
-    });
+    const prevEl = document.getElementById("bc-prev-btn");
+    if (prevEl) prevEl.disabled = prevDisabled;
+    const nextEl = document.getElementById("bc-next-btn");
+    if (nextEl) nextEl.disabled = nextDisabled;
 
     const backBtn = document.getElementById("bc-viewer-back");
     if (backBtn) {
-      backBtn.textContent = `← ${cat ? `${dict.backToCat} ${catName(cat)}` : dict.allCats}`;
+      backBtn.textContent = cat ? `${dict.backToCat} ${catName(cat)}` : dict.allCats;
     }
 
     // Metadata bar

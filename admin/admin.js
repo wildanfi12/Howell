@@ -638,8 +638,8 @@
             <span class="prod-gallery-num">${i + 1}</span>
           </div>
           <div class="prod-gallery-actions">
-            <button type="button" class="btn btn-outline btn-xs" data-gal-move="prev" data-idx="${i}" title="Geser kiri" ${i === 0 ? "disabled" : ""}>←</button>
-            <button type="button" class="btn btn-outline btn-xs" data-gal-move="next" data-idx="${i}" title="Geser kanan" ${i === list.length - 1 ? "disabled" : ""}>→</button>
+            <button type="button" class="btn btn-outline btn-xs" data-gal-move="prev" data-idx="${i}" title="Geser kiri" ${i === 0 ? "disabled" : ""}>Kiri</button>
+            <button type="button" class="btn btn-outline btn-xs" data-gal-move="next" data-idx="${i}" title="Geser kanan" ${i === list.length - 1 ? "disabled" : ""}>Kanan</button>
             <button type="button" class="btn btn-outline btn-xs" data-gal-setmain="${i}" title="Jadikan foto utama">Utama</button>
             <button type="button" class="btn btn-danger btn-xs" data-gal-del="${i}" title="Hapus foto">Hapus</button>
           </div>
@@ -876,8 +876,8 @@
           <select class="input" data-slot-field="id">${productOptionsHtml(s.id)}</select>
           <input type="text" class="input" data-slot-field="tag" value="${escapeHtml(s.tag || "")}" placeholder="Label badge (mis. HDMI 8K)">
           <div class="row-actions">
-            <button type="button" class="btn btn-outline btn-sm" data-slot-move="up" data-idx="${i}" ${i === 0 ? "disabled" : ""}>↑</button>
-            <button type="button" class="btn btn-outline btn-sm" data-slot-move="down" data-idx="${i}" ${i === heroSlots.length - 1 ? "disabled" : ""}>↓</button>
+            <button type="button" class="btn btn-outline btn-sm" data-slot-move="up" data-idx="${i}" ${i === 0 ? "disabled" : ""}>Naik</button>
+            <button type="button" class="btn btn-outline btn-sm" data-slot-move="down" data-idx="${i}" ${i === heroSlots.length - 1 ? "disabled" : ""}>Turun</button>
             <button type="button" class="btn btn-danger btn-sm" data-slot-del="${i}">Hapus</button>
           </div>
         </div>`
