@@ -68,7 +68,7 @@
         trust1Title: "Distributor Resmi",
         trust1Desc: "PT Howell Niaga Indonesia sejak 2009",
         trust2Title: "Produk Lengkap",
-        trust2Desc: "137 produk kabel & konektivitas",
+        trust2Desc: "183 produk kabel & konektivitas",
         trust3Title: "Garansi Resmi",
         trust3Desc: "Jaminan garansi resmi 12 & 24 bulan",
         trust4Title: "Dukungan Teknis & B2B",
@@ -199,10 +199,10 @@
         m3: "Menjalin hubungan jangka panjang dengan mitra bisnis dan pelanggan.",
         m4: "Terus berinovasi mengikuti perkembangan pasar dan teknologi.",
         ctaTitle: "Siap Bermitra dengan HOWELL Indonesia?",
-        ctaDesc: "Jelajahi 137 produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.",
+        ctaDesc: "Jelajahi 183 produk kabel dan konektivitas resmi kami atau hubungi tim kami untuk kebutuhan proyek dan B2B.",
         btnProducts: "Jelajahi Produk",
         btnContact: "Hubungi Kami",
-        facts: [["Berdiri", "2009"], ["Cakupan", "B2B, B2C, B2G"], ["Katalog", "137 Produk"], ["Garansi", "12 & 24 Bulan"]]
+        facts: [["Berdiri", "2009"], ["Cakupan", "B2B, B2C, B2G"], ["Katalog", "183 Produk"], ["Garansi", "12 & 24 Bulan"]]
       },
       garansi: {
         bcHome: "Beranda",
@@ -301,7 +301,7 @@
         trust1Title: "Official Distributor",
         trust1Desc: "PT Howell Niaga Indonesia since 2009",
         trust2Title: "Complete Lineup",
-        trust2Desc: "137 cable & connectivity products",
+        trust2Desc: "183 cable & connectivity products",
         trust3Title: "Official Warranty",
         trust3Desc: "Official warranty 12 & 24 months",
         trust4Title: "Technical & B2B Support",
@@ -432,10 +432,10 @@
         m3: "Foster lasting long-term relationships with business partners and clients.",
         m4: "Continuously innovate alongside market trends and emerging technologies.",
         ctaTitle: "Ready to Partner with HOWELL Indonesia?",
-        ctaDesc: "Explore our 137 official cable and connectivity products or contact our team for project and B2B needs.",
+        ctaDesc: "Explore our 183 official cable and connectivity products or contact our team for project and B2B needs.",
         btnProducts: "Explore Products",
         btnContact: "Contact Us",
-        facts: [["Established", "2009"], ["Coverage", "B2B, B2C, B2G"], ["Catalog", "137 Products"], ["Warranty", "12 & 24 Months"]]
+        facts: [["Established", "2009"], ["Coverage", "B2B, B2C, B2G"], ["Catalog", "183 Products"], ["Warranty", "12 & 24 Months"]]
       },
       garansi: {
         bcHome: "Home",
@@ -534,7 +534,7 @@
         trust1Title: "官方总代理",
         trust1Desc: "PT Howell Niaga Indonesia 始于 2009",
         trust2Title: "产品齐全",
-        trust2Desc: "137 款专业线缆与连接配件",
+        trust2Desc: "183 款专业线缆与连接配件",
         trust3Title: "官方质保",
         trust3Desc: "12 及 24 个月官方保修",
         trust4Title: "技术与 B2B 支持",
@@ -665,10 +665,10 @@
         m3: "与合作伙伴及各界客户建立长期互信的稳固共赢关系。",
         m4: "持续紧随全球前沿技术发展与市场需求推陈出新。",
         ctaTitle: "准备与 HOWELL 合作了吗？",
-        ctaDesc: "浏览我们 137 款官方认证线缆与连接配件，或联系我们洽谈工程项目与 B2B 采购。",
+        ctaDesc: "浏览我们 183 款官方认证线缆与连接配件，或联系我们洽谈工程项目与 B2B 采购。",
         btnProducts: "浏览全部产品",
         btnContact: "联系我们",
-        facts: [["创立年份", "2009"], ["业务覆盖", "B2B, B2C, B2G"], ["产品目录", "137 款产品"], ["官方质保", "12 及 24 个月"]]
+        facts: [["创立年份", "2009"], ["业务覆盖", "B2B, B2C, B2G"], ["产品目录", "183 款产品"], ["官方质保", "12 及 24 个月"]]
       },
       garansi: {
         bcHome: "首页",
@@ -715,7 +715,7 @@
     if (typeof HOWELL_PRODUCTS !== "undefined" && Array.isArray(HOWELL_PRODUCTS) && HOWELL_PRODUCTS.length > 0) {
       return HOWELL_PRODUCTS.length;
     }
-    return 137;
+    return 183;
   }
 
   function getSavedLang() {

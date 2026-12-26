@@ -2360,6 +2360,52 @@ input:disabled {
   background: var(--hw-yellow-hover);
 }
 
+.pdp-marketplace-box {
+  margin-bottom: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hw-border);
+}
+.pdp-marketplace-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--hw-text-muted);
+  margin-bottom: 8px;
+}
+.pdp-mp-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pdp-mp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  border-radius: var(--hw-radius-pill);
+  border: 1.5px solid var(--hw-border);
+  background: #FFFFFF;
+  color: #111318;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+.pdp-mp-btn--shopee:hover {
+  background: #EE4D2D;
+  border-color: #EE4D2D;
+  color: #FFFFFF;
+}
+.pdp-mp-btn--tokopedia:hover {
+  background: #03AC0E;
+  border-color: #03AC0E;
+  color: #FFFFFF;
+}
+.pdp-mp-btn--tiktok:hover {
+  background: #111318;
+  border-color: #111318;
+  color: #FFFFFF;
+}
+
 .pdp-utility-links {
   display: flex;
   flex-wrap: wrap;

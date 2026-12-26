@@ -25,6 +25,7 @@
     products: [],
     knowledge: [],
     editingProductId: null,
+    editingGallery: [],
     crop: {
       img: null,
       targetW: 1920,
@@ -39,7 +40,7 @@
     banners: ["Banner Website (3680×1152)", "Edit dan crop banner hero (rasio 3680×1152) serta banner penawaran B2B."],
     videos: ["Video Brand", "Tambahkan atau ganti video website dari link Bunny Stream, YouTube, atau Google Drive."],
     products: ["Kelola Produk", "Tambah, edit, hapus produk beserta foto (auto-sync ke Bot AI)."],
-    showcase: ["Hero & Produk Baru", "Atur produk unggulan dan baris Produk Baru di halaman depan."],
+    showcase: ["Produk Unggulan & Produk Baru", "Atur produk unggulan dan baris Produk Baru di halaman depan."],
     bot: ["Bot AI & Akun Admin", "Perbarui pengetahuan Bot AI serta keamanan akun admin."]
   };
 
@@ -620,8 +621,36 @@
       .join("");
   }
 
+  function renderProductGalleryEditor() {
+    const wrap = $("prod-gallery-list");
+    if (!wrap) return;
+    const list = Array.isArray(state.editingGallery) ? state.editingGallery : [];
+    if (list.length === 0) {
+      wrap.innerHTML = `<div class="prod-gallery-empty">Belum ada foto galeri tambahan. Upload atau tempel URL foto untuk menambah.</div>`;
+      return;
+    }
+    wrap.innerHTML = list
+      .map(
+        (url, i) => `
+        <div class="prod-gallery-item" data-gal-idx="${i}">
+          <div class="prod-gallery-thumb">
+            <img src="${escapeHtml(resolveImgUrl(url))}" alt="Galeri ${i + 1}" loading="lazy" onerror="this.src='../assets/brand/howell-logo.png'">
+            <span class="prod-gallery-num">${i + 1}</span>
+          </div>
+          <div class="prod-gallery-actions">
+            <button type="button" class="btn btn-outline btn-xs" data-gal-move="prev" data-idx="${i}" title="Geser kiri" ${i === 0 ? "disabled" : ""}>←</button>
+            <button type="button" class="btn btn-outline btn-xs" data-gal-move="next" data-idx="${i}" title="Geser kanan" ${i === list.length - 1 ? "disabled" : ""}>→</button>
+            <button type="button" class="btn btn-outline btn-xs" data-gal-setmain="${i}" title="Jadikan foto utama">Utama</button>
+            <button type="button" class="btn btn-danger btn-xs" data-gal-del="${i}" title="Hapus foto">Hapus</button>
+          </div>
+        </div>`
+      )
+      .join("");
+  }
+
   function openProductModal(product) {
     state.editingProductId = product ? product.id : null;
+    state.editingGallery = product && Array.isArray(product.gallery) ? product.gallery.filter(Boolean).slice(0, 12) : [];
     $("product-modal-title").textContent = product ? `Edit Produk: ${product.name}` : "Tambah Produk Baru";
 
     $("prod-name").value = product ? product.name || "" : "";
@@ -637,6 +666,13 @@
     $("prod-image").value = product ? product.image || "" : "";
     $("prod-img-preview").src = resolveImgUrl(product ? product.image : "");
 
+    const mp = product && product.marketplaceLinks && typeof product.marketplaceLinks === "object" ? product.marketplaceLinks : {};
+    if ($("prod-mp-shopee")) $("prod-mp-shopee").value = mp.shopee || "";
+    if ($("prod-mp-tokopedia")) $("prod-mp-tokopedia").value = mp.tokopedia || "";
+    if ($("prod-mp-tiktok")) $("prod-mp-tiktok").value = mp.tiktok || "";
+    if ($("prod-gallery-url-input")) $("prod-gallery-url-input").value = "";
+    renderProductGalleryEditor();
+
     const specsObj = product && product.specs ? product.specs : {};
     $("prod-specs").value = Object.entries(specsObj)
       .map(([k, v]) => `${k}: ${v}`)
@@ -648,37 +684,79 @@
   function closeProductModal() {
     $("product-modal").hidden = true;
     state.editingProductId = null;
+    state.editingGallery = [];
+  }
+
+  function compressAndUploadProductFile(file, prefix) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error("File gambar tidak dapat dibaca."));
+      reader.onload = () => {
+        const img = new Image();
+        img.onerror = () => reject(new Error("Format gambar tidak dapat diproses."));
+        img.onload = async () => {
+          const maxDim = 900;
+          const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+          const w = Math.max(1, Math.round(img.width * scale));
+          const h = Math.max(1, Math.round(img.height * scale));
+          const canvas = document.createElement("canvas");
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext("2d");
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = "high";
+          ctx.drawImage(img, 0, 0, w, h);
+          try {
+            const dataUrl = canvasToDataUrl(canvas, 0.88);
+            const url = await uploadDataUrl(dataUrl, prefix || "prod");
+            resolve(url);
+          } catch (err) {
+            reject(err);
+          }
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
   }
 
   async function handleProductImageUpload(file) {
-    const reader = new FileReader();
-    reader.onload = () => {
-      const img = new Image();
-      img.onload = async () => {
-        const maxDim = 900;
-        const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
-        const w = Math.max(1, Math.round(img.width * scale));
-        const h = Math.max(1, Math.round(img.height * scale));
-        const canvas = document.createElement("canvas");
-        canvas.width = w;
-        canvas.height = h;
-        const ctx = canvas.getContext("2d");
-        ctx.imageSmoothingEnabled = true;
-        ctx.imageSmoothingQuality = "high";
-        ctx.drawImage(img, 0, 0, w, h);
-        try {
-          const dataUrl = canvasToDataUrl(canvas, 0.88);
-          const url = await uploadDataUrl(dataUrl, "prod");
-          $("prod-image").value = url;
-          $("prod-img-preview").src = url;
-          showToast("Foto produk berhasil di-upload.");
-        } catch (err) {
-          showToast(err.message || "Gagal upload foto produk.", true);
+    try {
+      const url = await compressAndUploadProductFile(file, "prod");
+      $("prod-image").value = url;
+      $("prod-img-preview").src = url;
+      showToast("Foto produk berhasil di-upload.");
+    } catch (err) {
+      showToast(err.message || "Gagal upload foto produk.", true);
+    }
+  }
+
+  async function handleProductGalleryUpload(files) {
+    const fileList = Array.from(files || []);
+    if (fileList.length === 0) return;
+    const remaining = 12 - state.editingGallery.length;
+    if (remaining <= 0) {
+      showToast("Maksimal 12 foto galeri tambahan.", true);
+      return;
+    }
+    const batch = fileList.slice(0, remaining);
+    let uploaded = 0;
+    for (const f of batch) {
+      try {
+        const url = await compressAndUploadProductFile(f, "prod-gal");
+        if (url && !state.editingGallery.includes(url)) {
+          state.editingGallery.push(url);
+          uploaded += 1;
         }
-      };
-      img.src = reader.result;
-    };
-    reader.readAsDataURL(file);
+      } catch (err) {
+        showToast(err.message || `Gagal upload ${f.name}.`, true);
+      }
+    }
+    renderProductGalleryEditor();
+    if (uploaded > 0) {
+      const skipped = fileList.length > remaining ? ` (dibatasi maks 12)` : "";
+      showToast(`${uploaded} foto galeri berhasil di-upload${skipped}. Klik 'Simpan Produk' untuk menerapkan.`);
+    }
   }
 
   function parseSpecsText(text) {
@@ -701,13 +779,20 @@
     btn.disabled = true;
     btn.textContent = "Menyimpan...";
     try {
+      const mainImg = $("prod-image").value.trim();
       const payload = {
         name: $("prod-name").value.trim(),
         category: $("prod-category").value,
         sku: $("prod-sku").value.trim(),
         price: Number($("prod-price").value || 0),
         badge: $("prod-badge").value.trim(),
-        image: $("prod-image").value.trim(),
+        image: mainImg,
+        gallery: state.editingGallery.filter(u => u && u !== mainImg).slice(0, 12),
+        marketplaceLinks: {
+          shopee: ($("prod-mp-shopee") ? $("prod-mp-shopee").value : "").trim(),
+          tokopedia: ($("prod-mp-tokopedia") ? $("prod-mp-tokopedia").value : "").trim(),
+          tiktok: ($("prod-mp-tiktok") ? $("prod-mp-tiktok").value : "").trim()
+        },
         tagline: $("prod-tagline").value.trim(),
         summary: $("prod-summary").value.trim(),
         description: $("prod-description").value.trim(),
@@ -839,7 +924,7 @@
       });
       state.siteConfig = res.siteConfig;
       try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
-      showToast("Tampilan Hero & Produk Baru berhasil disimpan!");
+      showToast("Tampilan Produk Unggulan & Produk Baru berhasil disimpan!");
     } catch (err) {
       showToast(err.message || "Gagal menyimpan tampilan.", true);
     } finally {
@@ -1222,6 +1307,75 @@
     $("prod-image").addEventListener("input", e => {
       $("prod-img-preview").src = resolveImgUrl(e.target.value.trim());
     });
+
+    const galFileInp = $("prod-gallery-file");
+    if (galFileInp) {
+      galFileInp.addEventListener("change", e => {
+        if (e.target.files?.length) handleProductGalleryUpload(e.target.files);
+        e.target.value = "";
+      });
+    }
+    const galUrlAdd = $("prod-gallery-url-add");
+    if (galUrlAdd) {
+      galUrlAdd.addEventListener("click", () => {
+        const inp = $("prod-gallery-url-input");
+        const val = (inp ? inp.value : "").trim();
+        if (!val) return;
+        if (!/^(https?:\/\/|assets\/|\/(?!\/))/i.test(val)) {
+          showToast("URL foto galeri harus diawali https://, http://, assets/, atau /.", true);
+          return;
+        }
+        if (state.editingGallery.length >= 12) {
+          showToast("Maksimal 12 foto galeri tambahan.", true);
+          return;
+        }
+        if (state.editingGallery.includes(val) || val === $("prod-image").value.trim()) {
+          showToast("Foto tersebut sudah ada di produk ini.", true);
+          return;
+        }
+        state.editingGallery.push(val);
+        inp.value = "";
+        renderProductGalleryEditor();
+      });
+    }
+    const galListEl = $("prod-gallery-list");
+    if (galListEl) {
+      galListEl.addEventListener("click", e => {
+        const del = e.target.closest("[data-gal-del]");
+        if (del) {
+          state.editingGallery.splice(Number(del.getAttribute("data-gal-del")), 1);
+          renderProductGalleryEditor();
+          return;
+        }
+        const mv = e.target.closest("[data-gal-move]");
+        if (mv) {
+          const i = Number(mv.getAttribute("data-idx"));
+          const dir = mv.getAttribute("data-gal-move") === "prev" ? -1 : 1;
+          const j = i + dir;
+          if (j >= 0 && j < state.editingGallery.length) {
+            [state.editingGallery[i], state.editingGallery[j]] = [state.editingGallery[j], state.editingGallery[i]];
+            renderProductGalleryEditor();
+          }
+          return;
+        }
+        const sm = e.target.closest("[data-gal-setmain]");
+        if (sm) {
+          const i = Number(sm.getAttribute("data-gal-setmain"));
+          const chosen = state.editingGallery[i];
+          if (!chosen) return;
+          const prevMain = $("prod-image").value.trim();
+          $("prod-image").value = chosen;
+          $("prod-img-preview").src = resolveImgUrl(chosen);
+          if (prevMain) {
+            state.editingGallery[i] = prevMain;
+          } else {
+            state.editingGallery.splice(i, 1);
+          }
+          renderProductGalleryEditor();
+          showToast("Foto dipindahkan menjadi foto utama. Klik 'Simpan Produk' untuk menyimpan.");
+        }
+      });
+    }
 
     // Showcase
     $("add-hero-slot-btn").addEventListener("click", () => {

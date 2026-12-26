@@ -169,7 +169,7 @@
 
     const pageTitle = `${product.name} | HOWELL Indonesia`;
     const pageDesc = String(product.summary || product.description || `${product.name} resmi PT Howell Niaga Indonesia bergaransi resmi 12 & 24 bulan.`).slice(0, 180);
-    const rawImg = ownImages[0] || "assets/banners/lan/13.png";
+    const rawImg = ownImages[0] || "assets/banners/og-share.jpg";
     const absImg = /^https?:\/\//i.test(rawImg)
       ? rawImg
       : `https://howellcable.com/${encodeAssetPath(rawImg).replace(/^\/+/, "")}`;
@@ -323,6 +323,8 @@
             <a href="#" target="_blank" rel="noopener noreferrer" class="pdp-btn-yellow" id="pdp-wa-now">Beli / Tanya via WhatsApp</a>
           </div>
 
+          ${buildMarketplaceLinksHtml(product)}
+
           <div class="pdp-utility-links">
             <a href="/katalog-pdf/" class="pdp-utility-link">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
@@ -368,6 +370,35 @@
       const fallback = related.length >= 4 ? related : [...related, ...products.filter(p => p.id !== product.id && p.category !== product.category).slice(0, 6 - related.length)];
       relatedGrid.innerHTML = fallback.map(createProductCardHtml).join("");
     }
+  }
+
+  function buildMarketplaceLinksHtml(product) {
+    const mp = product && product.marketplaceLinks && typeof product.marketplaceLinks === "object" ? product.marketplaceLinks : null;
+    if (!mp) return "";
+    const channels = [
+      { key: "shopee", label: "Shopee", cls: "pdp-mp-btn--shopee" },
+      { key: "tokopedia", label: "Tokopedia", cls: "pdp-mp-btn--tokopedia" },
+      { key: "tiktok", label: "TikTok Shop", cls: "pdp-mp-btn--tiktok" }
+    ].filter(c => typeof mp[c.key] === "string" && /^https?:\/\//i.test(mp[c.key].trim()));
+    if (channels.length === 0) return "";
+    const lang = (document.documentElement.lang || "id").toLowerCase();
+    const heading =
+      lang.startsWith("en")
+        ? "Buy directly on Official Store"
+        : lang.startsWith("zh")
+          ? "前往官方店铺直接购买"
+          : "Beli langsung di Official Store";
+    const buttons = channels
+      .map(
+        c =>
+          `<a href="${escapeHtml(mp[c.key].trim())}" target="_blank" rel="noopener noreferrer" class="pdp-mp-btn ${c.cls}">${escapeHtml(c.label)}</a>`
+      )
+      .join("");
+    return `
+      <div class="pdp-marketplace-box">
+        <div class="pdp-marketplace-label">${escapeHtml(heading)}</div>
+        <div class="pdp-mp-links">${buttons}</div>
+      </div>`;
   }
 
   function createProductCardHtml(product) {

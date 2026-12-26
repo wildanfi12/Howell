@@ -9,7 +9,7 @@ window.formatRupiah = function formatRupiah(amount) {
 /**
  * HOWELL Official Master Product Catalog Data Store
  * Brand: HOWELL (PT Howell Niaga Indonesia) - Est. 2009
- * Images: Fully mapped to assets/products/ (137 Verified Products)
+ * Images: Fully mapped to assets/products/ (183 Verified Products)
 /**
  * HOWELL Official Master Catalog - Master ERP Qty per Carton Data
  * Extracted directly from PT. Howell Niaga Indonesia ERP Inventory Management System
