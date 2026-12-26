@@ -1,8 +1,8 @@
-/* Auto-generated from Product Catalog (Update).pdf */
+/* Auto-generated from Wildan Product Assets.pdf (HD 1600px) */
 window.HOWELL_BROCHURE_META = {
   "totalPages": 143,
-  "fullPdfUrl": "assets/catalog-pdf/HOWELL-Product-Catalog.pdf",
-  "fullPdfSizeBytes": 19044862,
+  "fullPdfUrl": "https://inventory.howellcable.site/catalog-pdf/HOWELL-Product-Catalog.pdf",
+  "fullPdfSizeBytes": 252065014,
   "updatedAt": "2026-12-26"
 };
 
@@ -20,8 +20,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 4,
     "totalPages": 10,
     "productPages": 9,
-    "pdfUrl": "assets/catalog-pdf/categories/adapter.pdf",
-    "pdfSizeBytes": 1789556
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/adapter.pdf",
+    "pdfSizeBytes": 26976263
   },
   {
     "slug": "aksesori-gadget",
@@ -36,8 +36,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 14,
     "totalPages": 21,
     "productPages": 20,
-    "pdfUrl": "assets/catalog-pdf/categories/aksesori-gadget.pdf",
-    "pdfSizeBytes": 2706054
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/aksesori-gadget.pdf",
+    "pdfSizeBytes": 33874870
   },
   {
     "slug": "aksesori-komputer",
@@ -52,8 +52,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 35,
     "totalPages": 7,
     "productPages": 6,
-    "pdfUrl": "assets/catalog-pdf/categories/aksesori-komputer.pdf",
-    "pdfSizeBytes": 1284325
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/aksesori-komputer.pdf",
+    "pdfSizeBytes": 9842727
   },
   {
     "slug": "kabel-audio",
@@ -68,8 +68,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 42,
     "totalPages": 14,
     "productPages": 13,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-audio.pdf",
-    "pdfSizeBytes": 1784107
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-audio.pdf",
+    "pdfSizeBytes": 31716465
   },
   {
     "slug": "kabel-displayport",
@@ -84,8 +84,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 56,
     "totalPages": 6,
     "productPages": 5,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-displayport.pdf",
-    "pdfSizeBytes": 864421
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-displayport.pdf",
+    "pdfSizeBytes": 9264787
   },
   {
     "slug": "kabel-dvi",
@@ -100,8 +100,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 62,
     "totalPages": 7,
     "productPages": 6,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-dvi.pdf",
-    "pdfSizeBytes": 1095511
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-dvi.pdf",
+    "pdfSizeBytes": 13288588
   },
   {
     "slug": "kabel-hdmi",
@@ -116,8 +116,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 69,
     "totalPages": 26,
     "productPages": 25,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-hdmi.pdf",
-    "pdfSizeBytes": 2914428
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-hdmi.pdf",
+    "pdfSizeBytes": 42507618
   },
   {
     "slug": "kabel-lan",
@@ -132,8 +132,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 95,
     "totalPages": 15,
     "productPages": 14,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-lan.pdf",
-    "pdfSizeBytes": 2371021
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-lan.pdf",
+    "pdfSizeBytes": 21487730
   },
   {
     "slug": "kabel-power-cord",
@@ -148,8 +148,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 110,
     "totalPages": 4,
     "productPages": 3,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-power-cord.pdf",
-    "pdfSizeBytes": 729939
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-power-cord.pdf",
+    "pdfSizeBytes": 10998077
   },
   {
     "slug": "kabel-usb",
@@ -164,8 +164,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 114,
     "totalPages": 7,
     "productPages": 6,
-    "pdfUrl": "assets/catalog-pdf/categories/kabel-usb.pdf",
-    "pdfSizeBytes": 895361
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/kabel-usb.pdf",
+    "pdfSizeBytes": 12444689
   },
   {
     "slug": "splitter-switch-hub",
@@ -180,8 +180,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 121,
     "totalPages": 13,
     "productPages": 12,
-    "pdfUrl": "assets/catalog-pdf/categories/splitter-switch-hub.pdf",
-    "pdfSizeBytes": 1572918
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/splitter-switch-hub.pdf",
+    "pdfSizeBytes": 12795113
   },
   {
     "slug": "type-c",
@@ -196,8 +196,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 134,
     "totalPages": 6,
     "productPages": 5,
-    "pdfUrl": "assets/catalog-pdf/categories/type-c.pdf",
-    "pdfSizeBytes": 831729
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/type-c.pdf",
+    "pdfSizeBytes": 6188036
   },
   {
     "slug": "wallplate",
@@ -212,8 +212,8 @@ window.HOWELL_BROCHURE_CATEGORIES = [
     "cover": 140,
     "totalPages": 3,
     "productPages": 2,
-    "pdfUrl": "assets/catalog-pdf/categories/wallplate.pdf",
-    "pdfSizeBytes": 472660
+    "pdfUrl": "https://inventory.howellcable.site/catalog-pdf/categories/wallplate.pdf",
+    "pdfSizeBytes": 4766494
   }
 ];
 

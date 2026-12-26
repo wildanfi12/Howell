@@ -11,6 +11,7 @@
   const WA_CS_NUMBER = "6281188031976";
   const BASE_STAGE_WIDTH = 760;
   const ZOOM_STEPS = [75, 100, 125, 150, 200];
+  const IMG_VER = "20261226-hd56";
 
   const I18N = {
     id: {
@@ -206,11 +207,11 @@
   }
 
   function pageImgUrl(pno) {
-    return `assets/catalog-pdf/pages/p${padPage(pno)}.webp`;
+    return `assets/catalog-pdf/pages/p${padPage(pno)}.webp?v=${IMG_VER}`;
   }
 
   function thumbImgUrl(pno) {
-    return `assets/catalog-pdf/thumbs/p${padPage(pno)}.webp`;
+    return `assets/catalog-pdf/thumbs/p${padPage(pno)}.webp?v=${IMG_VER}`;
   }
 
   function fmtSize(bytes) {
@@ -361,7 +362,7 @@
               <p class="bc-hero-desc">${escapeHtml(dict.heroDesc)}</p>
             </div>
             <div class="bc-hero-actions">
-              <a href="${escapeHtml(meta.fullPdfUrl)}" download="HOWELL-Product-Catalog.pdf" class="bc-btn-yellow">
+              <a href="${escapeHtml(meta.fullPdfUrl)}" download="HOWELL-Product-Catalog.pdf" rel="noopener noreferrer" class="bc-btn-yellow">
                 ${escapeHtml(dict.btnFullPdf)}${fullSize ? ` (${escapeHtml(fullSize)})` : ""}
               </a>
               <button type="button" class="bc-btn-outline-light" id="bc-open-cover-btn">
@@ -491,7 +492,7 @@
                   <div class="bc-cat-range">${escapeHtml(dict.pageWord)} ${c.start}-${c.end}${sizeStr ? ` | ${escapeHtml(sizeStr)}` : ""}</div>
                   <div class="bc-cat-actions">
                     <button type="button" class="bc-btn-yellow" data-open-cat="${escapeHtml(c.slug)}">${escapeHtml(dict.viewProducts)}</button>
-                    <a href="${escapeHtml(c.pdfUrl)}" download="${escapeHtml(pdfFileName)}" class="bc-btn-outline" title="${escapeHtml(dict.downloadCatPdf)}">${escapeHtml(dict.downloadPdf)}</a>
+                    <a href="${escapeHtml(c.pdfUrl)}" download="${escapeHtml(pdfFileName)}" rel="noopener noreferrer" class="bc-btn-outline" title="${escapeHtml(dict.downloadCatPdf)}">${escapeHtml(dict.downloadPdf)}</a>
                   </div>
                 </div>
               </article>`;
@@ -557,7 +558,7 @@
             <div class="bc-level-actions">
               <button type="button" class="bc-btn-outline bc-btn-sm" id="bc-back-all-btn">← ${escapeHtml(dict.allCats)}</button>
               <button type="button" class="bc-btn-dark bc-btn-sm" id="bc-open-cat-cover-btn">${escapeHtml(dict.viewCatCover)}</button>
-              <a href="${escapeHtml(cat.pdfUrl)}" download="${escapeHtml(pdfFileName)}" class="bc-btn-yellow bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}${sizeStr ? ` (${escapeHtml(sizeStr)})` : ""}</a>
+              <a href="${escapeHtml(cat.pdfUrl)}" download="${escapeHtml(pdfFileName)}" rel="noopener noreferrer" class="bc-btn-yellow bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}${sizeStr ? ` (${escapeHtml(sizeStr)})` : ""}</a>
             </div>
           </div>
         </div>
@@ -657,8 +658,8 @@
 
     const backLabel = cat ? `${dict.backToCat} ${catName(cat)}` : dict.allCats;
     const catPdfBtn = cat
-      ? `<a href="${escapeHtml(cat.pdfUrl)}" download="HOWELL-Katalog-${escapeHtml(cat.slug)}.pdf" class="bc-btn-outline bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}</a>`
-      : `<a href="${escapeHtml(meta.fullPdfUrl)}" download="HOWELL-Product-Catalog.pdf" class="bc-btn-outline bc-btn-sm">${escapeHtml(dict.btnFullPdf)}</a>`;
+      ? `<a href="${escapeHtml(cat.pdfUrl)}" download="HOWELL-Katalog-${escapeHtml(cat.slug)}.pdf" rel="noopener noreferrer" class="bc-btn-outline bc-btn-sm">${escapeHtml(dict.downloadCatPdf)}</a>`
+      : `<a href="${escapeHtml(meta.fullPdfUrl)}" download="HOWELL-Product-Catalog.pdf" rel="noopener noreferrer" class="bc-btn-outline bc-btn-sm">${escapeHtml(dict.btnFullPdf)}</a>`;
 
     root.innerHTML = `
       <div class="bc-viewer">
@@ -697,7 +698,7 @@
 
         <div class="bc-stage-wrap" id="bc-stage-wrap">
           <div class="bc-stage-sheet" id="bc-stage-sheet">
-            <img id="bc-stage-img" src="${pageImgUrl(state.pageNo)}" alt="${escapeHtml(pageTitle(pageObj))}" width="1120" height="1584">
+            <img id="bc-stage-img" src="${pageImgUrl(state.pageNo)}" alt="${escapeHtml(pageTitle(pageObj))}" width="1600" height="2263">
           </div>
         </div>
 
@@ -988,14 +989,14 @@
     });
 
     const canvas = document.createElement("canvas");
-    canvas.width = img.naturalWidth || 1120;
-    canvas.height = img.naturalHeight || 1584;
+    canvas.width = img.naturalWidth || 1600;
+    canvas.height = img.naturalHeight || 2263;
     const ctx = canvas.getContext("2d");
     ctx.fillStyle = "#FFFFFF";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
 
-    const jpegDataUrl = canvas.toDataURL("image/jpeg", 0.92);
+    const jpegDataUrl = canvas.toDataURL("image/jpeg", 0.94);
     const jpegBytes = dataUrlToBytes(jpegDataUrl);
     const pdfBytes = buildSingleImagePdf(jpegBytes, canvas.width, canvas.height);
     const blob = new Blob([pdfBytes], { type: "application/pdf" });
