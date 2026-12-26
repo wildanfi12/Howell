@@ -419,7 +419,7 @@
             return {
               title: v.title || "Video Brand HOWELL",
               embedUrl: enforceMutedEmbed(rawEmbed),
-              orientation: v.orientation === "portrait" ? "portrait" : "landscape"
+              orientation: v.orientation === "portrait" ? "portrait" : v.orientation === "banner" ? "banner" : "landscape"
             };
           })
           .filter(Boolean);
@@ -432,7 +432,7 @@
           videoGrid.classList.toggle("brand-story-media-grid--single", valid.length === 1);
           videoGrid.innerHTML = valid
             .map(v => {
-              const cls = v.orientation === "portrait" ? "brand-story-video-frame--portrait" : "brand-story-video-frame--landscape";
+              const cls = v.orientation === "portrait" ? "brand-story-video-frame--portrait" : v.orientation === "banner" ? "brand-story-video-frame--banner" : "brand-story-video-frame--landscape";
               return `<div class="brand-story-video-frame ${cls}"><iframe src="${escapeHtml(v.embedUrl)}" title="${escapeHtml(v.title)}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div>`;
             })
             .join("");

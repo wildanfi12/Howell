@@ -613,6 +613,10 @@ html, body {
   margin: 0 auto;
 }
 
+.video-preview--banner {
+  aspect-ratio: 3680 / 1152;
+}
+
 .video-preview iframe {
   position: absolute;
   inset: 0;

@@ -3090,6 +3090,11 @@ input:disabled {
   aspect-ratio: 16 / 9;
 }
 
+.brand-story-video-frame--banner {
+  aspect-ratio: 3680 / 1152;
+  grid-column: 1 / -1;
+}
+
 .brand-story-video-frame--portrait {
   aspect-ratio: 9 / 16;
   max-width: 360px;

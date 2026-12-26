@@ -473,7 +473,8 @@
     wrap.innerHTML = list
       .map((v, i) => {
         const parsed = parseVideoUrl(v.url);
-        const isPortrait = v.orientation === "portrait";
+        const ori = v.orientation === "portrait" ? "portrait" : v.orientation === "banner" ? "banner" : "landscape";
+        const previewCls = ori === "portrait" ? " video-preview--portrait" : ori === "banner" ? " video-preview--banner" : "";
         const badgeHtml = parsed
           ? `<span class="video-provider-badge">${escapeHtml(parsed.providerLabel)}</span>`
           : `<span class="video-provider-badge is-invalid">URL belum dikenali</span>`;
@@ -482,7 +483,7 @@
           : `<div class="video-preview-empty">Tempel link valid dari Bunny Stream, YouTube, atau Google Drive untuk melihat preview.</div>`;
         return `
           <div class="video-row" data-video-idx="${i}">
-            <div class="video-preview${isPortrait ? " video-preview--portrait" : ""}" data-video-preview>${previewInner}</div>
+            <div class="video-preview${previewCls}" data-video-preview>${previewInner}</div>
             <div class="banner-controls">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
                 <strong>Video #${i + 1}</strong>
@@ -496,8 +497,9 @@
                 <label class="field">
                   <span>Orientasi Frame</span>
                   <select data-video-field="orientation">
-                    <option value="landscape" ${!isPortrait ? "selected" : ""}>Landscape (16:9)</option>
-                    <option value="portrait" ${isPortrait ? "selected" : ""}>Portrait (9:16)</option>
+                    <option value="landscape" ${ori === "landscape" ? "selected" : ""}>Landscape (16:9)</option>
+                    <option value="banner" ${ori === "banner" ? "selected" : ""}>Banner Lebar (3680×1152)</option>
+                    <option value="portrait" ${ori === "portrait" ? "selected" : ""}>Portrait (9:16)</option>
                   </select>
                 </label>
               </div>
@@ -1139,9 +1141,10 @@
         const badgeWrap = row.querySelector("[data-video-badge]");
         const previewWrap = row.querySelector("[data-video-preview]");
         const parsed = parseVideoUrl(urlInp ? urlInp.value : "");
-        const isPortrait = oriSel && oriSel.value === "portrait";
+        const oriVal = oriSel ? oriSel.value : "landscape";
         if (previewWrap) {
-          previewWrap.classList.toggle("video-preview--portrait", !!isPortrait);
+          previewWrap.classList.toggle("video-preview--portrait", oriVal === "portrait");
+          previewWrap.classList.toggle("video-preview--banner", oriVal === "banner");
           previewWrap.innerHTML = parsed
             ? `<iframe src="${escapeHtml(toAdminPreviewUrl(parsed.embedUrl))}" title="${escapeHtml((titleInp && titleInp.value) || "Preview Video")}" loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>`
             : `<div class="video-preview-empty">Tempel link valid dari Bunny Stream, YouTube, atau Google Drive untuk melihat preview.</div>`;
