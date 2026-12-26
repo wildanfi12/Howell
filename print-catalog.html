@@ -3,112 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <base href="/">
-  <title id="doc-meta-title">HOWELL Official Product Catalog &amp; Inventory - Cetak / Simpan PDF</title>
-  <meta name="description" content="HOWELL Official Master Product Catalog and Inventory Data Sheet. PT Howell Niaga Indonesia.">
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
-  <meta name="robots" content="index, follow">
+  <title>Mengalihkan ke Katalog Brosur PDF | HOWELL Indonesia</title>
   <link rel="canonical" href="https://howellcable.com/katalog-pdf/">
-  <link rel="icon" type="image/png" href="assets/brand/howell-icon-swirl.png">
-  <link rel="apple-touch-icon" href="assets/brand/howell-icon-swirl.png">
-  <link rel="stylesheet" href="css/print-catalog.css?v=20261221-prod12">
+  <meta http-equiv="refresh" content="0;url=/katalog-pdf/">
+  <script>location.replace("/katalog-pdf/");</script>
 </head>
 <body>
-
-  <!-- Screen-only Interactive Header Toolbar -->
-  <div class="screen-toolbar">
-    <div class="toolbar-container">
-      <!-- Top Row: Brand, Info, Language Switcher and Action Buttons -->
-      <div class="toolbar-top-row">
-        <div class="toolbar-brand">
-          <div class="toolbar-title" id="toolbar-title-text">Katalog Resmi Produk HOWELL</div>
-        </div>
-
-        <div class="toolbar-actions">
-          <button type="button" class="btn-action btn-print-primary" onclick="triggerPrint()">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-            <span id="btn-print-label">Cetak / Simpan PDF</span>
-          </button>
-
-          <button type="button" class="btn-action btn-print-all" onclick="printAllCategories()">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-            <span id="btn-print-all-label">Cetak Semua (10 Kategori)</span>
-          </button>
-
-          <a href="/" class="btn-action btn-back">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-            <span id="btn-back-label">Kembali ke Website</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Filters & Live Search Row -->
-      <div class="toolbar-filters-row">
-        <div class="filter-group">
-          <label for="category-select" class="filter-label" id="filter-label-text">Filter Kategori:</label>
-          <select id="category-select" class="filter-select" onchange="onCategorySelectChange(this.value)">
-            <!-- Populated dynamically with localized titles -->
-          </select>
-        </div>
-
-        <div class="search-box">
-          <input type="text" id="catalog-search-input" class="search-input" placeholder="Pencarian cepat SKU, Nama, atau Spesifikasi..." oninput="onSearchInput(this.value)">
-          <button type="button" id="search-clear-btn" class="search-clear" onclick="clearSearch()" title="Hapus pencarian">&times;</button>
-        </div>
-      </div>
-
-      <!-- Category Quick Chips -->
-      <div class="category-chips" id="category-chips-bar">
-        <!-- Rendered dynamically -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Printable Document Sheet -->
-  <div class="catalog-wrapper" id="catalog-print-sheet">
-    <!-- Official Document Header -->
-    <div class="header-box">
-      <div class="header-top-row">
-        <div>
-          <div class="brand-title" id="doc-brand-title">HOWELL INDONESIA</div>
-          <div class="catalog-subtitle" id="doc-catalog-subtitle">KATALOG RESMI PRODUK &amp; SPESIFIKASI TEKNIS (INVENTORY CATALOG)</div>
-        </div>
-        <div class="header-right">
-          <div class="header-summary-text" id="catalog-summary-meta">
-            Total Terpilih: <strong>399 Produk (399 SKU)</strong>
-          </div>
-        </div>
-      </div>
-      <div class="company-meta" id="doc-company-meta">
-        <span><strong>PT Howell Niaga Indonesia</strong> | Distributor Resmi Sejak 2009</span>
-        <span>Jl. Pluit Raya Kav 19 Blok G No. 7-8 RT.7/RW.7, Penjaringan, Kecamatan Penjaringan, Jakarta Utara, DKI Jakarta 14440</span>
-        <span>WhatsApp CS: +62 811-8803-1976 | Website: howellcable.com</span>
-      </div>
-    </div>
-
-    <!-- Category Sections & Product Tables Container -->
-    <div id="catalog-content-container">
-      <!-- Injected via JavaScript -->
-    </div>
-
-    <!-- Official Document Footer -->
-    <div class="catalog-footer">
-      <div id="doc-footer-left">
-        &copy; <span id="copyright-year">2026</span> PT Howell Niaga Indonesia. Seluruh hak cipta dilindungi undang-undang.<br>
-        Dokumen Master Katalog Resmi untuk Keperluan Pengadaan Tender, Proyek B2B, dan Mitra Distribusi.
-      </div>
-      <div style="text-align:right;" id="doc-footer-right">
-        Customer Support WhatsApp: <strong>+62 811-8803-1976</strong><br>
-        Website Resmi: <strong>howellcable.com</strong>
-      </div>
-    </div>
-  </div>
-
-  <!-- Load Master Product Data from official PDF source -->
-  <script src="js/pdf-catalog.js?v=20261221-prod12"></script>
-  <script src="js/products.js?v=20261221-prod12"></script>
-  <script src="js/print-catalog.js?v=20261221-prod12"></script>
+  <p>Mengalihkan ke <a href="/katalog-pdf/">Download PDF Center HOWELL Indonesia</a>...</p>
 </body>
 </html>
