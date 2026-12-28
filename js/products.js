@@ -844,6 +844,17 @@ const HOWELL_PRODUCTS = [
       "20M": "N6A09",
       "25M": "N6A10",
       "30M": "N6A11"
+    },
+    "lengthPriceMap": {
+      "1M": 24900,
+      "1.5M": 29000,
+      "2M": 32000,
+      "3M": 43000,
+      "5M": 58000,
+      "10M": 93000,
+      "15M": 127000,
+      "20M": 161000,
+      "25M": 188000
     }
   },
   {
@@ -898,7 +909,14 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-patch-cat8-flat-yellow/n8a02_-_n8a08-06.webp",
       "assets/products/gallery/hw-patch-cat8-flat-yellow/n8a02_-_n8a08-07.webp",
       "assets/products/gallery/hw-patch-cat8-flat-yellow/n8a02_-_n8a08-08.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1M": 93100,
+      "2M": 113000,
+      "3M": 127000,
+      "5M": 167000,
+      "10M": 280000
+    }
   },
   {
     "id": "hw-patch-cat8-flat-n8c04",
@@ -1027,7 +1045,14 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-patch-cat8-sftp-black/n8b03_-_n8b08-08.webp",
       "assets/products/gallery/hw-patch-cat8-sftp-black/n8b03_-_n8b08-09.webp",
       "assets/products/gallery/hw-patch-cat8-sftp-black/n8b03_-_n8b08-10.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1.5M": 93100,
+      "2M": 100000,
+      "3M": 121000,
+      "5M": 158000,
+      "10M": 274000
+    }
   },
   {
     "id": "hw-roll-cat6-utp",
@@ -1233,7 +1258,14 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-hdmi-4k-gold-h0103/h0103_-_h0110-06.webp",
       "assets/products/gallery/hw-hdmi-4k-gold-h0103/h0103_-_h0110-07.webp",
       "assets/products/gallery/hw-hdmi-4k-gold-h0103/h0103_-_h0110-08.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1.5M": 39100,
+      "2M": 44000,
+      "3M": 57000,
+      "5M": 84000,
+      "15M": 224000
+    }
   },
   {
     "id": "hw-hdmi-4k-gold-h0203",
@@ -1287,7 +1319,16 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-hdmi-4k-gold-h0203/h0203_-_h0210-06.webp",
       "assets/products/gallery/hw-hdmi-4k-gold-h0203/h0203_-_h0210-07.webp",
       "assets/products/gallery/hw-hdmi-4k-gold-h0203/h0203_-_h0210-08.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1.5M": 62650,
+      "2M": 67000,
+      "3M": 91000,
+      "5M": 124000,
+      "10M": 200000,
+      "15M": 312000,
+      "20M": 400000
+    }
   },
   {
     "id": "hw-hdmi-4k-core-h0303",
@@ -1341,7 +1382,14 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-hdmi-4k-core-h0303/h0303_-_h0310-06.webp",
       "assets/products/gallery/hw-hdmi-4k-core-h0303/h0303_-_h0310-07.webp",
       "assets/products/gallery/hw-hdmi-4k-core-h0303/h0303_-_h0310-08.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1.5M": 85500,
+      "2M": 91000,
+      "3M": 112000,
+      "5M": 189000,
+      "10M": 348000
+    }
   },
   {
     "id": "hw-hdmi-8k-gold-h0403",
@@ -1391,7 +1439,14 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-hdmi-8k-gold-h0403/h0403_-_h0408-06.webp",
       "assets/products/gallery/hw-hdmi-8k-gold-h0403/h0403_-_h0408-07.webp",
       "assets/products/gallery/hw-hdmi-8k-gold-h0403/h0403_-_h0408-08.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1.5M": 114250,
+      "2M": 124000,
+      "3M": 146000,
+      "5M": 194000,
+      "10M": 421000
+    }
   },
   {
     "id": "hw-hdmi-8k-core-h0503",
@@ -1441,7 +1496,14 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-hdmi-8k-core-h0503/h0503_-_h0508-06.webp",
       "assets/products/gallery/hw-hdmi-8k-core-h0503/h0503_-_h0508-07.webp",
       "assets/products/gallery/hw-hdmi-8k-core-h0503/h0503_-_h0508-08.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1.5M": 126950,
+      "2M": 132000,
+      "3M": 159000,
+      "5M": 258000,
+      "10M": 664000
+    }
   },
   {
     "id": "hw-hdmi-fo-8k-h0601",
@@ -1506,7 +1568,11 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-hdmi-fo-8k-h0601/h0601_-_h0612-07.webp",
       "assets/products/gallery/hw-hdmi-fo-8k-h0601/h0601_-_h0612-08.webp",
       "assets/products/gallery/hw-hdmi-fo-8k-h0601/h0601_-_h0612-09.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "10M": 770000,
+      "50M": 1120000
+    }
   },
   {
     "id": "hw-hdmi-4k-slim-h0703",
@@ -3346,6 +3412,12 @@ const HOWELL_PRODUCTS = [
       "1M": "AC0503",
       "1.8M": "AC0504",
       "3M": "AC0505"
+    },
+    "lengthPriceMap": {
+      "30CM": 27100,
+      "90CM": 31000,
+      "1M": 34000,
+      "3M": 64000
     }
   },
   {
@@ -3639,6 +3711,10 @@ const HOWELL_PRODUCTS = [
     "lengthSkuMap": {
       "1.2M": "POW-101",
       "1.8M": "POW-102"
+    },
+    "lengthPriceMap": {
+      "1.2M": 26750,
+      "1.8M": 31000
     }
   },
   {
@@ -3682,6 +3758,10 @@ const HOWELL_PRODUCTS = [
     "lengthSkuMap": {
       "1.8M": "POW-201",
       "3M": "POW-202"
+    },
+    "lengthPriceMap": {
+      "1.8M": 56900,
+      "3M": 91000
     }
   },
   {
@@ -3725,6 +3805,10 @@ const HOWELL_PRODUCTS = [
     "lengthSkuMap": {
       "1.2M": "POW-301",
       "1.8M": "POW-302"
+    },
+    "lengthPriceMap": {
+      "1.2M": 26750,
+      "1.8M": 31000
     }
   },
   {
@@ -6749,7 +6833,11 @@ const HOWELL_PRODUCTS = [
       "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-08.webp",
       "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-09.webp",
       "assets/products/gallery/hw-new-au1201-au1207/au1201-au1207-10.webp"
-    ]
+    ],
+    "lengthPriceMap": {
+      "1M": 49950,
+      "10M": 178000
+    }
   },
   {
     "id": "hw-new-au1301",

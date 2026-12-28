@@ -1077,7 +1077,7 @@
       syncBannerInputsToState();
       state.siteConfig.heroBanners.push({
         id: `hero-${Date.now()}`,
-        image: "assets/banners/lan/13.png",
+        image: "assets/banners/lan/13.webp",
         alt: "Banner Baru HOWELL",
         link: "/produk/",
         tabLabel: "Banner Baru"

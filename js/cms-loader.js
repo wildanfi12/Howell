@@ -18,9 +18,25 @@
     if (!data || !data.ok) return false;
 
     if (Array.isArray(data.products) && data.products.length > 0 && typeof HOWELL_PRODUCTS !== "undefined") {
+      const localVariantMeta = {};
+      for (let i = 0; i < HOWELL_PRODUCTS.length; i++) {
+        const lp = HOWELL_PRODUCTS[i];
+        if (lp && lp.id) {
+          localVariantMeta[lp.id] = {
+            lengthPriceMap: lp.lengthPriceMap || null,
+            lengthSkuMap: lp.lengthSkuMap || null
+          };
+        }
+      }
       HOWELL_PRODUCTS.length = 0;
       for (let i = 0; i < data.products.length; i++) {
-        HOWELL_PRODUCTS.push(data.products[i]);
+        const cp = data.products[i];
+        const meta = cp && cp.id ? localVariantMeta[cp.id] : null;
+        if (meta) {
+          if (!cp.lengthPriceMap && meta.lengthPriceMap) cp.lengthPriceMap = meta.lengthPriceMap;
+          if (!cp.lengthSkuMap && meta.lengthSkuMap) cp.lengthSkuMap = meta.lengthSkuMap;
+        }
+        HOWELL_PRODUCTS.push(cp);
       }
     }
 

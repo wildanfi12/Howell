@@ -133,6 +133,7 @@
 
   const state = {
     activeCategory: "all",
+    activeSpec: "all",
     searchQuery: "",
     sortBy: "relevance",
     currentPage: 1,
@@ -141,6 +142,19 @@
     stagePaused: false,
     inquiry: loadInquiry()
   };
+
+  const SPEC_FILTERS = [
+    { id: "all", label: "Semua Spek" },
+    { id: "4k", label: "4K", re: /\b4k\b/i },
+    { id: "8k", label: "8K", re: /\b8k\b/i },
+    { id: "16k", label: "16K", re: /\b16k\b/i },
+    { id: "fiber", label: "Fiber Optic", re: /fiber|optic|\bfo\b|\baoc\b/i },
+    { id: "usbc", label: "USB-C", re: /type[\s-]?c|usb[\s-]?c|\bcm\b|\bcf\b/i },
+    { id: "hdmi", label: "HDMI", re: /\bhdmi\b/i },
+    { id: "dp", label: "DisplayPort", re: /displayport|\bdp\b/i },
+    { id: "lan", label: "Cat6 / Cat8", re: /cat\s?[68]/i },
+    { id: "fastcharge", label: "Fast Charging / GaN", re: /gan|fast charg|pd\s?\d+w|\b\d+w\b|charger/i }
+  ];
 
   const CATEGORY_IMAGES = {
     "patch-cable": "assets/products/patch-cable/N8A02 - N8A08.webp",
@@ -692,10 +706,24 @@
   }
 
   // ── Catalog Filtering, Sorting & Pagination ───────────────────────────────
+  function renderSpecChips() {
+    const wrap = document.getElementById("catalog-spec-chips");
+    if (!wrap) return;
+    wrap.innerHTML = SPEC_FILTERS.map(sf => {
+      const active = state.activeSpec === sf.id;
+      return `<button type="button" class="spec-chip-btn${active ? " is-active" : ""}" data-filter-spec="${escapeHtml(sf.id)}" aria-pressed="${active}">${escapeHtml(sf.label)}</button>`;
+    }).join("");
+  }
+
   function getFilteredProducts() {
     const q = state.searchQuery.trim().toLowerCase();
+    const specDef = state.activeSpec !== "all" ? SPEC_FILTERS.find(s => s.id === state.activeSpec) : null;
     let list = getProducts().filter(p => {
       if (state.activeCategory !== "all" && p.category !== state.activeCategory) return false;
+      if (specDef && specDef.re) {
+        const specHay = [p.name, p.sku, p.tagline, p.badge, p.summary, p.description, p.specs && JSON.stringify(p.specs)].join(" ");
+        if (!specDef.re.test(specHay)) return false;
+      }
       if (!q) return true;
       const hay = [p.name, p.sku, p.tagline, p.categoryName, p.summary, p.badge].join(" ").toLowerCase();
       return hay.includes(q);
@@ -731,6 +759,10 @@
         const cat = getCategories().find(c => c.id === state.activeCategory);
         if (cat) notes.push(`Kategori: ${cat.name}`);
       }
+      if (state.activeSpec !== "all") {
+        const sf = SPEC_FILTERS.find(s => s.id === state.activeSpec);
+        if (sf) notes.push(`Spek: ${sf.label}`);
+      }
       if (state.searchQuery.trim()) {
         notes.push(`Pencarian: "${state.searchQuery.trim()}"`);
       }
@@ -743,6 +775,7 @@
     }
 
     renderCategoryChips();
+    renderSpecChips();
 
     if (filtered.length === 0) {
       grid.innerHTML = `
@@ -817,6 +850,7 @@
 
   function resetFilters() {
     state.activeCategory = "all";
+    state.activeSpec = "all";
     state.searchQuery = "";
     state.sortBy = "relevance";
     state.currentPage = 1;
@@ -842,6 +876,15 @@
     const lengths = (product.variants && product.variants.lengths) || [];
     let activeVariant = lengths.length > 0 ? lengths[0] : "Standard";
     const getSku = () => (product.lengthSkuMap && product.lengthSkuMap[activeVariant]) || product.sku || "-";
+    const getPrice = () => {
+      if (product.lengthPriceMap && Number(product.lengthPriceMap[activeVariant]) > 0) {
+        return Number(product.lengthPriceMap[activeVariant]);
+      }
+      if (activeVariant === "Standard" || lengths.length <= 1 || activeVariant === lengths[0]) {
+        return Number(product.price || 0);
+      }
+      return null;
+    };
 
     const specsRows = product.specs
       ? Object.entries(product.specs)
@@ -873,7 +916,7 @@
           ${product.badge ? `<span class="modal-badge">${escapeHtml(product.badge)}</span>` : ""}
           <h2 class="modal-title" id="modal-product-title">${escapeHtml(product.name)}</h2>
           <div class="modal-sku">SKU: <span id="modal-sku-value">${escapeHtml(getSku())}</span> | ${escapeHtml(product.categoryName || "")}</div>
-          <div class="modal-price">${formatPrice(product.price)}</div>
+          <div class="modal-price" id="modal-price-value">${getPrice() !== null ? formatPrice(getPrice()) : "Konfirmasi Harga via WA"}</div>
           <p class="modal-desc">${escapeHtml(product.description || product.summary || "")}</p>
           ${variantHtml}
           ${specsRows ? `<table class="specs-table" aria-label="Spesifikasi produk"><tbody>${specsRows}</tbody></table>` : ""}
@@ -891,12 +934,17 @@
         dialog.querySelectorAll(".variant-pill").forEach(b => b.classList.toggle("is-active", b === btn));
         const skuEl = document.getElementById("modal-sku-value");
         if (skuEl) skuEl.textContent = getSku();
+        const priceEl = document.getElementById("modal-price-value");
+        if (priceEl) {
+          const vp = getPrice();
+          priceEl.textContent = vp !== null ? formatPrice(vp) : "Konfirmasi Harga via WA";
+        }
       });
     });
 
     const addBtn = document.getElementById("modal-add-inquiry-btn");
     if (addBtn) {
-      addBtn.addEventListener("click", () => addToInquiry(product.id, activeVariant, getSku()));
+      addBtn.addEventListener("click", () => addToInquiry(product.id, activeVariant, getSku(), getPrice()));
     }
 
     modal.classList.add("is-open");
@@ -913,16 +961,28 @@
   }
 
   // ── Inquiry Drawer ────────────────────────────────────────────────────────
-  function addToInquiry(productId, variant, skuOverride) {
+  function addToInquiry(productId, variant, skuOverride, unitPrice) {
     const product = getProducts().find(p => p.id === productId);
     if (!product) return;
     const v = variant || ((product.variants && product.variants.lengths && product.variants.lengths[0]) || "Standard");
     const sku = skuOverride || (product.lengthSkuMap && product.lengthSkuMap[v]) || product.sku || "-";
+    const resolvedPrice =
+      typeof unitPrice === "number" && unitPrice > 0
+        ? unitPrice
+        : unitPrice === null
+          ? 0
+          : (product.lengthPriceMap && Number(product.lengthPriceMap[v]) > 0
+              ? Number(product.lengthPriceMap[v])
+              : Number(product.price || 0));
     const existing = state.inquiry.find(item => item.id === product.id && item.variant === v);
-    if (existing) existing.qty += 1;
-    else state.inquiry.push({ id: product.id, name: product.name, price: product.price || 0, image: product.image, variant: v, sku, qty: 1 });
+    if (existing) {
+      existing.qty += 1;
+      if (resolvedPrice > 0) existing.price = resolvedPrice;
+    } else {
+      state.inquiry.push({ id: product.id, name: product.name, price: resolvedPrice, image: product.image, variant: v, sku, qty: 1 });
+    }
     saveInquiry();
-    showToast(`${product.name} ditambahkan ke Keranjang`);
+    showToast(`${product.name} (${v}) ditambahkan ke Keranjang`);
   }
 
   function updateInquiryBadges() {
@@ -955,7 +1015,7 @@
           <img src="${encodeAssetPath(item.image)}" alt="${escapeHtml(item.name)}" width="60" height="60" onerror="this.src='assets/brand/howell-logo.png'">
           <div class="inquiry-item-info">
             <div class="inquiry-item-name">${escapeHtml(item.name)}</div>
-            <div class="inquiry-item-meta">SKU: ${escapeHtml(item.sku)} | ${escapeHtml(item.variant)} | ${formatPrice(item.price)}</div>
+            <div class="inquiry-item-meta">SKU: ${escapeHtml(item.sku)} | ${escapeHtml(item.variant)} | ${item.price > 0 ? formatPrice(item.price) : "Konfirmasi WA"}</div>
             <div class="qty-row">
               <button type="button" class="qty-btn" data-qty-idx="${idx}" data-qty-delta="-1" aria-label="Kurangi jumlah">-</button>
               <span aria-label="Jumlah">${item.qty}</span>
@@ -968,15 +1028,17 @@
       .join("");
 
     const total = state.inquiry.reduce((s, item) => s + item.price * item.qty, 0);
+    const hasTbd = state.inquiry.some(item => !item.price || item.price <= 0);
+    const totalLabel = hasTbd ? (total > 0 ? `${formatPrice(total)} + Konfirmasi WA` : "Konfirmasi WA") : formatPrice(total);
     const waLines = state.inquiry.map(
-      (item, i) => `${i + 1}. ${item.name} (SKU: ${item.sku}, Varian: ${item.variant}) x${item.qty} - ${formatPrice(item.price * item.qty)}`
+      (item, i) => `${i + 1}. ${item.name} (SKU: ${item.sku}, Varian: ${item.variant}) x${item.qty} - ${item.price > 0 ? formatPrice(item.price * item.qty) : "Konfirmasi harga via WA"}`
     );
-    const waText = `Halo HOWELL, saya ingin menanyakan stok dan penawaran untuk produk berikut:\n\n${waLines.join("\n")}\n\nEstimasi total: ${formatPrice(total)}`;
+    const waText = `Halo HOWELL, saya ingin menanyakan stok dan penawaran untuk produk berikut:\n\n${waLines.join("\n")}\n\nEstimasi total: ${totalLabel}`;
 
     footer.innerHTML = `
       <div style="display:flex;justify-content:space-between;font-weight:800;font-size:15px;color:#111318;">
         <span>Estimasi Total</span>
-        <span>${formatPrice(total)}</span>
+        <span>${escapeHtml(totalLabel)}</span>
       </div>
       <a href="https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener noreferrer" class="btn-primary-pill" style="width:100%;">Kirim Semua ke WhatsApp</a>
       <button type="button" class="btn-outline-pill" id="inquiry-clear-btn" style="width:100%;">Kosongkan Daftar</button>`;
@@ -1051,11 +1113,134 @@
   }
 
   // ── Events ────────────────────────────────────────────────────────────────
+  function initSearchAutocomplete(formEl, inputEl) {
+    if (!formEl || !inputEl) return;
+    const box = document.createElement("div");
+    box.className = "search-suggest";
+    box.setAttribute("role", "listbox");
+    box.hidden = true;
+    formEl.appendChild(box);
+
+    let activeIdx = -1;
+
+    function getMatches(raw) {
+      const q = raw.trim().toLowerCase();
+      if (!q) return { total: 0, items: [] };
+      const scored = [];
+      for (const p of getProducts()) {
+        const sku = String(p.sku || "").toLowerCase();
+        const name = String(p.name || "").toLowerCase();
+        const tag = `${p.tagline || ""} ${p.categoryName || ""} ${p.badge || ""}`.toLowerCase();
+        let score = 0;
+        if (sku === q) score = 100;
+        else if (sku.startsWith(q)) score = 80;
+        else if (name.startsWith(q)) score = 70;
+        else if (sku.includes(q)) score = 60;
+        else if (name.includes(q)) score = 50;
+        else if (tag.includes(q)) score = 25;
+        if (score > 0) scored.push({ p, score });
+      }
+      scored.sort((a, b) => b.score - a.score || (a.p.name || "").localeCompare(b.p.name || ""));
+      return { total: scored.length, items: scored.slice(0, 6).map(x => x.p) };
+    }
+
+    function close() {
+      box.hidden = true;
+      box.innerHTML = "";
+      activeIdx = -1;
+    }
+
+    function updateHighlight(els) {
+      els.forEach((el, i) => el.classList.toggle("is-highlighted", i === activeIdx));
+    }
+
+    function render() {
+      const raw = inputEl.value;
+      if (!raw.trim()) {
+        close();
+        return;
+      }
+      const { total, items } = getMatches(raw);
+      activeIdx = -1;
+      if (total === 0) {
+        box.innerHTML = `<div class="search-suggest-empty">Tidak ada produk cocok untuk "${escapeHtml(raw.trim())}"</div>`;
+        box.hidden = false;
+        return;
+      }
+      const listHtml = items
+        .map(p => {
+          const img = encodeAssetPath(p.image);
+          const url = `/produk/${encodeURIComponent(p.id)}/`;
+          return `
+            <a href="${url}" class="search-suggest-item" role="option">
+              <img src="${img}" alt="" class="search-suggest-thumb" width="44" height="44" loading="lazy" onerror="this.src='assets/brand/howell-logo.png'">
+              <span class="search-suggest-info">
+                <span class="search-suggest-name">${escapeHtml(p.name)}</span>
+                <span class="search-suggest-meta">SKU: ${escapeHtml(p.sku || "-")} | ${escapeHtml(formatPrice(p.price))}</span>
+              </span>
+            </a>`;
+        })
+        .join("");
+      const moreHtml = `<button type="button" class="search-suggest-all">Lihat semua ${total} hasil untuk "${escapeHtml(raw.trim())}"</button>`;
+      box.innerHTML = listHtml + moreHtml;
+      box.hidden = false;
+
+      const allBtn = box.querySelector(".search-suggest-all");
+      if (allBtn) {
+        allBtn.addEventListener("click", () => {
+          state.searchQuery = raw;
+          state.currentPage = 1;
+          close();
+          renderCatalog();
+          scrollToSection("#catalog-section");
+        });
+      }
+    }
+
+    inputEl.addEventListener("input", render);
+    inputEl.addEventListener("focus", () => {
+      if (inputEl.value.trim()) render();
+    });
+    inputEl.addEventListener("keydown", e => {
+      if (box.hidden) return;
+      const els = Array.from(box.querySelectorAll(".search-suggest-item, .search-suggest-all"));
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        if (els.length === 0) return;
+        activeIdx = (activeIdx + 1) % els.length;
+        updateHighlight(els);
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        if (els.length === 0) return;
+        activeIdx = (activeIdx - 1 + els.length) % els.length;
+        updateHighlight(els);
+      } else if (e.key === "Enter" && activeIdx >= 0 && els[activeIdx]) {
+        e.preventDefault();
+        els[activeIdx].click();
+      } else if (e.key === "Escape") {
+        close();
+      }
+    });
+    formEl.addEventListener("submit", close);
+    document.addEventListener("click", e => {
+      if (!formEl.contains(e.target)) close();
+    });
+  }
+
   function bindEvents() {
     document.addEventListener("click", e => {
       const catBtn = e.target.closest("[data-filter-category]");
       if (catBtn) {
         applyCategoryFilter(catBtn.getAttribute("data-filter-category"), catBtn.getAttribute("data-no-scroll") !== "true");
+        return;
+      }
+
+      const specBtn = e.target.closest("[data-filter-spec]");
+      if (specBtn) {
+        const nextSpec = specBtn.getAttribute("data-filter-spec") || "all";
+        state.activeSpec = state.activeSpec === nextSpec ? "all" : nextSpec;
+        state.currentPage = 1;
+        renderCatalog();
         return;
       }
 
@@ -1136,6 +1321,9 @@
 
     if (headInput) headInput.addEventListener("input", () => syncSearch(headInput.value));
     if (mobInput) mobInput.addEventListener("input", () => syncSearch(mobInput.value));
+
+    initSearchAutocomplete(headForm, headInput);
+    initSearchAutocomplete(mobForm, mobInput);
 
     if (headForm) {
       headForm.addEventListener("submit", e => {

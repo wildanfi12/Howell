@@ -81,6 +81,19 @@
     return p.sku || "-";
   }
 
+  function getCurrentPrice() {
+    const p = state.product;
+    if (!p) return 0;
+    const lengths = (p.variants && p.variants.lengths) || [];
+    if (p.lengthPriceMap && Number(p.lengthPriceMap[state.variant]) > 0) {
+      return Number(p.lengthPriceMap[state.variant]);
+    }
+    if (state.variant === "Standard" || lengths.length <= 1 || state.variant === lengths[0]) {
+      return Number(p.price || 0);
+    }
+    return null;
+  }
+
   function getCartonQty(sku) {
     if (typeof HOWELL_SKU_CARTON === "undefined" || !sku) return null;
     const val = HOWELL_SKU_CARTON[sku];
@@ -298,7 +311,8 @@
             <span>Kategori: <strong>${escapeHtml(product.categoryName || "-")}</strong></span>
             <span id="pdp-carton-wrap" ${carton ? "" : 'style="display:none;"'}>Isi/Karton: <strong id="pdp-carton-val">${carton ? `${escapeHtml(carton)} pcs` : ""}</strong></span>
           </div>
-          <div class="pdp-price">${formatPrice(product.price)}</div>
+          <div class="pdp-price" id="pdp-price-val">${getCurrentPrice() !== null ? formatPrice(getCurrentPrice()) : "Konfirmasi Harga via WhatsApp"}</div>
+          <div class="pdp-price-note" id="pdp-price-note"></div>
           <p class="pdp-description">${escapeHtml(product.description || product.summary || "")}</p>
 
           ${variantHtml}
@@ -438,8 +452,12 @@
     const p = state.product;
     if (!p) return;
     const sku = getCurrentSku();
+    const curPrice = getCurrentPrice();
+    const lengths = (p.variants && p.variants.lengths) || [];
     const skuEl = document.getElementById("pdp-sku-val");
     const varEl = document.getElementById("pdp-variant-selected");
+    const priceEl = document.getElementById("pdp-price-val");
+    const priceNoteEl = document.getElementById("pdp-price-note");
     const cartonWrap = document.getElementById("pdp-carton-wrap");
     const cartonVal = document.getElementById("pdp-carton-val");
     const waEl = document.getElementById("pdp-wa-now");
@@ -448,6 +466,22 @@
     if (skuEl) skuEl.textContent = sku;
     if (varEl) varEl.textContent = state.variant;
     if (qtyEl) qtyEl.textContent = String(state.qty);
+    if (priceEl) {
+      priceEl.textContent = curPrice !== null ? formatPrice(curPrice) : "Konfirmasi Harga via WhatsApp";
+      priceEl.classList.toggle("is-inquiry-price", curPrice === null);
+    }
+    if (priceNoteEl) {
+      if (lengths.length > 1) {
+        priceNoteEl.textContent =
+          curPrice !== null
+            ? `Harga khusus varian ${state.variant} (SKU ${sku})`
+            : `Varian ${state.variant} (SKU ${sku}) - tanya harga resmi via WhatsApp`;
+        priceNoteEl.style.display = "block";
+      } else {
+        priceNoteEl.textContent = "";
+        priceNoteEl.style.display = "none";
+      }
+    }
 
     const carton = getCartonQty(sku);
     if (cartonWrap && cartonVal) {
@@ -456,7 +490,8 @@
     }
 
     if (waEl) {
-      const msg = `Halo HOWELL, saya ingin menanyakan stok dan pemesanan:\n- Produk: ${p.name}\n- SKU: ${sku}${state.variant !== "Standard" ? `\n- Varian: ${state.variant}` : ""}\n- Jumlah: ${state.qty} pcs\n- Estimasi: ${formatPrice((p.price || 0) * state.qty)}`;
+      const estLine = curPrice !== null ? formatPrice(curPrice * state.qty) : "Konfirmasi harga via WhatsApp";
+      const msg = `Halo HOWELL, saya ingin menanyakan stok dan pemesanan:\n- Produk: ${p.name}\n- SKU: ${sku}${state.variant !== "Standard" ? `\n- Varian: ${state.variant}` : ""}\n- Jumlah: ${state.qty} pcs\n- Estimasi: ${estLine}`;
       waEl.href = `https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(msg)}`;
     }
   }
@@ -515,7 +550,7 @@
 
     // Add to Inquiry List
     document.getElementById("pdp-add-inquiry").addEventListener("click", () => {
-      addToInquiry(state.product, state.variant, getCurrentSku(), state.qty);
+      addToInquiry(state.product, state.variant, getCurrentSku(), state.qty, getCurrentPrice());
     });
 
     // Share link
@@ -539,16 +574,28 @@
   }
 
   // ── Inquiry Drawer (Shared localStorage with index.html) ──────────────────
-  function addToInquiry(product, variant, sku, qtyToAdd) {
+  function addToInquiry(product, variant, sku, qtyToAdd, unitPrice) {
     if (!product) return;
     const v = variant || ((product.variants && product.variants.lengths && product.variants.lengths[0]) || "Standard");
     const s = sku || (product.lengthSkuMap && product.lengthSkuMap[v]) || product.sku || "-";
     const addQty = Math.max(1, Number(qtyToAdd) || 1);
+    const resolvedPrice =
+      typeof unitPrice === "number" && unitPrice > 0
+        ? unitPrice
+        : unitPrice === null
+          ? 0
+          : (product.lengthPriceMap && Number(product.lengthPriceMap[v]) > 0
+              ? Number(product.lengthPriceMap[v])
+              : Number(product.price || 0));
     const existing = state.inquiry.find(item => item.id === product.id && item.variant === v);
-    if (existing) existing.qty += addQty;
-    else state.inquiry.push({ id: product.id, name: product.name, price: product.price || 0, image: product.image, variant: v, sku: s, qty: addQty });
+    if (existing) {
+      existing.qty += addQty;
+      if (resolvedPrice > 0) existing.price = resolvedPrice;
+    } else {
+      state.inquiry.push({ id: product.id, name: product.name, price: resolvedPrice, image: product.image, variant: v, sku: s, qty: addQty });
+    }
     saveInquiry();
-    showToast(`${product.name} (x${addQty}) ditambahkan ke Keranjang`);
+    showToast(`${product.name} (${v}, x${addQty}) ditambahkan ke Keranjang`);
   }
 
   function updateInquiryBadges() {
@@ -577,7 +624,7 @@
           <img src="${encodeAssetPath(item.image)}" alt="${escapeHtml(item.name)}" width="60" height="60" onerror="this.src='assets/brand/howell-logo.png'">
           <div class="inquiry-item-info">
             <div class="inquiry-item-name">${escapeHtml(item.name)}</div>
-            <div class="inquiry-item-meta">SKU: ${escapeHtml(item.sku)} | ${escapeHtml(item.variant)} | ${formatPrice(item.price)}</div>
+            <div class="inquiry-item-meta">SKU: ${escapeHtml(item.sku)} | ${escapeHtml(item.variant)} | ${item.price > 0 ? formatPrice(item.price) : "Konfirmasi WA"}</div>
             <div class="qty-row">
               <button type="button" class="qty-btn" data-qty-idx="${idx}" data-qty-delta="-1" aria-label="Kurangi jumlah">-</button>
               <span aria-label="Jumlah">${item.qty}</span>
@@ -590,15 +637,17 @@
       .join("");
 
     const total = state.inquiry.reduce((s, item) => s + item.price * item.qty, 0);
+    const hasTbd = state.inquiry.some(item => !item.price || item.price <= 0);
+    const totalLabel = hasTbd ? (total > 0 ? `${formatPrice(total)} + Konfirmasi WA` : "Konfirmasi WA") : formatPrice(total);
     const waLines = state.inquiry.map(
-      (item, i) => `${i + 1}. ${item.name} (SKU: ${item.sku}, Varian: ${item.variant}) x${item.qty} - ${formatPrice(item.price * item.qty)}`
+      (item, i) => `${i + 1}. ${item.name} (SKU: ${item.sku}, Varian: ${item.variant}) x${item.qty} - ${item.price > 0 ? formatPrice(item.price * item.qty) : "Konfirmasi harga via WA"}`
     );
-    const waText = `Halo HOWELL, saya ingin menanyakan stok dan penawaran untuk produk berikut:\n\n${waLines.join("\n")}\n\nEstimasi total: ${formatPrice(total)}`;
+    const waText = `Halo HOWELL, saya ingin menanyakan stok dan penawaran untuk produk berikut:\n\n${waLines.join("\n")}\n\nEstimasi total: ${totalLabel}`;
 
     footer.innerHTML = `
       <div style="display:flex;justify-content:space-between;font-weight:800;font-size:15px;color:#111111;">
         <span>Estimasi Total</span>
-        <span>${formatPrice(total)}</span>
+        <span>${escapeHtml(totalLabel)}</span>
       </div>
       <a href="https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener noreferrer" class="btn-primary-pill" style="width:100%;">Kirim Semua ke WhatsApp</a>
       <button type="button" class="btn-outline-pill" id="inquiry-clear-btn" style="width:100%;">Kosongkan Daftar</button>`;
