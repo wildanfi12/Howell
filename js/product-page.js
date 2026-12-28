@@ -409,12 +409,10 @@
     const d = window.howellGetDict ? window.howellGetDict() : null;
     const detailLbl = (d && d.ui && d.ui.detail) || "Detail";
     const addLbl = (d && d.ui && d.ui.addCartShort) || "+ Keranjang";
-    const badgeHtml = product.badge ? `<span class="product-badge">${escapeHtml(product.badge)}</span>` : "";
 
     return `
       <article class="product-card">
         <div class="product-media">
-          ${badgeHtml}
           <a href="${url}" class="product-media-btn" aria-label="Lihat detail ${safeName}">
             <img src="${imgSrc}" alt="${safeName}" width="240" height="240" loading="lazy" decoding="async" onerror="this.src='assets/brand/howell-logo.png'">
           </a>

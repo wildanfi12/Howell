@@ -319,8 +319,7 @@
   }
 
   // ── Product Card Builder ──────────────────────────────────────────────────
-  function createProductCardHtml(product, opts) {
-    const options = opts || {};
+  function createProductCardHtml(product) {
     const imgSrc = encodeAssetPath(product.image);
     const safeName = escapeHtml(product.name);
     const safeSku = escapeHtml(product.sku || "-");
@@ -329,15 +328,10 @@
     const d = window.howellGetDict ? window.howellGetDict() : null;
     const detailLbl = (d && d.ui && d.ui.detail) || "Detail";
     const addLbl = (d && d.ui && d.ui.addCartShort) || "+ Keranjang";
-    const newBadge = (d && d.ui && d.ui.newBadge) || "BARU";
-    const badgeLabel = options.badgeVariant === "new" ? newBadge : (options.badgeLabel || product.badge || "");
-    const badgeClass = options.badgeVariant === "new" ? "product-badge product-badge--new" : "product-badge";
-    const badgeHtml = badgeLabel ? `<span class="${badgeClass}">${escapeHtml(badgeLabel)}</span>` : "";
 
     return `
       <article class="product-card" data-product-id="${safeId}">
         <div class="product-media">
-          ${badgeHtml}
           <a href="${pdpUrl}" class="product-media-btn" aria-label="Lihat detail ${safeName}">
             <img src="${imgSrc}" alt="${safeName}" width="240" height="240" loading="lazy" decoding="async" onerror="this.src='assets/brand/howell-logo.png'">
           </a>
