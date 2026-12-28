@@ -142,16 +142,16 @@
     inquiry: loadInquiry()
   };
 
-  const CATEGORY_ICONS = {
-    "patch-cable": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>`,
-    "hdmi-video": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="12" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>`,
-    "displayport": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>`,
-    "dvi-vga": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="7" cy="11" r="1"/><circle cx="12" cy="11" r="1"/><circle cx="17" cy="11" r="1"/><line x1="7" y1="15" x2="17" y2="15"/></svg>`,
-    "audio": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
-    "power-cable": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a6 6 0 0 1-12 0V8z"/></svg>`,
-    "adapter": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>`,
-    "gadget-acc": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>`,
-    "computer-acc": `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>`
+  const CATEGORY_IMAGES = {
+    "patch-cable": "assets/products/patch-cable/N8A02 - N8A08.webp",
+    "hdmi-video": "assets/products/hdmi-cable/H0403 - H0408.webp",
+    "displayport": "assets/products/dp-cable/DP0403.webp",
+    "dvi-vga": "assets/products/dvi-cable/DVI0103.webp",
+    "audio": "assets/products/audio-cable/AU0103.webp",
+    "power-cable": "assets/products/cable-power/POW-301 - POW-302.webp",
+    "adapter": "assets/products/adapter/ADP001.webp",
+    "gadget-acc": "assets/products/acc-ponsel/HW-C04.webp",
+    "computer-acc": "assets/products/adapter/ADP032.webp"
   };
 
   function getProducts() {
@@ -293,21 +293,27 @@
     const grid = document.getElementById("collections-grid");
     if (!grid) return;
     const cats = getCategories();
+    const products = getProducts();
     const d = window.howellGetDict ? window.howellGetDict() : null;
     grid.innerHTML = cats
       .map(cat => {
-        const icon = CATEGORY_ICONS[cat.id] || CATEGORY_ICONS["adapter"];
+        const catProducts = products.filter(p => p.category === cat.id);
+        const count = catProducts.length || cat.count || 0;
+        const countLabel = d && d.ui && d.ui.productsCount ? d.ui.productsCount(count) : `${count} produk`;
         const cName = window.howellCatName ? window.howellCatName(cat.id, cat.name) : cat.name;
-        const ctaText = d && d.ui ? d.ui.viewCat(cName) : `Lihat ${cName}`;
+        const fallbackImg = (catProducts[0] && catProducts[0].image) || "assets/brand/howell-logo.png";
+        const imgSrc = encodeAssetPath(CATEGORY_IMAGES[cat.id] || fallbackImg);
         return `
-          <div class="collection-card">
-            <div class="collection-icon">${icon}</div>
-            <div class="collection-body">
-              <h3 class="collection-title">${escapeHtml(cName)}</h3>
-              <p class="collection-desc">${escapeHtml(cat.desc || "")}</p>
-              <button type="button" class="collection-cta" data-filter-category="${escapeHtml(cat.id)}">${escapeHtml(ctaText)}</button>
-            </div>
-          </div>`;
+          <button type="button" class="collection-card" data-filter-category="${escapeHtml(cat.id)}">
+            <span class="collection-body">
+              <span class="collection-meta">${escapeHtml(countLabel)}</span>
+              <span class="collection-title">${escapeHtml(cName)}</span>
+              <span class="collection-desc">${escapeHtml(cat.desc || "")}</span>
+            </span>
+            <span class="collection-media" aria-hidden="true">
+              <img src="${imgSrc}" alt="" width="140" height="140" loading="lazy" decoding="async" onerror="this.src='assets/brand/howell-logo.png'">
+            </span>
+          </button>`;
       })
       .join("");
   }
