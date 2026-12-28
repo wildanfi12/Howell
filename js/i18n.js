@@ -17,6 +17,7 @@
         products: "Produk",
         support: "Dukungan",
         pdfCenter: "Download PDF Center",
+        guides: "Panduan & Tips",
         warranty: "Klaim Garansi & FAQ",
         wtb: "Where to Buy",
         wtbOnline: "Online: Marketplace",
@@ -98,6 +99,7 @@
         newLink: "Produk Baru",
         allLink: "Semua Produk",
         pdfLink: "Katalog Cetak PDF",
+        guides: "Panduan & Tips",
         b2bLink: "Pengadaan B2B"
       },
       mobile: {
@@ -250,6 +252,7 @@
         products: "Products",
         support: "Support",
         pdfCenter: "Download PDF Center",
+        guides: "Guides & Tips",
         warranty: "Warranty & FAQ",
         wtb: "Where to Buy",
         wtbOnline: "Online: Marketplace",
@@ -331,6 +334,7 @@
         newLink: "New Arrivals",
         allLink: "All Products",
         pdfLink: "Print Catalog PDF",
+        guides: "Guides & Tips",
         b2bLink: "B2B Procurement"
       },
       mobile: {
@@ -483,6 +487,7 @@
         products: "产品中心",
         support: "支持服务",
         pdfCenter: "PDF 下载中心",
+        guides: "选购指南",
         warranty: "质保与常见问题",
         wtb: "购买渠道",
         wtbOnline: "线上: 官方旗舰店",
@@ -564,6 +569,7 @@
         newLink: "新品上市",
         allLink: "全部产品",
         pdfLink: "打印 PDF 目录",
+        guides: "选购指南",
         b2bLink: "B2B 采购"
       },
       mobile: {
@@ -757,6 +763,7 @@
     if (triggers[0]) triggers[0].textContent = t.nav.support;
     if (triggers[1]) triggers[1].textContent = t.nav.partnership;
     setText('.nav-dropdown-menu a[href="/katalog-pdf/"]', t.nav.pdfCenter);
+    setText('.nav-dropdown-menu a[href="/panduan/"]', t.nav.guides);
     setText('.nav-dropdown-menu a[href="/garansi/"]', t.nav.warranty);
     setText('.nav-dropdown-menu a[href="/where-to-buy/"]', t.nav.wtb);
     setText('.nav-dropdown-menu a[href="/where-to-buy/online/"]', t.nav.wtbOnline);
@@ -879,6 +886,7 @@
     setText('#footer-contact a[href="/produk-baru/"]', t.footer.newLink);
     setText('#footer-contact a[href="/produk/"]', t.footer.allLink);
     setText('#footer-contact a[href="/katalog-pdf/"]', t.footer.pdfLink);
+    setText('#footer-contact a[href="/panduan/"]', t.footer.guides);
     setText('#footer-contact a[href="/garansi/"]', t.nav.warranty);
     setText('#footer-contact a[href^="https://wa.me/6281188031976"]', t.footer.b2bLink);
     const consultP = document.querySelector("#footer-contact .footer-grid > div:last-child .footer-text");
@@ -894,6 +902,7 @@
     setText('#mobile-nav-list a[href="/"]', t.nav.home);
     setText('#mobile-nav-list a[href="/produk/"]', t.nav.products);
     setText('#mobile-nav-list a[href="/katalog-pdf/"]', t.nav.pdfCenter);
+    setText('#mobile-nav-list a[href="/panduan/"]', t.nav.guides);
     setText('#mobile-nav-list a[href="/garansi/"]', t.nav.warranty);
     setText('#mobile-nav-list a[href="/where-to-buy/"]', t.nav.wtb);
     setText('#mobile-nav-list a[href="/kerja-sama/"]', t.nav.partnership);
