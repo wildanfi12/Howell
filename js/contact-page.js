@@ -128,9 +128,12 @@
     }
 
     let total = 0;
+    let hasTbd = false;
     body.innerHTML = inquiry
       .map((item, idx) => {
-        const sub = (Number(item.price) || 0) * (Number(item.qty) || 1);
+        const unitPrice = Number(item.price) || 0;
+        if (unitPrice <= 0) hasTbd = true;
+        const sub = unitPrice * (Number(item.qty) || 1);
         total += sub;
         return `
           <div class="inquiry-item">
@@ -138,7 +141,7 @@
             <div class="inquiry-item-body">
               <div class="inquiry-item-title">${escapeHtml(item.name)}</div>
               <div class="inquiry-item-meta">SKU: ${escapeHtml(item.sku || "-")}${item.variant ? ` | ${escapeHtml(item.variant)}` : ""}</div>
-              <div class="inquiry-item-price">${formatPrice(item.price)}</div>
+              <div class="inquiry-item-price">${unitPrice > 0 ? formatPrice(unitPrice) : "Konfirmasi WA"}</div>
               <div class="inquiry-item-actions">
                 <div class="qty-stepper qty-stepper--sm">
                   <button type="button" data-qty-idx="${idx}" data-qty-delta="-1" aria-label="Kurangi jumlah">-</button>
@@ -152,16 +155,20 @@
       })
       .join("");
 
+    const totalLabel = hasTbd ? (total > 0 ? `${formatPrice(total)} + Konfirmasi WA` : "Konfirmasi WA") : formatPrice(total);
     const lines = ["Halo HOWELL Indonesia, saya ingin menanyakan ketersediaan produk berikut:"];
     inquiry.forEach((it, i) => {
-      lines.push(`${i + 1}. ${it.name} (SKU: ${it.sku || "-"})${it.variant ? ` [${it.variant}]` : ""} x ${it.qty}`);
+      const unitPrice = Number(it.price) || 0;
+      const qty = Number(it.qty) || 1;
+      lines.push(`${i + 1}. ${it.name} (SKU: ${it.sku || "-"})${it.variant ? ` [${it.variant}]` : ""} x ${qty} - ${unitPrice > 0 ? formatPrice(unitPrice * qty) : "Konfirmasi harga via WA"}`);
     });
+    lines.push("", `Estimasi total: ${totalLabel}`);
     const waText = lines.join("\n");
 
     footer.innerHTML = `
       <div class="inquiry-total-row">
         <span>Estimasi Total</span>
-        <span>${formatPrice(total)}</span>
+        <span>${escapeHtml(totalLabel)}</span>
       </div>
       <a href="https://wa.me/${WA_CS_NUMBER}?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener noreferrer" class="btn-primary-pill" style="width:100%;">Kirim Semua ke WhatsApp</a>
       <button type="button" class="btn-outline-pill" id="inquiry-clear-btn" style="width:100%;">Kosongkan Daftar</button>`;
@@ -316,17 +323,13 @@
     }
 
     const header = document.getElementById("site-header");
-    const backBtn = document.getElementById("back-to-top-btn");
     window.addEventListener(
       "scroll",
       () => {
-        const y = window.scrollY;
-        header?.classList.toggle("is-scrolled", y > 40);
-        backBtn?.classList.toggle("is-visible", y > 420);
+        header?.classList.toggle("is-scrolled", window.scrollY > 40);
       },
       { passive: true }
     );
-    backBtn?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {

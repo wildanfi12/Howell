@@ -152,7 +152,7 @@
     state.knowledge = data.knowledge || [];
 
     // Clear storefront session cache on same browser so changes appear right away
-    try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+    try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
 
     renderOverview();
     renderBannersEditor();
@@ -389,7 +389,7 @@
         }
       });
       state.siteConfig = res.siteConfig;
-      try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+      try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
       renderOverview();
       renderBannersEditor();
       showToast("Semua banner berhasil disimpan & langsung live!");
@@ -550,7 +550,7 @@
       });
       state.siteConfig = res.siteConfig || state.siteConfig;
       state.siteConfig.brandVideos = res.brandVideos || [];
-      try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+      try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
       renderVideosEditor();
       showToast(`${state.siteConfig.brandVideos.length} video berhasil disimpan & langsung live di website!`);
     } catch (err) {
@@ -825,7 +825,7 @@
         showToast("Produk baru ditambahkan & otomatis sinkron ke Bot AI.");
       }
 
-      try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+      try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
       closeProductModal();
       renderOverview();
       renderCategoryOptions();
@@ -848,7 +848,7 @@
       state.products = state.products.filter(p => p.id !== prodId);
       state.categories = res.categories || state.categories;
       if (res.siteConfig) state.siteConfig = res.siteConfig;
-      try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+      try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
       renderOverview();
       renderCategoryOptions();
       renderProductsTable();
@@ -926,7 +926,7 @@
         }
       });
       state.siteConfig = res.siteConfig;
-      try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+      try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
       showToast("Tampilan Produk Unggulan & Produk Baru berhasil disimpan!");
     } catch (err) {
       showToast(err.message || "Gagal menyimpan tampilan.", true);
@@ -1477,7 +1477,7 @@
             body: { ga4Id, metaPixelId }
           });
           state.siteConfig.analytics = res.analytics || { ga4Id, metaPixelId };
-          try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
+          try { sessionStorage.removeItem("hw_cms_cache_v1"); sessionStorage.removeItem("hw_cms_cache_v2"); } catch {}
           showToast("Pengaturan Analytics berhasil disimpan & langsung aktif!");
         } catch (err) {
           showToast(err.message || "Gagal menyimpan pengaturan Analytics.", true);

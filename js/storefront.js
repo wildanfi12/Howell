@@ -1001,7 +1001,7 @@
     if (state.inquiry.length === 0) {
       body.innerHTML = `<div class="drawer-empty"><p>Keranjang Anda masih kosong.</p><p style="margin-top:8px;font-size:13px;">Pilih produk lalu klik tombol Keranjang untuk mengirim pesanan atau pertanyaan sekaligus lewat WhatsApp.</p></div>`;
       footer.innerHTML = `<button type="button" class="btn-outline-pill" id="inquiry-browse-btn">Lihat Produk</button>`;
-      document.getElementById("inquiry-browse-btn").addEventListener("click", () => {
+      document.getElementById("inquiry-browse-btn")?.addEventListener("click", () => {
         closeInquiryDrawer();
         scrollToSection("#catalog-section");
       });
@@ -1075,15 +1075,15 @@
 
   function openInquiryDrawer() {
     renderInquiryDrawer();
-    document.getElementById("inquiry-backdrop").classList.add("is-open");
-    document.getElementById("inquiry-drawer").classList.add("is-open");
+    document.getElementById("inquiry-backdrop")?.classList.add("is-open");
+    document.getElementById("inquiry-drawer")?.classList.add("is-open");
     document.body.classList.add("modal-open");
   }
 
   function closeInquiryDrawer() {
-    document.getElementById("inquiry-backdrop").classList.remove("is-open");
-    document.getElementById("inquiry-drawer").classList.remove("is-open");
-    if (!document.getElementById("product-detail-modal").classList.contains("is-open")) {
+    document.getElementById("inquiry-backdrop")?.classList.remove("is-open");
+    document.getElementById("inquiry-drawer")?.classList.remove("is-open");
+    if (!document.getElementById("product-detail-modal")?.classList.contains("is-open")) {
       document.body.classList.remove("modal-open");
     }
   }
@@ -1097,17 +1097,17 @@
   }
 
   function openMobileDrawer() {
-    document.getElementById("mobile-drawer-backdrop").classList.add("is-open");
-    document.getElementById("mobile-drawer").classList.add("is-open");
-    document.getElementById("mobile-menu-trigger").setAttribute("aria-expanded", "true");
+    document.getElementById("mobile-drawer-backdrop")?.classList.add("is-open");
+    document.getElementById("mobile-drawer")?.classList.add("is-open");
+    document.getElementById("mobile-menu-trigger")?.setAttribute("aria-expanded", "true");
     document.body.classList.add("modal-open");
   }
 
   function closeMobileDrawer() {
-    document.getElementById("mobile-drawer-backdrop").classList.remove("is-open");
-    document.getElementById("mobile-drawer").classList.remove("is-open");
-    document.getElementById("mobile-menu-trigger").setAttribute("aria-expanded", "false");
-    if (!document.getElementById("product-detail-modal").classList.contains("is-open")) {
+    document.getElementById("mobile-drawer-backdrop")?.classList.remove("is-open");
+    document.getElementById("mobile-drawer")?.classList.remove("is-open");
+    document.getElementById("mobile-menu-trigger")?.setAttribute("aria-expanded", "false");
+    if (!document.getElementById("product-detail-modal")?.classList.contains("is-open")) {
       document.body.classList.remove("modal-open");
     }
   }
@@ -1362,15 +1362,15 @@
       const btn = document.getElementById(id);
       if (btn) btn.addEventListener("click", openInquiryDrawer);
     });
-    document.getElementById("close-inquiry-btn").addEventListener("click", closeInquiryDrawer);
-    document.getElementById("inquiry-backdrop").addEventListener("click", closeInquiryDrawer);
+    document.getElementById("close-inquiry-btn")?.addEventListener("click", closeInquiryDrawer);
+    document.getElementById("inquiry-backdrop")?.addEventListener("click", closeInquiryDrawer);
 
     ["mobile-menu-trigger", "mobile-tab-menu"].forEach(id => {
       const btn = document.getElementById(id);
       if (btn) btn.addEventListener("click", openMobileDrawer);
     });
-    document.getElementById("close-mobile-drawer-btn").addEventListener("click", closeMobileDrawer);
-    document.getElementById("mobile-drawer-backdrop").addEventListener("click", closeMobileDrawer);
+    document.getElementById("close-mobile-drawer-btn")?.addEventListener("click", closeMobileDrawer);
+    document.getElementById("mobile-drawer-backdrop")?.addEventListener("click", closeMobileDrawer);
     document.querySelectorAll(".mobile-nav-link").forEach(a => a.addEventListener("click", closeMobileDrawer));
 
     const waForm = document.getElementById("footer-wa-form");
@@ -1416,17 +1416,13 @@
     }
 
     const header = document.getElementById("site-header");
-    const backBtn = document.getElementById("back-to-top-btn");
     window.addEventListener(
       "scroll",
       () => {
-        const y = window.scrollY;
-        if (header) header.classList.toggle("is-scrolled", y > 40);
-        if (backBtn) backBtn.classList.toggle("is-visible", y > 420);
+        if (header) header.classList.toggle("is-scrolled", window.scrollY > 40);
       },
       { passive: true }
     );
-    if (backBtn) backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {

@@ -537,24 +537,24 @@
     });
 
     // Qty stepper
-    document.getElementById("pdp-qty-minus").addEventListener("click", () => {
+    document.getElementById("pdp-qty-minus")?.addEventListener("click", () => {
       if (state.qty > 1) {
         state.qty -= 1;
         syncDynamicMeta();
       }
     });
-    document.getElementById("pdp-qty-plus").addEventListener("click", () => {
+    document.getElementById("pdp-qty-plus")?.addEventListener("click", () => {
       state.qty += 1;
       syncDynamicMeta();
     });
 
     // Add to Inquiry List
-    document.getElementById("pdp-add-inquiry").addEventListener("click", () => {
+    document.getElementById("pdp-add-inquiry")?.addEventListener("click", () => {
       addToInquiry(state.product, state.variant, getCurrentSku(), state.qty, getCurrentPrice());
     });
 
     // Share link
-    document.getElementById("pdp-share-btn").addEventListener("click", () => {
+    document.getElementById("pdp-share-btn")?.addEventListener("click", () => {
       const url = window.location.href;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(() => showToast("Link produk berhasil disalin")).catch(() => fallbackCopy(url));
@@ -684,21 +684,21 @@
 
   function openInquiryDrawer() {
     renderInquiryDrawer();
-    document.getElementById("inquiry-backdrop").classList.add("is-open");
-    document.getElementById("inquiry-drawer").classList.add("is-open");
+    document.getElementById("inquiry-backdrop")?.classList.add("is-open");
+    document.getElementById("inquiry-drawer")?.classList.add("is-open");
     document.body.classList.add("modal-open");
   }
 
   function closeInquiryDrawer() {
-    document.getElementById("inquiry-backdrop").classList.remove("is-open");
-    document.getElementById("inquiry-drawer").classList.remove("is-open");
+    document.getElementById("inquiry-backdrop")?.classList.remove("is-open");
+    document.getElementById("inquiry-drawer")?.classList.remove("is-open");
     document.body.classList.remove("modal-open");
   }
 
   function closeZoomModal() {
     const modal = document.getElementById("pdp-zoom-modal");
     if (modal) modal.classList.remove("is-open");
-    if (!document.getElementById("inquiry-drawer").classList.contains("is-open") && !document.getElementById("mobile-drawer").classList.contains("is-open")) {
+    if (!document.getElementById("inquiry-drawer")?.classList.contains("is-open") && !document.getElementById("mobile-drawer")?.classList.contains("is-open")) {
       document.body.classList.remove("modal-open");
     }
   }
@@ -712,16 +712,16 @@
   }
 
   function openMobileDrawer() {
-    document.getElementById("mobile-drawer-backdrop").classList.add("is-open");
-    document.getElementById("mobile-drawer").classList.add("is-open");
-    document.getElementById("mobile-menu-trigger").setAttribute("aria-expanded", "true");
+    document.getElementById("mobile-drawer-backdrop")?.classList.add("is-open");
+    document.getElementById("mobile-drawer")?.classList.add("is-open");
+    document.getElementById("mobile-menu-trigger")?.setAttribute("aria-expanded", "true");
     document.body.classList.add("modal-open");
   }
 
   function closeMobileDrawer() {
-    document.getElementById("mobile-drawer-backdrop").classList.remove("is-open");
-    document.getElementById("mobile-drawer").classList.remove("is-open");
-    document.getElementById("mobile-menu-trigger").setAttribute("aria-expanded", "false");
+    document.getElementById("mobile-drawer-backdrop")?.classList.remove("is-open");
+    document.getElementById("mobile-drawer")?.classList.remove("is-open");
+    document.getElementById("mobile-menu-trigger")?.setAttribute("aria-expanded", "false");
     document.body.classList.remove("modal-open");
   }
 
@@ -799,16 +799,16 @@
       const btn = document.getElementById(id);
       if (btn) btn.addEventListener("click", openInquiryDrawer);
     });
-    document.getElementById("close-inquiry-btn").addEventListener("click", closeInquiryDrawer);
-    document.getElementById("inquiry-backdrop").addEventListener("click", closeInquiryDrawer);
+    document.getElementById("close-inquiry-btn")?.addEventListener("click", closeInquiryDrawer);
+    document.getElementById("inquiry-backdrop")?.addEventListener("click", closeInquiryDrawer);
 
     // Mobile drawer controls
     ["mobile-menu-trigger", "mobile-tab-menu"].forEach(id => {
       const btn = document.getElementById(id);
       if (btn) btn.addEventListener("click", openMobileDrawer);
     });
-    document.getElementById("close-mobile-drawer-btn").addEventListener("click", closeMobileDrawer);
-    document.getElementById("mobile-drawer-backdrop").addEventListener("click", closeMobileDrawer);
+    document.getElementById("close-mobile-drawer-btn")?.addEventListener("click", closeMobileDrawer);
+    document.getElementById("mobile-drawer-backdrop")?.addEventListener("click", closeMobileDrawer);
 
     // Footer WA form
     const waForm = document.getElementById("footer-wa-form");
@@ -825,19 +825,15 @@
       });
     }
 
-    // Scroll shadow & back to top
+    // Scroll shadow
     const header = document.getElementById("site-header");
-    const backBtn = document.getElementById("back-to-top-btn");
     window.addEventListener(
       "scroll",
       () => {
-        const y = window.scrollY;
-        if (header) header.classList.toggle("is-scrolled", y > 40);
-        if (backBtn) backBtn.classList.toggle("is-visible", y > 420);
+        if (header) header.classList.toggle("is-scrolled", window.scrollY > 40);
       },
       { passive: true }
     );
-    if (backBtn) backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {

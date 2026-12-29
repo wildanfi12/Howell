@@ -910,31 +910,6 @@ input:disabled {
   transform: scale(1.04);
 }
 
-.product-badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  z-index: 3;
-  background: var(--hw-yellow);
-  color: var(--hw-obsidian);
-  font-size: 10.5px;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  line-height: 1;
-  padding: 5px 9px;
-  border-radius: 4px;
-  max-width: calc(100% - 58px);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.product-badge--new {
-  background: var(--hw-obsidian);
-  color: var(--hw-yellow);
-}
-
 .product-hover-actions {
   position: absolute;
   top: 10px;
@@ -2793,12 +2768,6 @@ input:disabled {
   .section-subtitle {
     font-size: 13.5px;
     line-height: 1.5;
-  }
-
-  .product-badge {
-    max-width: calc(100% - 16px);
-    font-size: 9.5px;
-    padding: 3px 7px;
   }
 
   .product-hover-actions {

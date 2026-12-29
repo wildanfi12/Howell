@@ -7,7 +7,8 @@
   "use strict";
 
   const CMS_URL = "https://inventory.howellcable.site/cms-api/site-data";
-  const CACHE_KEY = "hw_cms_cache_v1";
+  const CACHE_KEY = "hw_cms_cache_v2";
+  try { sessionStorage.removeItem("hw_cms_cache_v1"); } catch {}
   const CACHE_TTL_MS = 2 * 60 * 1000;
   const FETCH_TIMEOUT_MS = 5000;
 
